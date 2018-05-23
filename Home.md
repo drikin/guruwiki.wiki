@@ -9,8 +9,8 @@
  - Discordへの参加方法
 
 ### グル民関連リンク
- - backspace.fm
- - グルドン
+ - [backspace.fm](http://backspace.fm)
+ - [グルドン](https://mstdn.guru/)
  - Discord
 
 ### グル民YouTuber
