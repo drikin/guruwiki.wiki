@@ -11,7 +11,18 @@
 ### グル民関連リンク
  - [backspace.fm](http://backspace.fm)
  - [グルドン](https://mstdn.guru/)
- - Discord
+ - Discord (チャンネルは予告なく変更になることがあります)
+	 - テキストチャンネル
+		 - guru
+		 - game
+		 - cycling
+	 - ネタバレチャンネル
+		 - netflix
+		 - starwars_ep8
+		 - game_of_thrones
+	 - ボイスチャンネル
+		 - v-guru
+		 - v-game
 
 ### グル民YouTuber
  - おつかひ
