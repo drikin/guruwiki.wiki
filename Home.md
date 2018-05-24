@@ -3,7 +3,8 @@
 ここはグル民によるグル民のための知識共有の場です
 
 ### グル民への手引き
- - backspace.fmポッドキャストの購読方法
+ - backspace.fmポッドキャストの購読方法  
+![購読方法](https://mstdn.guru/system/media_attachments/files/000/200/654/original/0a5bba04921fe72f.png)
  - backspace.fmライブの視聴方法  
 グルドンに参加すれば聴けるよ
  - グルドンへの参加方法  
