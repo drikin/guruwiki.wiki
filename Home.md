@@ -16,7 +16,7 @@
  - グルドンへの参加方法  
 ライブ中に参加できるよ（ループ分岐）
  - Discordへの参加方法  
-招待リンクが必要。すぐ出てくるからグルドンで聞いてみてね
+招待リンクが必要。詳しくは[こちらにて](https://github.com/drikin/guruwiki/wiki/Discord%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### グル民関連リンク
  - [backspace.fm](http://backspace.fm)  
