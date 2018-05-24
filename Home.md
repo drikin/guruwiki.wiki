@@ -4,13 +4,13 @@
 
 ### グル民への手引き
  - backspace.fmポッドキャストの購読方法
-	 - iOSデバイス
+	 - iOSデバイス  
+![購読方法](https://mstdn.guru/system/media_attachments/files/000/200/654/original/0a5bba04921fe72f.png)
 		1. App StoreからPodcast(無料)をダウンロードします。
 		1. Podcastを開き、右下の検索をタップします。
 		1. backspace.fmを検索するとPodcastタブに表示されます。
 		1. backspace.fmを登録します。
-		1. 左下にある未再生などから聞くことが出来ます。  
-![購読方法](https://mstdn.guru/system/media_attachments/files/000/200/654/original/0a5bba04921fe72f.png)
+		1. 左下にある未再生などから聞くことが出来ます。
  - backspace.fmライブの視聴方法  
 グルドンに参加すれば聴けるよ
  - グルドンへの参加方法  
