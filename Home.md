@@ -38,8 +38,8 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 		 - v-game
 
 ### グル民YouTuber
- - [おつかひ](https://mstdn.guru/@otukahi):[otukahi](https://www.youtube.com/user/kirin2501)
- - [えぎょ](https://mstdn.guru/@egyo):[EGYO VLOG](https://www.youtube.com/channel/UCfBbk-B-NVPdITvSy2e1XWg)
+ - [おつかひ](https://mstdn.guru/@otukahi) : [otukahi](https://www.youtube.com/user/kirin2501)
+ - [えぎょ](https://mstdn.guru/@egyo) : [EGYO VLOG](https://www.youtube.com/channel/UCfBbk-B-NVPdITvSy2e1XWg)
  - ...
  - ...
 
