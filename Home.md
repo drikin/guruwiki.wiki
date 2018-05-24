@@ -13,7 +13,8 @@
 ### グル民関連リンク
  - [backspace.fm](http://backspace.fm)  
 1週間分のテックニュースをお届けするPodcastsです。メインパーソナリティのdrikin, mazzo, yukaの3人が参加する本編。Macお宝鑑定団会長danboが様々なゲストを迎えてトークするdanbo-sideなどがあります。
- - [グルドン](https://mstdn.guru/)
+ - [グルドン](https://mstdn.guru/)  
+backspace.fmリスナーが集うマストドンインスタンス。リスナー同士のコミュニケーションに利用されています。ユーザー数 2,825人（2018年5月現在）→ [詳細](https://mstdn.guru/about/more)
  - Discord  
 (チャンネルは予告なく変更になることがあります)
 	 - テキストチャンネル
