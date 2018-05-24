@@ -1,7 +1,7 @@
 ここではbackspace.fmのDiscordサーバーへの入り方とDiscordの使い方について簡単にまとめています。なお、お使いの環境によって表示される画面やメッセージなどが異なる可能性があります。
 
 ## Discordについて
-[トップページ](https://github.com/drikin/guruwiki/wiki)内の「グル民への手引き」にも記載がありますが、現在Discordに関しては[グルドン](https://mstdn.guru)参加メンバーの中で既にDiscordに参加している方から招待を受けて参加するという形をとっています。  
+[トップページ](https://github.com/drikin/guruwiki/wiki)内の「グル民への手引き」にも少し記載がありますが、現在Discordに関しては[グルドン](https://mstdn.guru)参加メンバーの中で既にDiscordに参加している方から招待を受けて参加するという形をとっています。  
 グルドンのタイムラインで「招待リンクが欲しい」とトゥートするとリンクを誰かが貼ってくれると思います。もし誰に招待を受ければよいか分からない場合は、Drikinさん([@drikin](https://mstdn.guru/@drikin))か起きたマネージャー([@nemuii](https://mstdn.guru/@nemuii))へお願いしましょう。
 
 ## 参加の仕方について
