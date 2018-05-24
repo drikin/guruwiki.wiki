@@ -11,7 +11,8 @@
  - Discordへの参加方法
 
 ### グル民関連リンク
- - [backspace.fm](http://backspace.fm)
+ - [backspace.fm](http://backspace.fm)  
+1週間分のテックニュースをお届けするPodcastsです。メインパーソナリティのdrikin, mazzo, yukaの3人が参加する本編。Macお宝鑑定団会長danboが様々なゲストを迎えてトークするdanbo-sideなどがあります。
  - [グルドン](https://mstdn.guru/)
  - Discord  
 (チャンネルは予告なく変更になることがあります)
