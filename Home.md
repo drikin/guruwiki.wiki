@@ -11,7 +11,8 @@
 ### グル民関連リンク
  - [backspace.fm](http://backspace.fm)
  - [グルドン](https://mstdn.guru/)
- - Discord  (チャンネルは予告なく変更になることがあります)
+ - Discord  
+(チャンネルは予告なく変更になることがあります)
 	 - テキストチャンネル
 		 - guru
 		 - game
