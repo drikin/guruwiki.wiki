@@ -20,9 +20,12 @@
  - メーリングリストの登録方法  
 ポッドキャスト「backspace.fm」リスナーのためのMLです。新着エピソードの配信情報、ライブのスケジュール、イベント告知などをお伝えする予定です。 → [ML入会フォーム](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
  - 配信スケジュールカレンダーの登録方法  
-カレンダー登録は Google カレンダーを使用しています。Backspace.fm のページから CALENDAR をクリックして、右下にある ＋Googleカレンダー をクリックしてください。  
-リストに追加されたカレンダーの右にある▼から通知を編集できます。「新しい予定」のメールにチェックすると、あなたの Google アカウントに配信予定が通知されるようになります。  
-iCal形式の公開URL [.ics](https://calendar.google.com/calendar/ical/je3ul6a9tp9esq6efrouf1ht6c%40group.calendar.google.com/public/basic.ics) をクリックすることでいつも使っているカレンダーアプリに登録することも出来ます。
+カレンダー登録は Google カレンダーを使用しています。
+	1. Backspace.fm のページから CALENDAR をクリック
+	1. 右下にある ＋Googleカレンダー をクリック  
+リストに追加されたカレンダーの右にある▼から通知を編集できます。
+	1. 「新しい予定」のメールにチェックすると、あなたの Google アカウントに配信予定が通知されるようになります。  
+こちらの iCal形式の公開URL [.ics](https://calendar.google.com/calendar/ical/je3ul6a9tp9esq6efrouf1ht6c%40group.calendar.google.com/public/basic.ics) をクリックすることでいつも使っているカレンダーアプリに登録することも出来ます。
 
 ### グル民関連リンク
  - [backspace.fm](http://backspace.fm)  
