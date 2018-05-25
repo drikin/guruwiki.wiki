@@ -17,6 +17,8 @@
 ライブ中に参加できるよ（ループ分岐）
  - Discordへの参加方法  
 招待リンクが必要。詳しくは[こちらにて](https://github.com/drikin/guruwiki/wiki/Discord%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+ - メーリングリスト  
+ポッドキャスト「backspace.fm」リスナーのためのMLです。新着エピソードの配信情報、ライブのスケジュール、イベント告知などをお伝えする予定です。 → [backspacefm ML入会フォーム](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
 
 ### グル民関連リンク
  - [backspace.fm](http://backspace.fm)  
