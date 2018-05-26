@@ -1,5 +1,5 @@
 
-## Google ChromeブラウザでQUICを有効にするには
+## Google ChromeブラウザでQUICを無効にするには
 
 1. アドレスバーに`chrome://flags/#enable-quic`を入力してEnterキーを押す。
 2. `Disabled`に設定してGoogle Chromeブラウザを再起動します。
