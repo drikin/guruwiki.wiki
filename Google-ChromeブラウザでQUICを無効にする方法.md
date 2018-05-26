@@ -2,7 +2,7 @@
 ## Google ChromeブラウザでQUICを有効にするには
 
 1. アドレスバーに`chrome://flags/#enable-quic`を入力してEnterキーを押す。
-2. `Enabled`に設定してGoogle Chromeブラウザを再起動します。
+2. `Disabled`に設定してGoogle Chromeブラウザを再起動します。
 
 ![](https://raw.githubusercontent.com/rbtnn/images/master/guruwiki.wiki/quic1.png?token=ABhZg9vFQN1p1hCAhjP0RCNJ-zQagx5Zks5bEhshwA%3D%3D)
 
