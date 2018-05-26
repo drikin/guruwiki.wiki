@@ -51,6 +51,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [おつかひ](https://mstdn.guru/@otukahi) : [otukahi](https://www.youtube.com/user/kirin2501)
  - [えぎょ](https://mstdn.guru/@egyo) : [EGYO VLOG](https://www.youtube.com/channel/UCfBbk-B-NVPdITvSy2e1XWg)
  - [Cohtaro](https://mstdn.guru/@cohtaro) : [Cohtaro VLOG](https://www.youtube.com/user/quruqurunet)
+ - [NK(guru)](https://mstdn.guru/@nick) : [nakano koumuten](https://www.youtube.com/user/nakanokoumuten)
  - ...
  - ...
 
