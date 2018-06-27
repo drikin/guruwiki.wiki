@@ -49,12 +49,12 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 
 
 ### レギュラーメンバー関連リンク
-レギュラーメンバー
- - [drikin](https://mstdn.guru/@drikin) : [drikin](https://www.youtube.com/user/drikin) : [drikinのサブ](https://www.youtube.com/channel/UCdx2hgSqR-vh9VD13O71TaQ/feed)
- - [mazzo](https://mstdn.guru/@mazzo) : [Mazzo](https://www.youtube.com/user/koyamatsuo) : [ITmedia NEWS](https://www.youtube.com/user/itmedianews)
- - [Yuka](https://mstdn.guru/@yuka) : [blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) : [still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
- サポートメンバー
- - [OKT](https://mstdn.guru/@nemuii)  : [メーリングリスト](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
+	 - レギュラーメンバー
+		 - [drikin](https://mstdn.guru/@drikin) : [drikin](https://www.youtube.com/user/drikin) : [drikinのサブ](https://www.youtube.com/channel/UCdx2hgSqR-vh9VD13O71TaQ/feed)
+		 - [mazzo](https://mstdn.guru/@mazzo) : [Mazzo](https://www.youtube.com/user/koyamatsuo) : [ITmedia NEWS](https://www.youtube.com/user/itmedianews)
+		 - [Yuka](https://mstdn.guru/@yuka) : [blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) : [still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
+	 - サポートメンバー
+		 - [OKT](https://mstdn.guru/@nemuii)  : [メーリングリスト](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
 
 ### ゲストメンバー関連リンク
 
