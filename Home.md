@@ -51,7 +51,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 ### レギュラーメンバー関連リンク
  - [ドリキン](https://mstdn.guru/@drikin) : [drikin](https://www.youtube.com/user/drikin) : [drikinのサブ](https://www.youtube.com/channel/UCdx2hgSqR-vh9VD13O71TaQ/feed)
  - [松尾](https://mstdn.guru/@mazzo) : [mazzo](https://www.youtube.com/user/koyamatsuo) : [ITmedia NEWS](https://www.youtube.com/user/itmedianews)
- - [Yuka](https://mstdn.guru/@mazzo) : [blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) : [still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
+ - [Yuka](https://mstdn.guru/@yuka) : [blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) : [still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
 
 
 ### ゲストメンバー関連リンク
