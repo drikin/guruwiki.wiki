@@ -57,6 +57,8 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [OKT](https://mstdn.guru/@nemuii)  : [メーリングリスト](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
 
 ### ゲストメンバー関連リンク
+ - ...
+ - ...
 
 ### グル民YouTuber
  - [おつかひ](https://mstdn.guru/@otukahi) : [otukahi](https://www.youtube.com/user/kirin2501)
