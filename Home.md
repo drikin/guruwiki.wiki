@@ -47,9 +47,8 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 		 - v-guru
 		 - v-game
 
-
 ### レギュラーメンバー関連リンク
- - レギュラーメンバー
+ - 本編メンバー
 	 - [drikin](https://mstdn.guru/@drikin) : [drikin](https://www.youtube.com/user/drikin) , [drikinのサブ](https://www.youtube.com/channel/UCdx2hgSqR-vh9VD13O71TaQ/feed)
 	 - [mazzo](https://mstdn.guru/@mazzo) : [Mazzo](https://www.youtube.com/user/koyamatsuo) , [ITmedia NEWS](https://www.youtube.com/user/itmedianews)
 	 - [Yuka](https://mstdn.guru/@yuka) : [blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) , [still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
@@ -87,7 +86,6 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [えぎょ](https://mstdn.guru/@egyo) : [EGYO VLOG](https://www.youtube.com/channel/UCfBbk-B-NVPdITvSy2e1XWg)
  - [Cohtaro](https://mstdn.guru/@cohtaro) : [Cohtaro VLOG](https://www.youtube.com/user/quruqurunet)
  - [NK(guru)](https://mstdn.guru/@nick) : [nakano koumuten](https://www.youtube.com/user/nakanokoumuten)
- - ...
  - ...
 
 ### オフ会の軌跡
