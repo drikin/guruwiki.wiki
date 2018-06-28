@@ -59,7 +59,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - Danbo-side   [DANBOさん](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
 	 - G-side  
 		 -  [草野絵美さん](https://twitter.com/emikusano) 
-		 -  [石井リナさん](hhttps://twitter.com/rina_ishii_99) 
+		 -  [石井リナさん](https://twitter.com/rina_ishii_99) 
 		 -  [三浦茜さん](https://twitter.com/akaney) 
 		 -  [藤井悠夏さん](https://twitter.com/yukafuji) 
 		 -  Booさん
