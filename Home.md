@@ -66,15 +66,11 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 		 -  [灰色ハイジさん](https://twitter.com/haiji505) 
 		 -  [笠井 枝理依さん](https://twitter.com/ellekasai) 
 		 -  高橋麻衣さん
-
-
 	 - Mitaimon-side   [いしたにまさきさん](https://mstdn.guru/web/accounts/17) : [みたいもん](http://mitaimon.cocolog-nifty.com/)
-	 - Vim-side   [koronさん]
+	 - T-side   [mazzo](https://mstdn.guru/@mazzo) : [Mazzo](https://www.youtube.com/user/koyamatsuo) , [ITmedia NEWS](https://www.youtube.com/user/itmedianews)
+	 - Vim-side   koronさん
 	 - Z-side   [西川善司さん](https://twitter.com/idanbo)  : [西川善司の大画面☆マニア](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net](https://www.4gamer.net/words/000/W00064/)  , [西川善司のモバイルテックアラカルト](https://games.app-liv.jp/archives/category/series/mobiletech) 
-
-
-
- - ...
+	 - ...
 
  - サポートメンバー
 	 - [OKT](https://mstdn.guru/@nemuii)  : [メーリングリスト](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
