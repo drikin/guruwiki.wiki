@@ -58,7 +58,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 
 ### ゲストメンバー関連リンク
  - [#250](http://backspace.fm/episode/250/)    [DANBOさん](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
- - [#245](http://backspace.fm/episode/245/)    [三浦茜さん](https://twitter.com/akaney)  : [BE MAGNETIC!](https://akane.website/) , [プロダクトハンターあかねのネタ帳](https://producthunter.akane.website/), [プロダクトハンターあかねのノート](https://note.mu/akaney)
+ - [#245](http://backspace.fm/episode/245/)    [三浦茜さん](https://twitter.com/akaney)  : [BE MAGNETIC!](https://akane.website/) , [プロダクトハンターあかねのネタ帳](https://producthunter.akane.website/) , [プロダクトハンターあかねのノート](https://note.mu/akaney)
  - ...
 
 ### グル民YouTuber
