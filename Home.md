@@ -51,7 +51,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - 本編メンバー
 	 - [[mstdn]drikin](https://mstdn.guru/@drikin) : [[YT]drikin](https://www.youtube.com/user/drikin) , [[YT]drikinのサブ](https://www.youtube.com/channel/UCdx2hgSqR-vh9VD13O71TaQ/feed)
 	 - [[mstdn]mazzo](https://mstdn.guru/@mazzo) : [[YT]Mazzo](https://www.youtube.com/user/koyamatsuo) , [[YT]ITmedia NEWS](https://www.youtube.com/user/itmedianews)
-	 - [[mstdn]Yuka](https://mstdn.guru/@yuka) : [[YT]blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) , [[PC]still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
+	 - [[mstdn]Yuka](https://mstdn.guru/@yuka) : [[YT]blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) , [[PDC]still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
 
  - アナザーサイドメンバー
 	 - B-side   [[mstdn]drikin](https://mstdn.guru/@drikin) , [mazzo](https://mstdn.guru/@mazzo) 
@@ -67,7 +67,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 		 -  [[tw]灰色ハイジさん](https://twitter.com/haiji505) 
 		 -  [[tw]笠井 枝理依さん](https://twitter.com/ellekasai) 
 		 -  高橋麻衣さん
-	 - Mitaimon-side   [[mstdn]いしたにまさきさん](https://mstdn.guru/web/accounts/17) : [みたいもん](http://mitaimon.cocolog-nifty.com/)
+	 - Mitaimon-side   [[mstdn]いしたにまさきさん](https://mstdn.guru/web/accounts/17) : [[HP]みたいもん](http://mitaimon.cocolog-nifty.com/)
 	 - T-side   [[mstdn]mazzo](https://mstdn.guru/@mazzo) : [[YT]Mazzo](https://www.youtube.com/user/koyamatsuo) , [[YT]ITmedia NEWS](https://www.youtube.com/user/itmedianews)
 	 - Vim-side   koronさん
 	 - Z-side   西川善司さん  : [[YT]西川善司のゲーム実況](https://www.youtube.com/user/zenjinishikawaable) , [[HP]西川善司の大画面☆マニア](https://av.watch.impress.co.jp/docs/series/dg/) , [[HP]4Gamer.net](https://www.4gamer.net/words/000/W00064/) , [[HP]西川善司のモバイルテックアラカルト](https://games.app-liv.jp/archives/category/series/mobiletech) 
