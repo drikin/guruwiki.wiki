@@ -69,7 +69,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - Mitaimon-side   [いしたにまさきさん](https://mstdn.guru/web/accounts/17) : [みたいもん](http://mitaimon.cocolog-nifty.com/)
 	 - T-side   [mazzo](https://mstdn.guru/@mazzo) : [Mazzo](https://www.youtube.com/user/koyamatsuo) , [ITmedia NEWS](https://www.youtube.com/user/itmedianews)
 	 - Vim-side   koronさん
-	 - Z-side   西川善司さん  : [西川善司のゲーム実況](https://youtu.be/oO5eQkbVs2Q) , [西川善司の大画面☆マニア](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト](https://games.app-liv.jp/archives/category/series/mobiletech) 
+	 - Z-side   西川善司さん  : [西川善司のゲーム実況](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト](https://games.app-liv.jp/archives/category/series/mobiletech) 
 	 - ...
 
  - サポートメンバー
