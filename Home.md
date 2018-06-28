@@ -56,8 +56,8 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - アナザーサイドメンバー
 	 - Danbo-side   [DANBOさん](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
 	 - Z-side   [西川善司さん](https://twitter.com/idanbo)  : [西川善司の大画面☆マニア](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net](https://www.4gamer.net/words/000/W00064/)  , [西川善司のモバイルテックアラカルト](https://games.app-liv.jp/archives/category/series/mobiletech) 
-	 - Basuke-side   [basukeさん](https://)
-	 - Mitaimon-side   [いしたにまさきさん](https://)
+	 - Basuke-side   [basukeさん](https://twitter.com/basuke)
+	 - Mitaimon-side   [いしたにまさきさん](https://mstdn.guru/web/accounts/17) : [みたいもん](http://mitaimon.cocolog-nifty.com/)
 
  - サポートメンバー
 	 - [OKT](https://mstdn.guru/@nemuii)  : [メーリングリスト](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
