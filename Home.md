@@ -55,9 +55,11 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [Yuka](https://mstdn.guru/@yuka) : [blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) , [still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
 
  - アナザーサイドメンバー
+	 - B-side   [drikin](https://mstdn.guru/@drikin) , [mazzo](https://mstdn.guru/@mazzo) 
 	 - Basuke-side   [basukeさん](https://twitter.com/basuke)
 	 - Danbo-side   [DANBOさん](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
 	 - G-side  
+		 -  [Yuka](https://mstdn.guru/@yuka) 
 		 -  [草野絵美さん](https://twitter.com/emikusano) 
 		 -  [石井リナさん](https://twitter.com/rina_ishii_99) 
 		 -  [三浦茜さん](https://twitter.com/akaney) 
