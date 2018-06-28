@@ -49,36 +49,36 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 
 ### レギュラーメンバー関連リンク
  - 本編メンバー
-	 - [drikin](https://mstdn.guru/@drikin) : [drikin](https://www.youtube.com/user/drikin) , [drikinのサブ](https://www.youtube.com/channel/UCdx2hgSqR-vh9VD13O71TaQ/feed)
-	 - [mazzo](https://mstdn.guru/@mazzo) : [Mazzo](https://www.youtube.com/user/koyamatsuo) , [ITmedia NEWS](https://www.youtube.com/user/itmedianews)
-	 - [Yuka](https://mstdn.guru/@yuka) : [blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) , [still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
+	 - [[mstdn]drikin](https://mstdn.guru/@drikin) : [[YT]drikin](https://www.youtube.com/user/drikin) , [[YT]drikinのサブ](https://www.youtube.com/channel/UCdx2hgSqR-vh9VD13O71TaQ/feed)
+	 - [[mstdn]mazzo](https://mstdn.guru/@mazzo) : [[YT]Mazzo](https://www.youtube.com/user/koyamatsuo) , [[YT]ITmedia NEWS](https://www.youtube.com/user/itmedianews)
+	 - [[mstdn]Yuka](https://mstdn.guru/@yuka) : [[YT]blossomlink by Yuka](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) , [[PC]still rendering](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
 
  - アナザーサイドメンバー
-	 - B-side   [drikin](https://mstdn.guru/@drikin) , [mazzo](https://mstdn.guru/@mazzo) 
-	 - Basuke-side   [basukeさん](https://twitter.com/basuke)
-	 - Danbo-side   [DANBOさん](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
+	 - B-side   [[mstdn]drikin](https://mstdn.guru/@drikin) , [mazzo](https://mstdn.guru/@mazzo) 
+	 - Basuke-side   [[tw]basukeさん](https://twitter.com/basuke)
+	 - Danbo-side   [[tw]DANBOさん](https://twitter.com/idanbo)  : [[HP]Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
 	 - G-side  
-		 -  [Yuka](https://mstdn.guru/@yuka) 
-		 -  [草野絵美さん](https://twitter.com/emikusano) 
-		 -  [石井リナさん](https://twitter.com/rina_ishii_99) 
-		 -  [三浦茜さん](https://twitter.com/akaney) 
-		 -  [藤井悠夏さん](https://twitter.com/yukafuji) 
+		 -  [[mstdn]Yuka](https://mstdn.guru/@yuka) 
+		 -  [[tw]草野絵美さん](https://twitter.com/emikusano) 
+		 -  [[tw]石井リナさん](https://twitter.com/rina_ishii_99) 
+		 -  [[tw]三浦茜さん](https://twitter.com/akaney) 
+		 -  [[tw]藤井悠夏さん](https://twitter.com/yukafuji) 
 		 -  Booさん
-		 -  [灰色ハイジさん](https://twitter.com/haiji505) 
-		 -  [笠井 枝理依さん](https://twitter.com/ellekasai) 
+		 -  [[tw]灰色ハイジさん](https://twitter.com/haiji505) 
+		 -  [[tw]笠井 枝理依さん](https://twitter.com/ellekasai) 
 		 -  高橋麻衣さん
-	 - Mitaimon-side   [いしたにまさきさん](https://mstdn.guru/web/accounts/17) : [みたいもん](http://mitaimon.cocolog-nifty.com/)
-	 - T-side   [mazzo](https://mstdn.guru/@mazzo) : [Mazzo](https://www.youtube.com/user/koyamatsuo) , [ITmedia NEWS](https://www.youtube.com/user/itmedianews)
+	 - Mitaimon-side   [[mstdn]いしたにまさきさん](https://mstdn.guru/web/accounts/17) : [みたいもん](http://mitaimon.cocolog-nifty.com/)
+	 - T-side   [[mstdn]mazzo](https://mstdn.guru/@mazzo) : [[YT]Mazzo](https://www.youtube.com/user/koyamatsuo) , [[YT]ITmedia NEWS](https://www.youtube.com/user/itmedianews)
 	 - Vim-side   koronさん
-	 - Z-side   西川善司さん  : [西川善司のゲーム実況](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト](https://games.app-liv.jp/archives/category/series/mobiletech) 
+	 - Z-side   西川善司さん  : [[YT]西川善司のゲーム実況](https://www.youtube.com/user/zenjinishikawaable) , [[HP]西川善司の大画面☆マニア](https://av.watch.impress.co.jp/docs/series/dg/) , [[HP]4Gamer.net](https://www.4gamer.net/words/000/W00064/) , [[HP]西川善司のモバイルテックアラカルト](https://games.app-liv.jp/archives/category/series/mobiletech) 
 	 - ...
 
  - サポートメンバー
-	 - [OKT](https://mstdn.guru/@nemuii)  : [メーリングリスト](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
+	 - [[mstdn]OKT](https://mstdn.guru/@nemuii)  : [メーリングリスト](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
 
 ### ゲストメンバー関連リンク
- - [#250](http://backspace.fm/episode/250/)    [DANBOさん](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
- - [#245](http://backspace.fm/episode/245/)    [三浦茜さん](https://twitter.com/akaney)  : [BE MAGNETIC!](https://akane.website/) , [プロダクトハンターあかねのネタ帳](https://producthunter.akane.website/) , [プロダクトハンターあかねのノート](https://note.mu/akaney)
+ - [#250](http://backspace.fm/episode/250/)    [[tw]DANBOさん](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
+ - [#245](http://backspace.fm/episode/245/)    [[tw]三浦茜さん](https://twitter.com/akaney)  : [[HP]BE MAGNETIC!](https://akane.website/) , [プロダクトハンターあかねのネタ帳](https://producthunter.akane.website/) , [[HP]プロダクトハンターあかねのノート](https://note.mu/akaney)
  - ...
 
 ### グル民YouTuber
