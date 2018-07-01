@@ -80,7 +80,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [#250](http://backspace.fm/episode/250/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
  - [#245](http://backspace.fm/episode/245/)    [三浦茜さん[tw]](https://twitter.com/akaney)  : [BE MAGNETIC![HP]](https://akane.website/) , [プロダクトハンターあかねのネタ帳[HP]](https://producthunter.akane.website/) , [プロダクトハンターあかねのノート[HP]](https://note.mu/akaney)
  - [#240](http://backspace.fm/episode/240/)    [竹中功さん[FB]](https://www.facebook.com/osaka.takenaka)  : [株式会社ModernBoys](https://www.mdnboys.com/profile)
- - [#237](http://backspace.fm/episode/237/)    [山川記者]  : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」](https://japan.cnet.com/article/35082198/)
+ - [#237](http://backspace.fm/episode/237/)    山川記者   : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」](https://japan.cnet.com/article/35082198/)
  - ...
 
 ### グル民YouTuber
