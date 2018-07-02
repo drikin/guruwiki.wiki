@@ -2,10 +2,10 @@
 
 ここはグル民によるグル民のための知識共有の場です
 
-ポッドキャスト番組「backspace.fm」のリスナーがパーソナリティーと繋がることができるメインのコミュニティーサービスがグルドンです。
- - [mstdn.guru](https://mstdn.guru/web/getting-started)  
+ポッドキャスト番組「backspace.fm」のリスナーとパーソナリティーが、メインのコミュニティーサービスとして使っているのがmstdn.guru通称「グルドン」です。
+ - [グルドン](https://mstdn.guru/web/getting-started)  
 
-そして、グルドンを楽しんでいただくヒントになればと作成されたのが、いま読んでいただいている「グルWiki」。
+そして、グルドンを楽しんでいただくヒントになればと作成されたのが、いま読んでいただいているこの「グルWiki」。
 
 まずは、backspace.fmのシンプルで奥深いつながりの秘密を知るヒントとして、グルドンの「mstdn.guruとは？」を読んでいただくことをお勧めします。
  - [mstdn.guru とは？](https://mstdn.guru/about/more)  
