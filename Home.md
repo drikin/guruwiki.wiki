@@ -85,6 +85,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [#233](http://backspace.fm/episode/233/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
  - [#228](http://backspace.fm/episode/228/)    [カイさん[Tw]](https://twitter.com/kai4den)  : [カイ士伝[HP]](http://bloggingfrom.tv/wp/)
  - [#224](http://backspace.fm/episode/224/)    [石井リナさん[tw]](https://twitter.com/rina_ishii_99)  ,    西川善司さん 
+ - [#216](http://backspace.fm/episode/216/)    [貴愛さん[mstdn]](https://mstdn.guru/@kwiae530)  : [貴愛OFFICIAL HP[HP]](http://www.kwiae.tokyo/) , [貴愛[YT]](https://www.youtube.com/channel/UC_Z2eJgfDTnuoMEE3D6PU9w)
  - ...
 
 ### グル民YouTuber
