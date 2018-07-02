@@ -83,6 +83,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [#237](http://backspace.fm/episode/237/)    山川記者   : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」[HP]](https://japan.cnet.com/article/35082198/)
  - [#234](http://backspace.fm/episode/234/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
  - [#233](http://backspace.fm/episode/233/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
+ - [#228](http://backspace.fm/episode/228/)    [カイさん[Tw]](https://twitter.com/kai4den)  : [カイ士伝[HP]](http://bloggingfrom.tv/wp/)
  - ...
 
 ### グル民YouTuber
