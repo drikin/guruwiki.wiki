@@ -81,6 +81,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [#245](http://backspace.fm/episode/245/)    [三浦茜さん[tw]](https://twitter.com/akaney)  : [BE MAGNETIC![HP]](https://akane.website/) , [プロダクトハンターあかねのネタ帳[HP]](https://producthunter.akane.website/) , [プロダクトハンターあかねのノート[HP]](https://note.mu/akaney)
  - [#240](http://backspace.fm/episode/240/)    [竹中功さん[FB]](https://www.facebook.com/osaka.takenaka)  : [株式会社ModernBoys[HP]](https://www.mdnboys.com/profile)
  - [#237](http://backspace.fm/episode/237/)    山川記者   : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」[HP]](https://japan.cnet.com/article/35082198/)
+ - [#234](http://backspace.fm/episode/234/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
  - ...
 
 ### グル民YouTuber
