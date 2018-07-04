@@ -91,6 +91,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#237](http://backspace.fm/episode/237/)    山川記者   : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」[HP]](https://japan.cnet.com/article/35082198/)
 	 - [#234](http://backspace.fm/episode/234/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
 	 - [#233](http://backspace.fm/episode/233/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
+ - 2017年
 	 - [#228](http://backspace.fm/episode/228/)    [カイさん[Tw]](https://twitter.com/kai4den)  : [カイ士伝[HP]](http://bloggingfrom.tv/wp/)
 	 - [#224](http://backspace.fm/episode/224/)    [石井リナさん[tw]](https://twitter.com/rina_ishii_99)  ,    西川善司さん 
 	 - [#216](http://backspace.fm/episode/216/)    [貴愛さん[mstdn]](https://mstdn.guru/@kwiae530)  : [貴愛OFFICIAL HP[HP]](http://www.kwiae.tokyo/) , [貴愛[YT]](https://www.youtube.com/channel/UC_Z2eJgfDTnuoMEE3D6PU9w)
@@ -99,6 +100,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#192](http://backspace.fm/episode/192/)    [のまるさん[tw]](https://twitter.com/nomal_f)
 	 - [#186](http://backspace.fm/episode/186/)    [カズさん[HP]](https://www.uuum.jp/creator/kazu)  : [カズチャンネル/Kazu Channel[YT]](https://www.youtube.com/channel/UCVPz_nauEJpqPxxvYiOpCHQ)  : [カズ飯/Cooking Kazu[YT]](https://www.youtube.com/channel/UC24yfMhHL7ryQhbc_Zw_qng)  : [カズゲームズ/Gaming Kazu[YT]](https://www.youtube.com/channel/UCu3Mp1ZimtNvyA-bcfo9VrQ)
 	 - [#183](http://backspace.fm/episode/183/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
+ - 2016年
 	 - [#180](http://backspace.fm/episode/180/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
 	 - [#179](http://backspace.fm/episode/179/)   田辺さん
 	 - [#178](http://backspace.fm/episode/178/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
