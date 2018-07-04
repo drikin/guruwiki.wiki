@@ -102,6 +102,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [#179](http://backspace.fm/episode/179/)   田辺さん
  - [#178](http://backspace.fm/episode/178/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
  - [#177](http://backspace.fm/episode/177/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
+ - [#176](http://backspace.fm/episode/176/)    [GOROmanさん[tw]](https://twitter.com/GOROman)  : [未来のゴロマンショップ[HP]](https://booth.pm/ja/items/836780)
  - ...
 
 ### グル民YouTuber
