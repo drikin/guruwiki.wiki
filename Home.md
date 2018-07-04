@@ -95,6 +95,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [#216](http://backspace.fm/episode/216/)    [貴愛さん[mstdn]](https://mstdn.guru/@kwiae530)  : [貴愛OFFICIAL HP[HP]](http://www.kwiae.tokyo/) , [貴愛[YT]](https://www.youtube.com/channel/UC_Z2eJgfDTnuoMEE3D6PU9w)
  - [#213](http://backspace.fm/episode/213/)    [Otsuneさん[mstdn]](https://mstdn.guru/@otsune)  : [株式会社MiTERU[HP]](https://miteru.site/)
  - [#208](http://backspace.fm/episode/208/)    [三浦茜さん[tw]](https://twitter.com/akaney)  : [BE MAGNETIC![HP]](https://akane.website/) , [プロダクトハンターあかねのネタ帳[HP]](https://producthunter.akane.website/) , [プロダクトハンターあかねのノート[HP]](https://note.mu/akaney)
+ - [#192](http://backspace.fm/episode/192/)    [のまるさん[tw]](https://twitter.com/nomal_f)
  - ...
 
 ### グル民YouTuber
