@@ -97,6 +97,8 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [#208](http://backspace.fm/episode/208/)    [三浦茜さん[tw]](https://twitter.com/akaney)  : [BE MAGNETIC![HP]](https://akane.website/) , [プロダクトハンターあかねのネタ帳[HP]](https://producthunter.akane.website/) , [プロダクトハンターあかねのノート[HP]](https://note.mu/akaney)
  - [#192](http://backspace.fm/episode/192/)    [のまるさん[tw]](https://twitter.com/nomal_f)
  - [#186](http://backspace.fm/episode/186/)    [カズさん[HP]](https://www.uuum.jp/creator/kazu)  : [カズチャンネル/Kazu Channel[YT]](https://www.youtube.com/channel/UCVPz_nauEJpqPxxvYiOpCHQ)  : [カズ飯/Cooking Kazu[YT]](https://www.youtube.com/channel/UC24yfMhHL7ryQhbc_Zw_qng)  : [カズゲームズ/Gaming Kazu[YT]](https://www.youtube.com/channel/UCu3Mp1ZimtNvyA-bcfo9VrQ)
+ - [#183](http://backspace.fm/episode/183/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
+
  - ...
 
 ### グル民YouTuber
