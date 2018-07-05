@@ -134,7 +134,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#109](http://backspace.fm/episode/109/)    [木澤朋和さん[mstdn]](https://mstdn.guru/@tkizawa) : [WoodStreamのデジタル生活[Podcast]](https://itunes.apple.com/jp/podcast/woodstream%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%94%9F%E6%B4%BB-%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88%E7%B3%BBpodcast/id639390836?mt=2)
 	 - [#107](http://backspace.fm/episode/107/)    [小寺信良さん[tw]](https://twitter.com/Nob_Kodera)  : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
 	 - [#104](http://backspace.fm/episode/104/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
-	 - [#101](http://backspace.fm/episode/101/)    [仲尾毅さん[tw]](https://twitter.com/tsuyon) : [CREATIVE CLOUD 道場[Podcast](https://blogs.adobe.com/creativestation/category/ccdojo)]
+	 - [#101](http://backspace.fm/episode/101/)    [仲尾毅さん[tw]](https://twitter.com/tsuyon) : [CREATIVE CLOUD 道場[HP]](https://blogs.adobe.com/creativestation/category/ccdojo)]
 	 - ...
 
 ### グル民YouTuber
