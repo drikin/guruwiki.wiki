@@ -110,6 +110,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#173](http://backspace.fm/episode/173/)    山川記者   : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」[HP]](https://japan.cnet.com/article/35082198/)
 	 - [#170](http://backspace.fm/episode/170/)    [小島研人さん[tw]](https://twitter.com/kentoon)  : [ファミ通さんの記事[HP]](https://www.famitsu.com/news/201308/24038879.html) : [KentoonVlog[YT]](https://www.youtube.com/channel/UCljLegRnHaPw9z7fFQYLeeQ) 
 	 - [#166](http://backspace.fm/episode/166/)    [せきぐちあいみさん[tw]](https://twitter.com/sekiguchiaimi)  : [SekiguchiAimiCHANNEL[YT]](https://www.youtube.com/user/aiminp) : [Sekiguchi Aimi VR Art Gallery.[HP]](https://vr-aimi.officialsite.co/) 
+	 - [#163](http://backspace.fm/episode/163/)    [吉田尚記アナウンサー[tw]](https://twitter.com/yoshidahisanori)  : [吉田尚記 dスタジオ[YT]](https://www.youtube.com/channel/UC2cwVuOXMbuDbl9DFlxLxEA)
 	 - ...
 
 ### グル民YouTuber
