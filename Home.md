@@ -112,6 +112,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#166](http://backspace.fm/episode/166/)    [せきぐちあいみさん[tw]](https://twitter.com/sekiguchiaimi)  : [SekiguchiAimiCHANNEL[YT]](https://www.youtube.com/user/aiminp) : [Sekiguchi Aimi VR Art Gallery.[HP]](https://vr-aimi.officialsite.co/) 
 	 - [#163](http://backspace.fm/episode/163/)    [吉田尚記アナウンサー[tw]](https://twitter.com/yoshidahisanori)  : [吉田尚記 dスタジオ[YT]](https://www.youtube.com/channel/UC2cwVuOXMbuDbl9DFlxLxEA)
 	 - [#156](http://backspace.fm/episode/156/)    [コーヒーさん[tw]](https://twitter.com/_Coffee__)  : [電器屋Walker[Podcast]](https://itunes.apple.com/jp/podcast/電器屋walker/id317965056)  : [INST WEB[HP]](https://inst-web.com/)
+	 - [#155](http://backspace.fm/episode/155/)    寺沢さん   : [Razor[HP](https://www2.razer.com/jp-jp)
 	 - ...
 
 ### グル民YouTuber
