@@ -135,7 +135,9 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#107](http://backspace.fm/episode/107/)    [小寺信良さん[tw]](https://twitter.com/Nob_Kodera)  : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
 	 - [#104](http://backspace.fm/episode/104/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
 	 - [#101](http://backspace.fm/episode/101/)    [仲尾毅さん[tw]](https://twitter.com/tsuyon) : [CREATIVE CLOUD 道場[HP]](https://blogs.adobe.com/creativestation/category/ccdojo)]
-	 - ...
+	 - [#098](http://backspace.fm/episode/098/)    [魚井先生[tw]](https://twitter.com/sakanabone) : [Apple News Radio ワンボタンの声[Podcast]](https://itunes.apple.com/jp/podcast/apple-news-radio-%E3%83%AF%E3%83%B3%E3%83%9C%E3%82%BF%E3%83%B3%E3%81%AE%E5%A3%B0/id346500040?mt=2), [Apple News Radio ワンボタンの声[HP]](http://radio.voiceofonebutton.net/)
+	 - [#094](http://backspace.fm/episode/094/)    [塩澤一洋先生[tw]](https://twitter.com/shiology) : [shiology[HP]](http://shiology.com/)]
+ 	 - ...
 
 ### グル民YouTuber
  - [おつかひ](https://mstdn.guru/@otukahi) : [otukahi](https://www.youtube.com/user/kirin2501)
