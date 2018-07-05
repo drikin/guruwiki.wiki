@@ -121,6 +121,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#137](http://backspace.fm/episode/137/)    [瀬戸弘司さん[tw]](https://twitter.com/eguri89) : [瀬戸弘司 / Koji Seto[YT]](https://www.youtube.com/user/eguri89/featured)
 	 - [#135](http://backspace.fm/episode/135/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
 	 - [#132](http://backspace.fm/episode/132/)    [ジェットダイスケさん[tw]](https://twitter.com/jetdaisuke)  : [JETDAISUKE[YT]](https://www.youtube.com/user/jetdaisuke?sub_confirmation=1)
+ - 2015年
 	 - [#129](http://backspace.fm/episode/129/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
 	 - [#128](http://backspace.fm/episode/128/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
 	 - [#127](http://backspace.fm/episode/127/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
@@ -150,6 +151,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#081](http://backspace.fm/episode/081/)    [矢作晃さん[tw]](https://twitter.com/yahagi)
 	 - [#080](http://backspace.fm/episode/080/)    [江原理恵さん[tw]](https://twitter.com/rie_re)  : [Listnr[HP]](http://interphenom.com/) 
 	 - [#078](http://backspace.fm/episode/078/)    [mayumineさん[tw]](https://twitter.com/mayumine)  : [URAMAYU[HP]](http://uramayu.com/blog/) , [矢作晃さん[tw]](https://twitter.com/yahagi) , [ゆずちゃん[tw]](https://twitter.com/rubberyuzu)  : [にゃにゃにゃラジオ[Podcast]](https://itunes.apple.com/jp/podcast/nyanyanyarajio/id1163606183?mt=2) , [Otsuneさん[mstdn]](https://mstdn.guru/@otsune)  : [株式会社MiTERU[HP]](https://miteru.site/) , ShimoKenさん , [中澤理香さん[tw]](https://twitter.com/r1ccha) ,  [ジェットダイスケさん[tw]](https://twitter.com/jetdaisuke) ,  [神田敏晶さん[tw]](https://twitter.com/knnkanda) ,  増井俊之さん
+ - 2014年
 	 - [#073](http://backspace.fm/episode/073/)    [Otsuneさん[mstdn]](https://mstdn.guru/@otsune)  : [株式会社MiTERU[HP]](https://miteru.site/)
 	 - [#072](http://backspace.fm/episode/072/)    [美波さん[tw]](https://twitter.com/mimi373mimi)  : [話半分で聞いてください[HP]](http://minamii.hatenablog.com/)
 	 - [#071](http://backspace.fm/episode/071/)    [美波さん[tw]](https://twitter.com/mimi373mimi)  : [話半分で聞いてください[HP]](http://minamii.hatenablog.com/)
