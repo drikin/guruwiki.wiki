@@ -113,6 +113,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#163](http://backspace.fm/episode/163/)    [吉田尚記アナウンサー[tw]](https://twitter.com/yoshidahisanori)  : [吉田尚記 dスタジオ[YT]](https://www.youtube.com/channel/UC2cwVuOXMbuDbl9DFlxLxEA)
 	 - [#156](http://backspace.fm/episode/156/)    [コーヒーさん[tw]](https://twitter.com/_Coffee__)  : [電器屋Walker[Podcast]](https://itunes.apple.com/jp/podcast/電器屋walker/id317965056)  : [INST WEB[HP]](https://inst-web.com/)
 	 - [#155](http://backspace.fm/episode/155/)    寺沢さん   : [Razor[HP]](https://www2.razer.com/jp-jp)
+	 - [#153](http://backspace.fm/episode/153/)    [小寺信良さん[tw]](https://twitter.com/Nob_Kodera)  : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
 	 - ...
 
 ### グル民YouTuber
