@@ -108,6 +108,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#176](http://backspace.fm/episode/176/)    [GOROmanさん[tw]](https://twitter.com/GOROman)  : [未来のゴロマンショップ[HP]](https://booth.pm/ja/items/836780)
 	 - [#175](http://backspace.fm/episode/175/)    [ゆずちゃん[tw]](https://twitter.com/rubberyuzu)  : [にゃにゃにゃラジオ[Podcast]](https://itunes.apple.com/jp/podcast/nyanyanyarajio/id1163606183?mt=2)
 	 - [#173](http://backspace.fm/episode/173/)    山川記者   : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」[HP]](https://japan.cnet.com/article/35082198/)
+	 - [#170](http://backspace.fm/episode/170/)    [小島研人さん[tw]](https://twitter.com/kentoon)  : [ファミ通さんの記事[HP]](https://www.famitsu.com/news/201308/24038879.html) : [KentoonVlog[YT]](https://www.youtube.com/channel/UCljLegRnHaPw9z7fFQYLeeQ) 
 	 - ...
 
 ### グル民YouTuber
