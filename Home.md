@@ -141,8 +141,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#92](http://backspace.fm/episode/092/)    [きゅんくんさん[tw]](https://twitter.com/kyun_kun) : [kyun_kun」[Insta]](https://www.instagram.com/kyun_kun/), [KYUN_KUN WEB」[HP]](http://kyunkun.com/) 
 	 - [#90](http://backspace.fm/episode/090/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
 	 - [#89](http://backspace.fm/episode/089/)    [戸津さん[tw]](https://twitter.com/ipodstyle) : [非モテサバイバル」[HP]](http://himotesurvival.hatenablog.com/?page=1422980341), [iPod Style」[HP]](http://www.ipodstyle.jp/), [iPod Style」[YT]](https://www.youtube.com/user/iPodStyleMovie)
-	 - [#88](http://backspace.fm/episode/088/)    鳥居さん : [ニャロ・コンピュータ」[HP]](http://nyaro.com/index.html),  [きゅんくんさん[tw]](https://twitter.com/kyun_kun) : [kyun_kun」[Insta]](https://www.instagram.com/kyun_kun/), [KYUN_KUN WEB」[HP]](http://kyunkun.com/) [森川さん[tw]](https://twitter.com/kyun_kun) : [kyun_kun」[Insta]],   山浦さん : [exiii」[HP]](http://exiii.jp/company/)
-
+	 - [#88](http://backspace.fm/episode/088/)    鳥居さん : [ニャロ・コンピュータ」[HP]](http://nyaro.com/index.html),  [きゅんくんさん[tw]](https://twitter.com/kyun_kun) : [kyun_kun[Insta]](https://www.instagram.com/kyun_kun/), [KYUN_KUN WEB」[HP]](http://kyunkun.com/) ,  山浦さん : [exiii[HP]](http://exiii.jp/company/)
  	 - ...
 
 ### グル民YouTuber
