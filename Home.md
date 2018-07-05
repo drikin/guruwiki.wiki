@@ -162,8 +162,34 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#062](http://backspace.fm/episode/062/)    [Yuka[mstdn]](https://mstdn.guru/@yuka) : [blossomlink by Yuka[YT]]
 	 - [#060](http://backspace.fm/episode/060/)    [basukeさん[tw]](https://twitter.com/basuke)
 	 - [#059](http://backspace.fm/episode/059/)    [basukeさん[tw]](https://twitter.com/basuke)
-
- 	 - ...
+	 - [#055](http://backspace.fm/episode/055/)    shi3zさん ,  増井俊之さん
+	 - [#053](http://backspace.fm/episode/053/)    増井俊之さん
+	 - [#050](http://backspace.fm/episode/050/)    増井俊之さん
+	 - [#049](http://backspace.fm/episode/049/)    [川島優志さん[tw]](https://twitter.com/mask303)
+	 - [#047](http://backspace.fm/episode/047/)    [川島優志さん[tw]](https://twitter.com/mask303)
+	 - [#046](http://backspace.fm/episode/046/)    [神田敏晶さん[tw]](https://twitter.com/knnkanda)
+	 - [#045](http://backspace.fm/episode/045/)    [神田敏晶さん[tw]](https://twitter.com/knnkanda)
+	 - [#041](http://backspace.fm/episode/041/)    [中澤理香さん[tw]](https://twitter.com/r1ccha)
+	 - [#040](http://backspace.fm/episode/040/)    toshixvukさん
+	 - [#039](http://backspace.fm/episode/039/)    [いしたにまさきさん[mstdn]](https://mstdn.guru/web/accounts/17) : [みたいもん[HP]](http://mitaimon.cocolog-nifty.com/)
+	 - [#037](http://backspace.fm/episode/037/)    [ジェットダイスケさん[tw]](https://twitter.com/jetdaisuke)  : [JETDAISUKE[YT]](https://www.youtube.com/user/jetdaisuke?sub_confirmation=1)
+	 - [#036](http://backspace.fm/episode/036/)    [ジェットダイスケさん[tw]](https://twitter.com/jetdaisuke)  : [JETDAISUKE[YT]](https://www.youtube.com/user/jetdaisuke?sub_confirmation=1)
+	 - [#035](http://backspace.fm/episode/035/)    [mayumineさん[tw]](https://twitter.com/mayumine)  : [URAMAYU[HP]](http://uramayu.com/blog/)
+	 - [#029](http://backspace.fm/episode/029/)    [honmaxさん[tw]](https://twitter.com/honmax)
+	 - [#028](http://backspace.fm/episode/028/)    [林信行さん[tw]](https://twitter.com/nobi)
+	 - [#027](http://backspace.fm/episode/027/)    [モダシンさん[tw]](https://twitter.com/nagasawa144)  : [Modern Syntax Radio Show[Podcast]](https://itunes.apple.com/jp/podcast/modern-syntax-radio-show/id266089504?mt=2)
+	 - [#026](http://backspace.fm/episode/026/)    [nagi yoshidaさん[tw]](https://twitter.com/nagi_yoshida)  : [nagi yoshida[HP]](http://nagi-yoshida.com/)
+	 - [#025](http://backspace.fm/episode/025/)    テリーさん
+	 - [#024](http://backspace.fm/episode/024/)    [カイさん[Tw]](https://twitter.com/kai4den)  : [カイ士伝[HP]](http://bloggingfrom.tv/wp/)
+	 - [#023](http://backspace.fm/episode/023/)    [カイさん[Tw]](https://twitter.com/kai4den)  : [カイ士伝[HP]](http://bloggingfrom.tv/wp/)
+	 - [#018](http://backspace.fm/episode/018/)    [Otsuneさん[mstdn]](https://mstdn.guru/@otsune)  : [株式会社MiTERU[HP]](https://miteru.site/)
+	 - [#014](http://backspace.fm/episode/014/)    [ゆずちゃん[tw]](https://twitter.com/rubberyuzu)  : [にゃにゃにゃラジオ[Podcast]](https://itunes.apple.com/jp/podcast/nyanyanyarajio/id1163606183?mt=2)
+	 - [#013](http://backspace.fm/episode/013/)    [カイさん[Tw]](https://twitter.com/kai4den)  : [カイ士伝[HP]](http://bloggingfrom.tv/wp/)
+	 - [#012](http://backspace.fm/episode/012/)    shi3zさん
+	 - [#011](http://backspace.fm/episode/011/)    [basukeさん[tw]](https://twitter.com/basuke)
+	 - [#009](http://backspace.fm/episode/009/)    [いしたにまさきさん[mstdn]](https://mstdn.guru/web/accounts/17) : [みたいもん[HP]](http://mitaimon.cocolog-nifty.com/)
+	 - [#006](http://backspace.fm/episode/006/)     [野間恒毅さん[tw]](https://twitter.com/noma)   : [のまのしわざ[HP]](http://nomano.shiwaza.com/tnoma/blog/) 
+	 - [#005](http://backspace.fm/episode/005/)     [堀 正岳さん[tw]](https://twitter.com/mehori)   : [Lifehacking.jp[HP]](https://lifehacking.jp/)  , [Masatake Hori[YT]](https://www.youtube.com/user/mehori) 
 
 ### グル民YouTuber
  - [おつかひ](https://mstdn.guru/@otukahi) : [otukahi](https://www.youtube.com/user/kirin2501)
