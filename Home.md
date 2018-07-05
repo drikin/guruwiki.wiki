@@ -107,6 +107,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#177](http://backspace.fm/episode/177/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
 	 - [#176](http://backspace.fm/episode/176/)    [GOROmanさん[tw]](https://twitter.com/GOROman)  : [未来のゴロマンショップ[HP]](https://booth.pm/ja/items/836780)
 	 - [#175](http://backspace.fm/episode/175/)    [ゆずちゃん[tw]](https://twitter.com/rubberyuzu)  : [にゃにゃにゃラジオ[Podcast]](https://itunes.apple.com/jp/podcast/nyanyanyarajio/id1163606183?mt=2)
+	 - [#173](http://backspace.fm/episode/173/)    山川記者   : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」[HP]](https://japan.cnet.com/article/35082198/)
 	 - ...
 
 ### グル民YouTuber
