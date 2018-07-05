@@ -149,7 +149,20 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#082](http://backspace.fm/episode/082/)    [中澤理香さん[tw]](https://twitter.com/r1ccha)
 	 - [#081](http://backspace.fm/episode/081/)    [矢作晃さん[tw]](https://twitter.com/yahagi)
 	 - [#080](http://backspace.fm/episode/080/)    [江原理恵さん[tw]](https://twitter.com/rie_re)  : [Listnr[HP]](http://interphenom.com/) 
-	 - [#078](http://backspace.fm/episode/078/)    [mayumineさん[tw]](https://twitter.com/mayumine)  : [URAMAYU[HP]](http://uramayu.com/blog/) , [矢作晃さん[tw]](https://twitter.com/yahagi) , [ゆずちゃん[tw]](https://twitter.com/rubberyuzu)  : [にゃにゃにゃラジオ[Podcast]](https://itunes.apple.com/jp/podcast/nyanyanyarajio/id1163606183?mt=2) , [Otsuneさん[mstdn]](https://mstdn.guru/@otsune)  : [株式会社MiTERU[HP]](https://miteru.site/) , ShimoKenさん , 
+	 - [#078](http://backspace.fm/episode/078/)    [mayumineさん[tw]](https://twitter.com/mayumine)  : [URAMAYU[HP]](http://uramayu.com/blog/) , [矢作晃さん[tw]](https://twitter.com/yahagi) , [ゆずちゃん[tw]](https://twitter.com/rubberyuzu)  : [にゃにゃにゃラジオ[Podcast]](https://itunes.apple.com/jp/podcast/nyanyanyarajio/id1163606183?mt=2) , [Otsuneさん[mstdn]](https://mstdn.guru/@otsune)  : [株式会社MiTERU[HP]](https://miteru.site/) , ShimoKenさん , [中澤理香さん[tw]](https://twitter.com/r1ccha) ,  [ジェットダイスケさん[tw]](https://twitter.com/jetdaisuke) ,  [神田敏晶さん[tw]](https://twitter.com/knnkanda) ,  増井俊之さん
+	 - [#073](http://backspace.fm/episode/073/)    [Otsuneさん[mstdn]](https://mstdn.guru/@otsune)  : [株式会社MiTERU[HP]](https://miteru.site/)
+	 - [#072](http://backspace.fm/episode/072/)    [美波さん[tw]](https://twitter.com/mimi373mimi)  : [話半分で聞いてください[HP]](http://minamii.hatenablog.com/)
+	 - [#071](http://backspace.fm/episode/071/)    [美波さん[tw]](https://twitter.com/mimi373mimi)  : [話半分で聞いてください[HP]](http://minamii.hatenablog.com/)
+	 - [#070](http://backspace.fm/episode/070/)    [モバイルプリンスさん[tw]](https://twitter.com/mobileprince_PR)  : [スマートフォン王国[Podcast]](https://itunes.apple.com/jp/podcast/podcast-sumatofon-wang-guo/id1101332734?mt=2)  : [スマートフォン王国[HP]](http://smartphoneokoku.net/)
+	 - [#069](http://backspace.fm/episode/069/)    [モバイルプリンスさん[tw]](https://twitter.com/mobileprince_PR)  : [スマートフォン王国[Podcast]](https://itunes.apple.com/jp/podcast/podcast-sumatofon-wang-guo/id1101332734?mt=2)  : [スマートフォン王国[HP]](http://smartphoneokoku.net/)
+	 - [#068](http://backspace.fm/episode/068/)    [モダシンさん[tw]](https://twitter.com/nagasawa144)  : [Modern Syntax Radio Show[Podcast]](https://itunes.apple.com/jp/podcast/modern-syntax-radio-show/id266089504?mt=2)
+	 - [#065](http://backspace.fm/episode/065/)    [矢作晃さん[tw]](https://twitter.com/yahagi)
+	 - [#064](http://backspace.fm/episode/064/)    [矢作晃さん[tw]](https://twitter.com/yahagi)
+	 - [#063](http://backspace.fm/episode/063/)    [Yuka[mstdn]](https://mstdn.guru/@yuka) : [blossomlink by Yuka[YT]]
+	 - [#062](http://backspace.fm/episode/062/)    [Yuka[mstdn]](https://mstdn.guru/@yuka) : [blossomlink by Yuka[YT]]
+	 - [#060](http://backspace.fm/episode/060/)    [basukeさん[tw]](https://twitter.com/basuke)
+	 - [#059](http://backspace.fm/episode/059/)    [basukeさん[tw]](https://twitter.com/basuke)
+
  	 - ...
 
 ### グル民YouTuber
