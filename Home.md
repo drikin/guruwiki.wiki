@@ -141,7 +141,15 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#92](http://backspace.fm/episode/092/)    [きゅんくんさん[tw]](https://twitter.com/kyun_kun) : [kyun_kun」[Insta]](https://www.instagram.com/kyun_kun/), [KYUN_KUN WEB」[HP]](http://kyunkun.com/) 
 	 - [#90](http://backspace.fm/episode/090/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
 	 - [#89](http://backspace.fm/episode/089/)    [戸津さん[tw]](https://twitter.com/ipodstyle) : [非モテサバイバル」[HP]](http://himotesurvival.hatenablog.com/?page=1422980341), [iPod Style」[HP]](http://www.ipodstyle.jp/), [iPod Style」[YT]](https://www.youtube.com/user/iPodStyleMovie)
-	 - [#88](http://backspace.fm/episode/088/)    鳥居さん : [ニャロ・コンピュータ」[HP]](http://nyaro.com/index.html),  [きゅんくんさん[tw]](https://twitter.com/kyun_kun) : [kyun_kun[Insta]](https://www.instagram.com/kyun_kun/), [KYUN_KUN WEB」[HP]](http://kyunkun.com/) ,  山浦さん : [exiii[HP]](http://exiii.jp/company/)
+	 - [#88](http://backspace.fm/episode/088/)    鳥居さん : [ニャロ・コンピュータ」[HP]](http://nyaro.com/index.html),  [きゅんくんさん[tw]](https://twitter.com/kyun_kun) : [kyun_kun[Insta]](https://www.instagram.com/kyun_kun/), [KYUN_KUN WEB」[HP]](http://kyunkun.com/) ,  山浦さん : [exiii[HP]](http://exiii.jp/)
+	 - [#87](http://backspace.fm/episode/087/)    [niwさん[tw]](https://twitter.com/niw) 
+	 - [#86](http://backspace.fm/episode/086/)    [Elle Kasaiさん[tw]](https://twitter.com/ellekasai) 
+	 - [#85](http://backspace.fm/episode/085/)     [野間恒毅さん[tw]](https://twitter.com/noma)   : [のまのしわざ[HP]](http://nomano.shiwaza.com/tnoma/blog/) 
+	 - [#083](http://backspace.fm/episode/083/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
+	 - [#082](http://backspace.fm/episode/082/)    [中澤理香さん[tw]](https://twitter.com/r1ccha)
+	 - [#081](http://backspace.fm/episode/081/)    [矢作晃さん[tw]](https://twitter.com/yahagi)
+	 - [#080](http://backspace.fm/episode/080/)    [江原理恵さん[tw]](https://twitter.com/rie_re)  : [Listnr[HP]](http://interphenom.com/) 
+	 - [#078](http://backspace.fm/episode/078/)    [mayumineさん[tw]](https://twitter.com/mayumine)  : [URAMAYU[HP]](http://uramayu.com/blog/) , [矢作晃さん[tw]](https://twitter.com/yahagi) , [ゆずちゃん[tw]](https://twitter.com/rubberyuzu)  : [にゃにゃにゃラジオ[Podcast]](https://itunes.apple.com/jp/podcast/nyanyanyarajio/id1163606183?mt=2) , [Otsuneさん[mstdn]](https://mstdn.guru/@otsune)  : [株式会社MiTERU[HP]](https://miteru.site/) , ShimoKenさん , 
  	 - ...
 
 ### グル民YouTuber
