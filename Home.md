@@ -54,6 +54,18 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 		 - v-guru
 		 - v-game
 
+### グル民YouTuber
+ - [おつかひ](https://mstdn.guru/@otukahi) : [otukahi](https://www.youtube.com/user/kirin2501)
+ - [えぎょ](https://mstdn.guru/@egyo) : [EGYO VLOG](https://www.youtube.com/channel/UCfBbk-B-NVPdITvSy2e1XWg)
+ - [Cohtaro](https://mstdn.guru/@cohtaro) : [Cohtaro VLOG](https://www.youtube.com/user/quruqurunet)
+ - [NK(guru)](https://mstdn.guru/@nick) : [nakano koumuten](https://www.youtube.com/user/nakanokoumuten)
+ - ...
+
+### オフ会の軌跡
+ - backspace.fm 第二回 ミートアップ - 大阪編 - レポート #backspacefm | レポート | Macお宝鑑定団 blog（羅針盤） http://www.macotakara.jp/blog/report/entry-30301.html
+ - 2017/12/04 [[Backspace.fm 大忘年会]]
+ - ...
+
 ### レギュラーメンバー関連リンク
  - 本編メンバー
 	 - [drikin[mstdn]](https://mstdn.guru/@drikin) : [drikin[YT]](https://www.youtube.com/user/drikin) , [drikinのサブ[YT]](https://www.youtube.com/channel/UCdx2hgSqR-vh9VD13O71TaQ/feed)
@@ -192,15 +204,3 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#009](http://backspace.fm/episode/009/)    [いしたにまさきさん[mstdn]](https://mstdn.guru/web/accounts/17) : [みたいもん[HP]](http://mitaimon.cocolog-nifty.com/)
 	 - [#006](http://backspace.fm/episode/006/)     [野間恒毅さん[tw]](https://twitter.com/noma)   : [のまのしわざ[HP]](http://nomano.shiwaza.com/tnoma/blog/) 
 	 - [#005](http://backspace.fm/episode/005/)     [堀 正岳さん[tw]](https://twitter.com/mehori)   : [Lifehacking.jp[HP]](https://lifehacking.jp/)  , [Masatake Hori[YT]](https://www.youtube.com/user/mehori) 
-
-### グル民YouTuber
- - [おつかひ](https://mstdn.guru/@otukahi) : [otukahi](https://www.youtube.com/user/kirin2501)
- - [えぎょ](https://mstdn.guru/@egyo) : [EGYO VLOG](https://www.youtube.com/channel/UCfBbk-B-NVPdITvSy2e1XWg)
- - [Cohtaro](https://mstdn.guru/@cohtaro) : [Cohtaro VLOG](https://www.youtube.com/user/quruqurunet)
- - [NK(guru)](https://mstdn.guru/@nick) : [nakano koumuten](https://www.youtube.com/user/nakanokoumuten)
- - ...
-
-### オフ会の軌跡
- - backspace.fm 第二回 ミートアップ - 大阪編 - レポート #backspacefm | レポート | Macお宝鑑定団 blog（羅針盤） http://www.macotakara.jp/blog/report/entry-30301.html
- - 2017/12/04 [[Backspace.fm 大忘年会]]
- - ...
