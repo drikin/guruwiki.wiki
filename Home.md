@@ -114,6 +114,27 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#156](http://backspace.fm/episode/156/)    [コーヒーさん[tw]](https://twitter.com/_Coffee__)  : [電器屋Walker[Podcast]](https://itunes.apple.com/jp/podcast/電器屋walker/id317965056)  : [INST WEB[HP]](https://inst-web.com/)
 	 - [#155](http://backspace.fm/episode/155/)    寺沢さん   : [Razor[HP]](https://www2.razer.com/jp-jp)
 	 - [#153](http://backspace.fm/episode/153/)    [小寺信良さん[tw]](https://twitter.com/Nob_Kodera)  : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
+	 - [#148](http://backspace.fm/episode/148/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
+	 - [#147](http://backspace.fm/episode/147/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
+	 - [#141](http://backspace.fm/episode/141/)    [中澤理香さん[tw]](https://twitter.com/r1ccha)
+	 - [#138](http://backspace.fm/episode/138/)    [うめ先生[HP]](https://www.amazon.co.jp/うめ/e/B0041N8M84/?_encoding=UTF8&camp=1207&creative=8415&linkCode=shr&tag=driftking-22&h=n:465392,p_82:B0041N8M84&qid=1456601167) : [CHABUDAI[HP]](http://www.chabudai.com/)
+	 - [#137](http://backspace.fm/episode/137/)    [瀬戸弘司さん[tw]](https://twitter.com/eguri89) : [瀬戸弘司 / Koji Seto[YT]](https://www.youtube.com/user/eguri89/featured)
+	 - [#135](http://backspace.fm/episode/135/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
+	 - [#132](http://backspace.fm/episode/132/)    [ジェットダイスケさん[tw]](https://twitter.com/jetdaisuke)  : [JETDAISUKE[YT]](https://www.youtube.com/user/jetdaisuke?sub_confirmation=1)
+	 - [#129](http://backspace.fm/episode/129/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
+	 - [#128](http://backspace.fm/episode/128/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
+	 - [#127](http://backspace.fm/episode/127/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
+	 - [#126](http://backspace.fm/episode/126/)    [吉田尚記アナウンサー[tw]](https://twitter.com/yoshidahisanori)  : [吉田尚記 dスタジオ[YT]](https://www.youtube.com/channel/UC2cwVuOXMbuDbl9DFlxLxEA)
+	 - [#118](http://backspace.fm/episode/118/)    [basukeさん[tw]](https://twitter.com/basuke)
+	 - [#117](http://backspace.fm/episode/117/)    [モバイルプリンスさん[tw]](https://twitter.com/mobileprince_PR)  : [スマートフォン王国[Podcast]](https://itunes.apple.com/jp/podcast/podcast-sumatofon-wang-guo/id1101332734?mt=2)  : [スマートフォン王国[HP]](http://smartphoneokoku.net/)
+	 - [#116](http://backspace.fm/episode/116/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
+	 - [#113](http://backspace.fm/episode/113/)    [basukeさん[tw]](https://twitter.com/basuke)
+	 - [#112](http://backspace.fm/episode/112/)    [basukeさん[tw]](https://twitter.com/basuke)
+	 - [#110](http://backspace.fm/episode/110/)    [いしたにまさきさん[mstdn]](https://mstdn.guru/web/accounts/17) : [みたいもん[HP]](http://mitaimon.cocolog-nifty.com/)
+	 - [#109](http://backspace.fm/episode/109/)    [木澤朋和さん[mstdn]](https://mstdn.guru/@tkizawa) : [WoodStreamのデジタル生活[Podcast]](https://itunes.apple.com/jp/podcast/woodstream%E3%81%AE%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%94%9F%E6%B4%BB-%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%82%BD%E3%83%95%E3%83%88%E7%B3%BBpodcast/id639390836?mt=2)
+	 - [#107](http://backspace.fm/episode/107/)    [小寺信良さん[tw]](https://twitter.com/Nob_Kodera)  : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
+	 - [#104](http://backspace.fm/episode/104/)    西田宗千佳さん   : [小寺・西田の「金曜ランチビュッフェ」[HP]](http://yakan-hiko.com/kodera.html), [小寺・西田の「金曜ランチビュッフェ」[Kindle版]](https://www.amazon.co.jp/dp/B07677956W/) 
+	 - [#101](http://backspace.fm/episode/101/)    [仲尾毅さん[tw]](https://twitter.com/tsuyon) : [CREATIVE CLOUD 道場[Podcast](https://blogs.adobe.com/creativestation/category/ccdojo)]
 	 - ...
 
 ### グル民YouTuber
