@@ -5,7 +5,7 @@
 	 - [グルドン](https://mstdn.guru/web/getting-started)  
 
 	そして、グルドンを楽しむヒントになればと作成されたのがこの「グルWiki」。
-	backspace.fmを面白いと思ったら、次はグルドンに参加してみよう！
+	backspace.fmを面白いと思ったら、次はグルドンに参加してみましょう！
 
 ### グル民への手引き
  - backspace.fmポッドキャストの購読方法
