@@ -1,6 +1,6 @@
 ### ようこそグルWikiへ
 
-ここはグル民によるグル民のための知識共有の場です
+ここはグル民によるグル民のための知識共有の場です。
 mstdn.guru（通称「グルドン」）はbackspace.fmの公式コミュニティーサービスです。
  - [グルドン](https://mstdn.guru/web/getting-started)  
 
