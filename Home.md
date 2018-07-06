@@ -172,8 +172,8 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [#068](http://backspace.fm/episode/068/)    [モダシンさん[tw]](https://twitter.com/nagasawa144)  : [Modern Syntax Radio Show[Podcast]](https://itunes.apple.com/jp/podcast/modern-syntax-radio-show/id266089504?mt=2)
 	 - [#065](http://backspace.fm/episode/065/)    [矢作晃さん[tw]](https://twitter.com/yahagi)
 	 - [#064](http://backspace.fm/episode/064/)    [矢作晃さん[tw]](https://twitter.com/yahagi)
-	 - [#063](http://backspace.fm/episode/063/)    [Yuka[mstdn]](https://mstdn.guru/@yuka) : [blossomlink by Yuka[YT]]
-	 - [#062](http://backspace.fm/episode/062/)    [Yuka[mstdn]](https://mstdn.guru/@yuka) : [blossomlink by Yuka[YT]]
+	 - [#063](http://backspace.fm/episode/063/)    [Yuka[mstdn]](https://mstdn.guru/@yuka) : [blossomlink by Yuka[YT]](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) , [still rendering[PDC]](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
+	 - [#062](http://backspace.fm/episode/062/)    [Yuka[mstdn]](https://mstdn.guru/@yuka) : [blossomlink by Yuka[YT]](https://www.youtube.com/channel/UC1JMhM9TJT7yMLx8ZtbDO8g/featured) , [still rendering[PDC]](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
 	 - [#060](http://backspace.fm/episode/060/)    [basukeさん[tw]](https://twitter.com/basuke)
 	 - [#059](http://backspace.fm/episode/059/)    [basukeさん[tw]](https://twitter.com/basuke)
 	 - [#055](http://backspace.fm/episode/055/)    shi3zさん ,  増井俊之さん
