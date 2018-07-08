@@ -7,7 +7,7 @@
 	そして、グルドンを楽しむヒントになればと作成されたのがこの「グルWiki」。
 	backspace.fmを面白いと思ったら、次はグルドンに参加してみましょう！
 
-### グル民への手引き
+# グル民への手引き
  - backspace.fmポッドキャストの購読方法
 	 - iOSデバイス  
 ![購読方法](https://mstdn.guru/system/media_attachments/files/000/200/654/original/0a5bba04921fe72f.png)
