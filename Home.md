@@ -53,6 +53,8 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 		 - v-game
 
 ### グル民YouTuber
+ - [グル民動画リスト](https://www.youtube.com/playlist?list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D&disable_polymer=true)
+
  - [おつかひ](https://mstdn.guru/@otukahi) : [otukahi](https://www.youtube.com/user/kirin2501)
  - [えぎょ](https://mstdn.guru/@egyo) : [EGYO VLOG](https://www.youtube.com/channel/UCfBbk-B-NVPdITvSy2e1XWg)
  - [Cohtaro](https://mstdn.guru/@cohtaro) : [Cohtaro VLOG](https://www.youtube.com/user/quruqurunet)
