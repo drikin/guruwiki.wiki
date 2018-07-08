@@ -33,7 +33,7 @@
 		1. 「新しい予定」のメールにチェックすると、あなたのGoogleアカウントに配信予定が通知されるようになります。
 	 - こちらの iCal形式の公開URL [.ics](https://calendar.google.com/calendar/ical/je3ul6a9tp9esq6efrouf1ht6c%40group.calendar.google.com/public/basic.ics) をクリックすることで、いつも使っているカレンダーアプリに配信スケジュールを登録することも出来ます。
 
-### グル民関連リンク
+# グル民関連リンク
  - [backspace.fm](http://backspace.fm)  
 1週間分のテックニュースをお届けするPodcastsです。メインパーソナリティのdrikin, mazzo, yukaの3人が参加する本編。Macお宝鑑定団会長danboが様々なゲストを迎えてトークするdanbo-sideなどがあります。
  - [グルドン](https://mstdn.guru/)  
@@ -52,7 +52,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 		 - v-guru
 		 - v-game
 
-### グル民YouTuber
+# グル民YouTuber
  - [グル民動画リスト](https://www.youtube.com/playlist?list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D&disable_polymer=true)
 
 	 - [おつかひ](https://mstdn.guru/@otukahi) : [otukahi](https://www.youtube.com/user/kirin2501)
@@ -61,12 +61,12 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [NK(guru)](https://mstdn.guru/@nick) : [nakano koumuten](https://www.youtube.com/user/nakanokoumuten)
 	 - ...
 
-### オフ会の軌跡
+# オフ会の軌跡
  - backspace.fm 第二回 ミートアップ - 大阪編 - レポート #backspacefm | レポート | Macお宝鑑定団 blog（羅針盤） http://www.macotakara.jp/blog/report/entry-30301.html
  - 2017/12/04 [[Backspace.fm 大忘年会]]
  - ...
 
-### レギュラーメンバー関連リンク
+# レギュラーメンバー関連リンク
  - 本編メンバー
 	 - [drikin[mstdn]](https://mstdn.guru/@drikin) : [drikin[YT]](https://www.youtube.com/user/drikin) , [drikinのサブ[YT]](https://www.youtube.com/channel/UCdx2hgSqR-vh9VD13O71TaQ/feed)
 	 - [mazzo[mstdn]](https://mstdn.guru/@mazzo) : [Mazzo[YT]](https://www.youtube.com/user/koyamatsuo) , [ITmedia NEWS[YT]](https://www.youtube.com/user/itmedianews)
