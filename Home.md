@@ -95,7 +95,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - サポートメンバー
 	 - [OKT[mstdn]](https://mstdn.guru/@nemuii)  : [mailing list[入力フォーム]](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
 
-# ゲストメンバー関連リンク
+# 本編ゲストメンバー関連リンク
  - 2018年
 	 - [#254](http://backspace.fm/episode/254/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
 	 - [#250](http://backspace.fm/episode/250/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
