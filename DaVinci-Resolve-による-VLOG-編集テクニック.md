@@ -45,6 +45,9 @@
 # VLOG 向け音声加工（トラックごと）
 
 Fairlight ワークスペースを開き、ミキサーを表示させる。
+
+![FairlightFX](https://mstdn.guru/system/media_attachments/files/000/243/461/original/40382ba2fabce99a.png)
+
 * エフェクト > FairlightFX > Noise Reduction<br>　左上のプルダウンから Reset Noise Profile を選ぶ。<br>　Auto Speech Mode
 * エフェクト > FairlightFX > Vocal Channel<br>　High Pass：有効（設定値はDefaultから変えない）<br>　Compressor：有効（設定値はDefaultから変えない）
 
