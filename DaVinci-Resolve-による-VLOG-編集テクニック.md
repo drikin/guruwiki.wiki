@@ -32,7 +32,9 @@
 * Based on Waveform<br>ビデオクリップの音声を、同期したWaveファイルに置き換える
 * Based on Waveform and Append Tracks<br>ビデオクリップに同期したWaveファイルをオーディオトラックに追加する(A2)
 
-この操作はタイムラインにのせる前に、メディアワークスペースか編集ワークスペースのビン内で行う。
+この操作はタイムラインにのせる前に、メディアかエディットワークスペースのビン内で行う。
+
+![メディアとエディット](https://mstdn.guru/system/media_attachments/files/000/243/458/original/d8a43729ebf17291.png)
 
 # 音量の自動調整
 
