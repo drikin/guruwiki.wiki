@@ -10,8 +10,7 @@
 * * 最適化メディアのフォーマット：**ProRes 422 LT**
 * * レンダーキャッシュのフォーマット：**ProRes 422 LT**
 
-![ドリキンの設定](https://mstdn.guru/system/media_attachments/files/000/243/437/original/cddd9ebaf615de32.png)
-[注釈](https://mstdn.guru/@drikin/100485117361448143)
+![ドリキンの設定](https://mstdn.guru/system/media_attachments/files/000/243/437/original/cddd9ebaf615de32.png)<br>[注釈](https://mstdn.guru/@drikin/100485117361448143)
 
 ### Apple ProRes 422 LT
 このコーデックは、ストレージ容量およびデータレートが限られている環境に最適です。ターゲットデータレートは、1920 × 1080、29.97 fps のソースで約 102 Mbps です。
@@ -20,17 +19,13 @@
 
 # 別録り音声との同期（Auto Sync Audio）
 
-音声同期するにはビデオクリップと音声クリップ(.wav)を同時に選択して、
-右クリックすると Auto Sync Audio のメニューが出てくる。
-注意：複数クリップはうまくいかないかも。１クリップずつ行う。
+音声同期するにはビデオクリップと音声クリップ(.wav)を同時に選択して、右クリックすると Auto Sync Audio のメニューが出てくる。<br>注意：複数クリップはうまくいかないかも。１クリップずつ行う。
 * Based on Waveform<br>ビデオクリップの音声を、同期したWaveファイルに置き換える
 * Based on Waveform and Append Tracks<br>ビデオクリップに同期したWaveファイルをオーディオトラックに追加する(A2)
 
 # 音声の自動調整
 
-オーディオの基準としてメーターのレッドが出るか出ないかのところで調整するのが望ましい。タイムラインに波形を表示した時、ピークの波形が白いバーぐらいがちょうどいい。
-タイムラインの全クリップ選択して Normalize Audio Levels... すると全体でバランスしたままピークを0dbまで持ち上げられる。
-重要：後述の音声加工をするなら0dbでOK
+オーディオの基準としてメーターのレッドが出るか出ないかのところで調整するのが望ましい。タイムラインに波形を表示した時、ピークの波形が白いバーぐらいがちょうどいい。<br>タイムラインの全クリップ選択して Normalize Audio Levels... すると全体でバランスしたままピークを0dbまで持ち上げられる。<br>重要：後述の音声加工をするなら0dbでOK
 
 ![音声自動調整](https://mstdn.guru/system/media_attachments/files/000/243/440/original/3d2a9be86b25bdf6.png)
 
