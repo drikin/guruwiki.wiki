@@ -86,7 +86,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
 
-# 映像の手ブレ補正
+# 映像の手ブレ補正（クリップごと）
 1. カラーワークスペースを開く
 2. UIの中央にある トラッカー を選ぶ
 3. ・・・の真ん中を選ぶ
