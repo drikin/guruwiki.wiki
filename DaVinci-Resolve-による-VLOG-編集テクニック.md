@@ -86,6 +86,20 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
 
+# 映像の手ブレ補正
+1. カラーワークスペースを開く
+2. UIの中央にある トラッカー を選ぶ
+3. ・・・の真ん中を選ぶ
+4. トラッカーエリアの設定<br> クロップ比率：0.50（デフォルト）<br> スムース：0.25（デフォルト）<br> カメラロック：無効（デフォルト）<br> ズーム：有効（デフォルト）<br> 遠近
+5. スタビライズをクリック
+6. 処理を待ちます。（クリップの実時間程度）
+
+![映像の手ブレ補正](https://mstdn.guru/system/media_attachments/files/000/243/687/original/92df93bcf90ee12c.png)
+
+スタビライザーをバイパスを選ぶと無補正状態と比較ができる
+
+参考：[驚異のGPU手振れ補正 Davinci Resolve 15がスゴイ！ (ケントさんも出るよ) #498 [4K] - YouTube](https://www.youtube.com/watch?v=9cprAH0Feks)
+
 # 最終成果物を書き出す
 
 1. 編集が終わったらデリバーワークスペースを開きます。
