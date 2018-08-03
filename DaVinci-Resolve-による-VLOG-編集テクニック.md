@@ -46,10 +46,10 @@
 
 Fairlight ワークスペースを開き、ミキサーを表示させる。
 
-![FairlightFX](https://mstdn.guru/system/media_attachments/files/000/243/461/original/40382ba2fabce99a.png)
+![FairlightFX](https://mstdn.guru/system/media_attachments/files/000/243/468/original/3b6c2c8e302183ba.png)
 
-* エフェクト > FairlightFX > Noise Reduction<br>　左上のプルダウンから Reset Noise Profile を選ぶ。<br>　Auto Speech Mode<br>　![Noise Reduction](https://mstdn.guru/system/media_attachments/files/000/243/464/original/3e941c58d9c36168.png)
-* エフェクト > FairlightFX > Vocal Channel<br>　High Pass：有効（設定値はDefaultから変えない）<br>　Compressor：有効（設定値はDefaultから変えない）<br>　![Vocal Channel](https://mstdn.guru/system/media_attachments/files/000/243/465/original/f83154ac8f9c771b.png)
+* エフェクト > FairlightFX > Noise Reduction<br>　左上のプルダウンから Reset Noise Profile を選ぶ。<br>　Auto Speech Mode<br>　![Noise Reduction](https://mstdn.guru/system/media_attachments/files/000/243/469/original/7f1af00535f1a14e.png)
+* エフェクト > FairlightFX > Vocal Channel<br>　High Pass：有効（設定値はDefaultから変えない）<br>　Compressor：有効（設定値はDefaultから変えない）<br>　![Vocal Channel](https://mstdn.guru/system/media_attachments/files/000/243/470/original/a2286ca26a8f57e1.png)
 
 参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
 
