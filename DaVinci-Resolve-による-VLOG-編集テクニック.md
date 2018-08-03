@@ -12,6 +12,8 @@
 
 ![ドリキンの設定](https://mstdn.guru/system/media_attachments/files/000/243/437/original/cddd9ebaf615de32.png)<br>[注釈](https://mstdn.guru/@drikin/100485117361448143)
 
+## 最適化したメディアを生成
+
 1. 映像素材をすべて選び、右クリックします。
 2. 最適化したメディアを生成 を選びます。<br>![最適化したメディアを生成](https://mstdn.guru/system/media_attachments/files/000/243/445/original/2d3a6e43813a78e1.png)
 3. 処理が完了するまで待ちます。
