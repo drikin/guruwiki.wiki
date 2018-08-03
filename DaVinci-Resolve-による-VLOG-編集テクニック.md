@@ -2,7 +2,7 @@
 
 DaVinci Resolve は無料の編集アプリケーションです。iMovie の機能性に満足できなかったらこちらのソフトウェアをお試しください。Final Cut Pro X や Premiere CC に負けず劣らずの高機能な編集アプリケーションです。
 
-（無料）いますぐダウンロード：[DaVinci Resolve | Blackmagic Design](https://www.blackmagicdesign.com/jp/products/davinciresolve/)
+（無料）今すぐダウンロード：[DaVinci Resolve | Blackmagic Design](https://www.blackmagicdesign.com/jp/products/davinciresolve/)
 
 このページでは、そんな高機能な編集アプリケーションを試しに使い始めちゃって右往左往している人に少しでも参考になれば嬉しいです。
 
