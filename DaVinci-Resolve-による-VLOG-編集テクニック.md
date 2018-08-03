@@ -23,7 +23,7 @@
 
 ![ドリキンの設定](https://mstdn.guru/system/media_attachments/files/000/243/437/original/cddd9ebaf615de32.png)<br>[注釈](https://mstdn.guru/@drikin/100485117361448143)
 
-## 最適化メディアの解像度<br>（自動選択よりも固定した方が品質は安定する）
+## 最適化メディアの解像度について<br>（自動選択よりも固定した方が品質は安定する）
 * オリジナル：解像度を劣化させない
 * 1/2 ハーフ：解像度を半分にする
 * 1/4 クアッド：解像度を1/4にする（UHDならFullHD相当、FullHDなら960x540）
