@@ -23,6 +23,23 @@
 
 ![ドリキンの設定](https://mstdn.guru/system/media_attachments/files/000/243/437/original/cddd9ebaf615de32.png)<br>[注釈](https://mstdn.guru/@drikin/100485117361448143)
 
+## 最適化メディアの解像度（自動選択よりも固定した方が品質は安定する）
+* オリジナル：解像度を劣化させない
+* 1/2 ハーフ：解像度を半分にする
+* 1/4 クアッド：解像度を1/4にする（UHDならFullHD相当、FullHDなら960x540）
+
+解像度を小さくすればするほど編集は軽くなる。
+
+## 最適化フォーマットについて
+* 非圧縮はとても重い、選んではいけない。
+* ProResとDNxHRは上にあるほど高品質で重い。
+* 軽い（標準）フォーマットは ProRes LT もしくは DNxHR LB です。<br>　とはいえ、いずれもビットレートはフルHDで100Mbps相当あります。
+
+### Apple ProRes 422 LT
+このコーデックは、ストレージ容量およびデータレートが限られている環境に最適です。ターゲットデータレートは、1920 × 1080、29.97 fps のソースで約 102 Mbps です。
+
+参考：[Apple ProRes について - Apple サポート](https://support.apple.com/ja-jp/HT202410)
+
 ## 最適化したメディアを生成
 
 1. 映像素材をすべて選び、右クリックします。
@@ -31,11 +48,6 @@
 4. 再生メニューから 最適化したメディアがある場合は使用 にチェック（デフォルトで有効）<br>![最適化したメディアがある場合は使用](https://mstdn.guru/system/media_attachments/files/000/243/446/original/6a92e1377958133a.png)
 
 ストレージの空き容量に不安がある場合には適宜 Delete Optimized Media... から削除します。
-
-### Apple ProRes 422 LT
-このコーデックは、ストレージ容量およびデータレートが限られている環境に最適です。ターゲットデータレートは、1920 × 1080、29.97 fps のソースで約 102 Mbps です。
-
-参考：[Apple ProRes について - Apple サポート](https://support.apple.com/ja-jp/HT202410)
 
 # 別録り音声との同期（Auto Sync Audio）
 
