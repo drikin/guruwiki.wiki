@@ -1,1 +1,43 @@
-ここをキャンプ地とする！
+# 編集素材の最適化
+
+メディアを最適化することで重い素材も軽くなり、編集しやすくなります。
+
+## 最適化メディアとレンダーキャッシュ設定
+
+ファイル > プロジェクト設定...
+* マスター設定 > 最適化メディアとレンダーキャッシュ > 最適化メディアの解像度：**オリジナル**
+* マスター設定 > 最適化メディアとレンダーキャッシュ > 最適化メディアのフォーマット：**ProRes 422 LT**
+* マスター設定 > 最適化メディアとレンダーキャッシュ > レンダーキャッシュのフォーマット：**ProRes 422 LT**
+
+![ドリキンの設定](https://mstdn.guru/system/media_attachments/files/000/243/437/original/cddd9ebaf615de32.png)
+[https://mstdn.guru/@drikin/100485117361448143](注釈)
+
+### Apple ProRes 422 LT
+このコーデックは、ストレージ容量およびデータレートが限られている環境に最適です。ターゲットデータレートは、1920 × 1080、29.97 fps のソースで約 102 Mbps です。
+
+参考：[Apple ProRes について - Apple サポート](https://support.apple.com/ja-jp/HT202410)
+
+# 別録り音声との同期（Auto Sync Audio）
+
+音声同期するにはビデオクリップと音声クリップ(.wav)を同時に選択して、
+右クリックすると Auto Sync Audio のメニューが出てくる。
+注意：複数クリップはうまくいかないかも。１クリップずつ行う。
+* Based on Waveform<br>ビデオクリップの音声を、同期したWaveファイルに置き換える
+* Based on Waveform and Append Tracks<br>ビデオクリップに同期したWaveファイルをオーディオトラックに追加する(A2)
+
+# 音声の自動調整
+
+オーディオの基準としてメーターのレッドが出るか出ないかのところで調整するのが望ましい。タイムラインに波形を表示した時、ピークの波形が白いバーぐらいがちょうどいい。
+タイムラインの全クリップ選択して Normalize Audio Levels... すると全体でバランスしたままピークを0dbまで持ち上げられる。
+重要：後述の音声加工をするなら0dbでOK
+
+![音声自動調整](https://mstdn.guru/system/media_attachments/files/000/243/440/original/3d2a9be86b25bdf6.png)
+
+# VLOG 向け音声加工（トラックごと）
+
+Fairlight ワークスペースを開き、ミキサーを表示させる。
+* エフェクト > FairlightFX > Noise Reduction<br>　左上のプルダウンから Reset Noise Profile を選ぶ。<br>　Auto Speech Mode
+* エフェクト > FairlightFX > Vocal Channel<br>　High Pass：有効（設定値はDefaultから変えない）<br>　Compressor：有効（設定値はDefaultから変えない）
+
+参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
+
