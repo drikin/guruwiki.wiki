@@ -32,7 +32,7 @@
 
 ## 最適化フォーマットについて
 * 非圧縮はとても重い、選んではいけない。
-* ProResとDNxHRは上にあるほど高品質で重い。
+* ProRes と DNxHR は上にあるほど高品質で重い。下にあるほど軽い。
 * 軽い（標準）フォーマットは ProRes LT もしくは DNxHR LB です。<br>とはいえ、いずれもビットレートはフルHDで100Mbps相当あります。
 
 ![最適化メディアのフォーマット](https://mstdn.guru/system/media_attachments/files/000/243/496/original/cf5d3767b56187e4.png)
