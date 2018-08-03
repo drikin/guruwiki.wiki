@@ -49,7 +49,7 @@
 3. 処理が完了するまで待ちます。
 4. 再生メニューから 最適化したメディアがある場合は使用 にチェック（デフォルトで有効）<br>![最適化したメディアがある場合は使用](https://mstdn.guru/system/media_attachments/files/000/243/446/original/6a92e1377958133a.png)
 
-ストレージの空き容量に不安がある場合には適宜 Delete Optimized Media... から削除します。
+ストレージの空き容量に不安がある場合には編集後、適宜 Delete Optimized Media... から削除します。
 
 # 別録り音声との同期（Auto Sync Audio）
 
