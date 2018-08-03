@@ -40,17 +40,6 @@
 backspace.fmリスナーが集うマストドンインスタンス。リスナー同士のコミュニケーションに利用されています。ユーザー数 2,825人(2018年5月現在) → [詳細](https://mstdn.guru/about/more)
  - Discord  
 マストドンよりさらに濃密なコミュニケーションが行われているテキストチャットルーム。(チャンネルは予告なく変更になることがあります)
-	 - テキストチャンネル
-		 - guru
-		 - game
-		 - cycling
-	 - ネタバレチャンネル
-		 - netflix
-		 - starwars_ep8
-		 - game_of_thrones
-	 - ボイスチャンネル
-		 - v-guru
-		 - v-game
 
 # グル民YouTuber
  - [グル民動画リスト](https://www.youtube.com/playlist?list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D&disable_polymer=true)
