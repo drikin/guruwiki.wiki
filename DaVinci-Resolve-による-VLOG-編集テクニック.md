@@ -10,7 +10,7 @@
 * マスター設定 > 最適化メディアとレンダーキャッシュ > レンダーキャッシュのフォーマット：**ProRes 422 LT**
 
 ![ドリキンの設定](https://mstdn.guru/system/media_attachments/files/000/243/437/original/cddd9ebaf615de32.png)
-[https://mstdn.guru/@drikin/100485117361448143](注釈)
+[注釈](https://mstdn.guru/@drikin/100485117361448143)
 
 ### Apple ProRes 422 LT
 このコーデックは、ストレージ容量およびデータレートが限られている環境に最適です。ターゲットデータレートは、1920 × 1080、29.97 fps のソースで約 102 Mbps です。
