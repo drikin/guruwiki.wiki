@@ -1,3 +1,8 @@
+# 基本的な設定
+
+![音声・ビデオ](https://mstdn.guru/system/media_attachments/files/000/243/432/original/881df26e12ed68e7.png)
+
+関連情報：[ポッドキャスト収録機材の紹介（2018） | お知らせ | Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/category-49/entry-35306.html)
 
 # マイクとオーディオI/F
 
