@@ -35,6 +35,8 @@
 * ProResとDNxHRは上にあるほど高品質で重い。
 * 軽い（標準）フォーマットは ProRes LT もしくは DNxHR LB です。<br>とはいえ、いずれもビットレートはフルHDで100Mbps相当あります。
 
+![最適化メディアのフォーマット](https://mstdn.guru/system/media_attachments/files/000/243/496/original/cf5d3767b56187e4.png)
+
 ### Apple ProRes 422 LT
 このコーデックは、ストレージ容量およびデータレートが限られている環境に最適です。ターゲットデータレートは、1920 × 1080、29.97 fps のソースで約 102 Mbps です。
 
