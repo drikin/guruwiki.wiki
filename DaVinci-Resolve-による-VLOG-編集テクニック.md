@@ -125,6 +125,8 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 参考：[15 分を超える動画のアップロード - パソコン - YouTube ヘルプ](https://support.google.com/youtube/answer/71673?hl=ja&co=GENIE.Platform%3DDesktop&oco=0)
 
-# DaVinci Resolve Studio（有償版）は何ができるの？
+# DaVinci Resolve Studio
+
+DaVinci Resolve Studio（有償版）は何ができるの？
 
 ![有償版比較](https://mstdn.guru/system/media_attachments/files/000/244/668/original/9d061ce666977836.jpg)
