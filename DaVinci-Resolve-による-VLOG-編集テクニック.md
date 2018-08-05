@@ -127,8 +127,9 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 # VLOG編集基礎講座
 
-全部見せます Davinci Resolve 15によるVLOG編集講座ライブ - YouTube
-https://www.youtube.com/watch?v=rSHQXU8s4js
+![VLOG編集基礎講座](https://mstdn.guru/system/media_attachments/files/000/244/831/original/ac5650066d53a14e.jpeg)
+
+全部見せます Davinci Resolve 15によるVLOG編集講座ライブ - YouTube<br>https://www.youtube.com/watch?v=rSHQXU8s4js
 
 ## 目次
 
