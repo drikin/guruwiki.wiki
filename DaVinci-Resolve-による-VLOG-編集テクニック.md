@@ -125,6 +125,37 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 参考：[15 分を超える動画のアップロード - パソコン - YouTube ヘルプ](https://support.google.com/youtube/answer/71673?hl=ja&co=GENIE.Platform%3DDesktop&oco=0)
 
+# VLOG編集基礎講座
+
+全部見せます Davinci Resolve 15によるVLOG編集講座ライブ - YouTube
+https://www.youtube.com/watch?v=rSHQXU8s4js
+
+## 目次
+
+* 0:08:00 DaVinci Resolve の紹介<br>https://youtu.be/rSHQXU8s4js?t=8m
+* 0:13:20 SDカードの取り込みについて<br>https://youtu.be/rSHQXU8s4js?t=13m20s
+* 0:26:15 DaVinci Resolve について前知識<br>https://youtu.be/rSHQXU8s4js?t=26m15s
+* 0:32:13 別名でプロジェクトを作る<br>https://youtu.be/rSHQXU8s4js?t=32m13s
+* 0:36:56 タイムラインの操作<br>https://youtu.be/rSHQXU8s4js?t=36m56s
+* 0:41:37 素材メディアの読み込みからタイムライン編集<br>https://youtu.be/rSHQXU8s4js?t=41m37s
+* 0:45:52 タイムライン操作のショートカット<br>https://youtu.be/rSHQXU8s4js?t=45m52s
+* 1:11:18 カラーグレーディング編集 基本操作<br>https://youtu.be/rSHQXU8s4js?t=1h11m18s
+* 1:25:09【秘伝のタレ】映像ノイズキャンセル（有料機能）<br>https://youtu.be/rSHQXU8s4js?t=1h25m9s
+* 1:27:05 カラーグレーディング編集 その２<br>https://youtu.be/rSHQXU8s4js?t=1h27m5s
+* 1:40:23 トイレ休憩（７分）<br>https://youtu.be/rSHQXU8s4js?t=1h40m23s
+* 1:47:43 カラーグレーディング編集 その３<br>https://youtu.be/rSHQXU8s4js?t=1h47m43s
+* 1:52:38 カラー波形パレットの見方<br>https://youtu.be/rSHQXU8s4js?t=1h52m38s
+* 2:01:47 Fairlight による音声編集<br>https://youtu.be/rSHQXU8s4js?t=2h1m47s
+* 2:05:02 書き出しエンコード<br>https://youtu.be/rSHQXU8s4js?t=2h5m2s
+* 2:08:49 質問タイム<br>https://youtu.be/rSHQXU8s4js?t=2h8m49s
+* * 2:13:07 映像ノイズキャンセルのおさらい<br>https://youtu.be/rSHQXU8s4js?t=2h13m7s
+* * 2:18:12 レンズ歪曲収差補正（有料機能）<br>https://youtu.be/rSHQXU8s4js?t=2h18m12s
+* * 2:20:54 GoPro 素材の映像補正<br>https://youtu.be/rSHQXU8s4js?t=2h20m54s
+* 2:27:48 作った自分のカラグレを保存<br>https://youtu.be/rSHQXU8s4js?t=2h27m48s
+* 2:31:53 終わり<br>https://youtu.be/rSHQXU8s4js?t=2h31m53s
+* 2:32:31【おかわり】サチュレーションMAX技法<br>https://youtu.be/rSHQXU8s4js?t=2h32m31s
+* 2:33:49 散財ライブ<br>https://youtu.be/rSHQXU8s4js?t=2h35m49s
+
 # DaVinci Resolve Studio
 
 DaVinci Resolve Studio（有償版）は何ができるの？
