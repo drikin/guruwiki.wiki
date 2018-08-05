@@ -155,7 +155,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 * 2:27:48 作った自分のカラグレを保存<br>https://youtu.be/rSHQXU8s4js?t=2h27m48s
 * 2:31:53 終わり<br>https://youtu.be/rSHQXU8s4js?t=2h31m53s
 * 2:32:31【おかわり】サチュレーションMAX技法<br>https://youtu.be/rSHQXU8s4js?t=2h32m31s
-* 2:33:49 散財ライブ<br>https://youtu.be/rSHQXU8s4js?t=2h35m49s
+* 2:35:49 散財ライブ<br>https://youtu.be/rSHQXU8s4js?t=2h35m49s
 
 # DaVinci Resolve Studio
 
