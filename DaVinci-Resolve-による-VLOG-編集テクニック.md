@@ -73,7 +73,7 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 
 この操作はクリップをタイムラインにのせる前に、メディアかエディットのビン内で行います。
 
-![メディアとエディット](https://mstdn.guru/system/media_attachments/files/000/243/458/original/d8a43729ebf17291.png)
+![メディアとエディット](https://mstdn.guru/system/media_attachments/files/000/245/550/original/e6e321d39b127546.png)
 
 # 音量の自動調整
 
