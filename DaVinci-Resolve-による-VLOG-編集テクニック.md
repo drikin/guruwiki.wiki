@@ -137,9 +137,9 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 * 0:13:20 SDカードの取り込みについて<br>https://youtu.be/rSHQXU8s4js?t=13m20s
 * 0:26:15 DaVinci Resolve について前知識<br>https://youtu.be/rSHQXU8s4js?t=26m15s
 * 0:32:13 別名でプロジェクトを作る<br>https://youtu.be/rSHQXU8s4js?t=32m13s
-* 0:36:56 タイムラインの操作<br>https://youtu.be/rSHQXU8s4js?t=36m56s
-* 0:41:37 素材メディアの読み込みからタイムライン編集<br>https://youtu.be/rSHQXU8s4js?t=41m37s
-* 0:45:52 タイムライン操作のショートカット<br>https://youtu.be/rSHQXU8s4js?t=45m52s
+* 0:36:56 タイムライン編集 基本操作<br>https://youtu.be/rSHQXU8s4js?t=36m56s
+* 0:41:37 素材読み込みからのタイムライン編集<br>https://youtu.be/rSHQXU8s4js?t=41m37s
+* 0:45:52 タイムライン操作のキーボードショートカット<br>https://youtu.be/rSHQXU8s4js?t=45m52s
 * 1:11:18 カラーグレーディング編集 基本操作<br>https://youtu.be/rSHQXU8s4js?t=1h11m18s
 * 1:25:09【秘伝のタレ】映像ノイズキャンセル（有料機能）<br>https://youtu.be/rSHQXU8s4js?t=1h25m9s
 * 1:27:05 カラーグレーディング編集 その２<br>https://youtu.be/rSHQXU8s4js?t=1h27m5s
@@ -147,7 +147,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 * 1:47:43 カラーグレーディング編集 その３<br>https://youtu.be/rSHQXU8s4js?t=1h47m43s
 * 1:52:38 カラー波形パレットの見方<br>https://youtu.be/rSHQXU8s4js?t=1h52m38s
 * 2:01:47 Fairlight による音声編集<br>https://youtu.be/rSHQXU8s4js?t=2h1m47s
-* 2:05:02 書き出しエンコード<br>https://youtu.be/rSHQXU8s4js?t=2h5m2s
+* 2:05:02 書き出しエンコード設定<br>https://youtu.be/rSHQXU8s4js?t=2h5m2s
 * 2:08:49 質問タイム<br>https://youtu.be/rSHQXU8s4js?t=2h8m49s
 * * 2:13:07 映像ノイズキャンセルのおさらい<br>https://youtu.be/rSHQXU8s4js?t=2h13m7s
 * * 2:18:12 レンズ歪曲収差補正（有料機能）<br>https://youtu.be/rSHQXU8s4js?t=2h18m12s
