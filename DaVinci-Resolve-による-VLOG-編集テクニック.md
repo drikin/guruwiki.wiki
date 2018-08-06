@@ -133,29 +133,29 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 ## 目次
 
-* 0:08:00 DaVinci Resolve の紹介<br>https://youtu.be/rSHQXU8s4js?t=8m
-* 0:13:20 SDカードの取り込みについて<br>https://youtu.be/rSHQXU8s4js?t=13m20s
-* 0:26:15 DaVinci Resolve について前知識<br>https://youtu.be/rSHQXU8s4js?t=26m15s
-* 0:32:13 別名でプロジェクトを作る<br>https://youtu.be/rSHQXU8s4js?t=32m13s
-* 0:36:56 タイムライン編集 基本操作<br>https://youtu.be/rSHQXU8s4js?t=36m56s
-* 0:41:37 素材読み込みからのタイムライン編集<br>https://youtu.be/rSHQXU8s4js?t=41m37s
-* 0:45:52 タイムライン操作のキーボードショートカット<br>https://youtu.be/rSHQXU8s4js?t=45m52s
-* 1:11:18 カラーグレーディング編集 基本操作<br>https://youtu.be/rSHQXU8s4js?t=1h11m18s
-* 1:25:09【秘伝のタレ】映像ノイズキャンセル（有料機能）<br>https://youtu.be/rSHQXU8s4js?t=1h25m9s
-* 1:27:05 カラーグレーディング編集 その２<br>https://youtu.be/rSHQXU8s4js?t=1h27m5s
-* 1:40:23 トイレ休憩（７分）<br>https://youtu.be/rSHQXU8s4js?t=1h40m23s
-* 1:47:43 カラーグレーディング編集 その３<br>https://youtu.be/rSHQXU8s4js?t=1h47m43s
-* 1:52:38 カラー波形パレットの見方<br>https://youtu.be/rSHQXU8s4js?t=1h52m38s
-* 2:01:47 Fairlight による音声編集<br>https://youtu.be/rSHQXU8s4js?t=2h1m47s
-* 2:05:02 書き出しエンコード設定<br>https://youtu.be/rSHQXU8s4js?t=2h5m2s
-* 2:08:49 質問タイム<br>https://youtu.be/rSHQXU8s4js?t=2h8m49s
-* * 2:13:07 映像ノイズキャンセルのおさらい<br>https://youtu.be/rSHQXU8s4js?t=2h13m7s
-* * 2:18:12 レンズ歪曲収差補正（有料機能）<br>https://youtu.be/rSHQXU8s4js?t=2h18m12s
-* * 2:20:54 GoPro 素材の映像補正<br>https://youtu.be/rSHQXU8s4js?t=2h20m54s
-* 2:27:48 作った自分のカラグレを保存<br>https://youtu.be/rSHQXU8s4js?t=2h27m48s
-* 2:31:53 終わり<br>https://youtu.be/rSHQXU8s4js?t=2h31m53s
-* 2:32:31【おかわり】サチュレーションMAX技法<br>https://youtu.be/rSHQXU8s4js?t=2h32m31s
-* 2:35:49 散財ライブ<br>https://youtu.be/rSHQXU8s4js?t=2h35m49s
+* [0:08:00](https://youtu.be/rSHQXU8s4js?t=8m) DaVinci Resolve の紹介
+* [0:13:20](https://youtu.be/rSHQXU8s4js?t=13m20s) SDカードの取り込みについて
+* [0:26:15](https://youtu.be/rSHQXU8s4js?t=26m15s) DaVinci Resolve について前知識
+* [0:32:13](https://youtu.be/rSHQXU8s4js?t=32m13s) 別名でプロジェクトを作る
+* [0:36:56](https://youtu.be/rSHQXU8s4js?t=36m56s) タイムライン編集 基本操作
+* [0:41:37](https://youtu.be/rSHQXU8s4js?t=41m37s) 素材読み込みからのタイムライン編集
+* [0:45:52](https://youtu.be/rSHQXU8s4js?t=45m52s) タイムライン操作のキーボードショートカット
+* [1:11:18](https://youtu.be/rSHQXU8s4js?t=1h11m18s) カラーグレーディング編集 基本操作
+* [1:25:09](https://youtu.be/rSHQXU8s4js?t=1h25m9s)【秘伝のタレ】映像ノイズキャンセル（有料機能）
+* [1:27:05](https://youtu.be/rSHQXU8s4js?t=1h27m5s) カラーグレーディング編集 その２
+* [1:40:23](https://youtu.be/rSHQXU8s4js?t=1h40m23s) トイレ休憩（７分）
+* [1:47:43](https://youtu.be/rSHQXU8s4js?t=1h47m43s) カラーグレーディング編集 その３
+* [1:52:38](https://youtu.be/rSHQXU8s4js?t=1h52m38s) カラー波形パレットの見方
+* [2:01:47](https://youtu.be/rSHQXU8s4js?t=2h1m47s) Fairlight による音声編集
+* [2:05:02](https://youtu.be/rSHQXU8s4js?t=2h5m2s) 書き出しエンコード設定
+* [2:08:49](https://youtu.be/rSHQXU8s4js?t=2h8m49s) 質問タイム
+* * [2:13:07](https://youtu.be/rSHQXU8s4js?t=2h13m7s) 映像ノイズキャンセルのおさらい
+* * [2:18:12](https://youtu.be/rSHQXU8s4js?t=2h18m12s) レンズ歪曲収差補正（有料機能）
+* * [2:20:54](https://youtu.be/rSHQXU8s4js?t=2h20m54s) GoPro 素材の映像補正
+* [2:27:48](https://youtu.be/rSHQXU8s4js?t=2h27m48s) 作った自分のカラグレを保存
+* [2:31:53](https://youtu.be/rSHQXU8s4js?t=2h31m53s) 終わり
+* [2:32:31](https://youtu.be/rSHQXU8s4js?t=2h32m31s)【おかわり】サチュレーションMAX技法
+* [2:35:49](https://youtu.be/rSHQXU8s4js?t=2h35m49s) 散財ライブ
 
 # DaVinci Resolve Studio
 
