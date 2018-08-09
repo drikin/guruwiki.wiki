@@ -163,6 +163,8 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 DaVinci Resolve Studio（有償版）は何ができるの？
 
+![無償バージョンには制限があります](https://mstdn.guru/system/media_attachments/files/000/247/853/original/941bcab03c06355d.png)
+
 ![有償版比較](https://mstdn.guru/system/media_attachments/files/000/244/668/original/9d061ce666977836.jpg)
 
 ## ライセンスキーに関するFAQ
