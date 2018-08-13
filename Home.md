@@ -86,7 +86,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 
 # 本編ゲストメンバー関連リンク
  - 2018年
-	 - [#257](http://backspace.fm/episode/257/)    [TKCさん[tw]](https://mstdn.guru/@takeshi)  :  [still rendering[PDC]](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
+	 - [#257](http://backspace.fm/episode/257/)    [TKCさん[mstdn]](https://mstdn.guru/@takeshi)  :  [still rendering[PDC]](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
 	 - [#254](http://backspace.fm/episode/254/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
 	 - [#250](http://backspace.fm/episode/250/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
 	 - [#245](http://backspace.fm/episode/245/)    [三浦茜さん[tw]](https://twitter.com/akaney)  : [BE MAGNETIC![HP]](https://akane.website/) , [プロダクトハンターあかねのネタ帳[HP]](https://producthunter.akane.website/) , [プロダクトハンターあかねのノート[HP]](https://note.mu/akaney)
