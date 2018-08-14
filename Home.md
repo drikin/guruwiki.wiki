@@ -9,7 +9,7 @@
 
 
 # グルドンでbackspace.fmアーカイブを楽しむ
-![購読方法](https://mstdn.guru/system/media_attachments/files/000/252/611/original/4a950396d5dc93c3.jpg)
+![購読方法](https://mstdn.guru/system/media_attachments/files/000/252/618/original/08d423735b0d7332.png)
 マストドンピッカーを起動して、アーカイブでもライブ感が楽しめます。もちろんスマホでも！！
 
 # グル民への手引き
