@@ -7,6 +7,10 @@
 	そして、グルドンを楽しむヒントになればと作成されたのがこの「グルWiki」。
 	backspace.fmを面白いと思ったら、次はグルドンに参加してみましょう！
 
+
+# グルドンでbackspace.fmアーカイブを楽しむ(https://mstdn.guru/system/media_attachments/files/000/252/611/original/4a950396d5dc93c3.jpg)
+マストドンピッカーを起動して、アーカイブでもライブ感が楽しめます。もちろんスマホでも！！
+
 # グル民への手引き
  - backspace.fmポッドキャストの購読方法
 	 - iOSデバイス  
