@@ -12,7 +12,7 @@
  - ライブを楽しむ。
 	 - マストドンピッカーを起動することで、ライブ放送時のグルドンのーアーカイブを見ることができます。　
 
-　　　![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
+　　　　　![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
 
 
 # グル民への手引き
