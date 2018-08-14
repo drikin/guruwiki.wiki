@@ -10,6 +10,7 @@
 
 # backspace.fmとグルドンを楽しむ
  - ライブを楽しむ。
+
 	![購読方法](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
 
 マストドンピッカーを起動して、アーカイブでもライブ感が楽しめます。もちろんスマホでも！！
