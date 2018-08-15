@@ -56,6 +56,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [えぎょ](https://mstdn.guru/@egyo) : [EGYO VLOG](https://www.youtube.com/channel/UCfBbk-B-NVPdITvSy2e1XWg)
 	 - [Cohtaro](https://mstdn.guru/@cohtaro) : [Cohtaro VLOG](https://www.youtube.com/user/quruqurunet)
 	 - [NK(guru)](https://mstdn.guru/@nick) : [nakano koumuten](https://www.youtube.com/user/nakanokoumuten)
+	 - [4mo6（しもむ）](https://mstdn.guru/@4mo6) : [channel 4mo6](https://www.youtube.com/channel/UCvUORPVI7YQUMnN03999NTQ/featured)
 	 - ...
 
 # オフ会の軌跡
