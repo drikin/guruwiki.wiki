@@ -13,8 +13,8 @@
 # backspace.fmとグルドンを楽しむ
 - ライブ感を楽しむ。
 	- マストドンピッカーを起動することで、ライブ放送時のグルドンのーアーカイブを見ることができます。
-	- グルドンのMastodon Pickerのアーカイブリンクをこちらにまとめてあります。ページを保存しておけば、オフラインでも見ることができますので活用しましょう。
-[Mastodon Picker（backspace.fmの各エピソードリンク）](https://github.com/rbtnn/mstdn-picker)
+	- グルドンのmstdn-pickerのアーカイブリンクをこちらにまとめてあります。ページを保存しておけば、オフラインでも見ることができますので活用しましょう。
+[mstdn-picker(backspace.fmの各エピソードリンク）](https://github.com/rbtnn/mstdn-picker)
 
 ![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
 
