@@ -9,10 +9,10 @@
 
 
 # backspace.fmとグルドンを楽しむ
- - ライブ感を楽しむ。
-	 - マストドンピッカーを起動することで、ライブ放送時のグルドンのーアーカイブを見ることができます。
-- グルドンのアーカイブリンクをこちらにまとめました。[Mastodon Picker（backspace.fmの各エピソードリンク）](https://docs.google.com/document/d/1xKJqDMakh7mkbAcH-ZhN0r6vXLiA6HUvEN4-xJEfpAo/edit?usp=sharing)
-　　　　
+- ライブ感を楽しむ。
+	- マストドンピッカーを起動することで、ライブ放送時のグルドンのーアーカイブを見ることができます。
+	- グルドンのアーカイブリンクをこちらにまとめました。[Mastodon Picker（backspace.fmの各エピソードリンク）](https://docs.google.com/document/d/1xKJqDMakh7mkbAcH-ZhN0r6vXLiA6HUvEN4-xJEfpAo/edit?usp=sharing)
+
 ![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
 
 
