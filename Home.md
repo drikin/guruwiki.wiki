@@ -1,17 +1,19 @@
 # ようこそグルWikiへ
 
- - ここはグル民によるグル民のための知識共有の場です。
-	mstdn.guru（通称「グルドン」）はbackspace.fmの公式コミュニティーサービスです。
-	 - [グルドン](https://mstdn.guru/web/getting-started)  
+- ここはグル民によるグル民のための知識共有の場です。
+	mstdn.guru（通称「グルドン」）は[backspace.fm](http://backspace.fm/)の公式コミュニティーサービスです。
+	 - [グルドン](https://mstdn.guru/about)  
 
 	そして、グルドンを楽しむヒントになればと作成されたのがこの「グルWiki」。
 	backspace.fmを面白いと思ったら、次はグルドンに参加してみましょう！
+
+	グルドンは他のMastodonインスタンスとは違い、[グルドン](https://mstdn.guru/about)のページで新規登録することができません。新規登録は後述の[「グル民への手引き」](https://github.com/drikin/guruwiki/wiki#%E3%82%B0%E3%83%AB%E6%B0%91%E3%81%B8%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D)を参照してください。
 
 
 # backspace.fmとグルドンを楽しむ
 - ライブ感を楽しむ。
 	- マストドンピッカーを起動することで、ライブ放送時のグルドンのーアーカイブを見ることができます。
-	- グルドンのアーカイブリンクをこちらにまとめました。[Mastodon Picker（backspace.fmの各エピソードリンク）](https://docs.google.com/document/d/1xKJqDMakh7mkbAcH-ZhN0r6vXLiA6HUvEN4-xJEfpAo/edit?usp=sharing)
+	- グルドンのMastodon Pickerのアーカイブリンクをこちらにまとめてあります。[Mastodon Picker（backspace.fmの各エピソードリンク）](https://docs.google.com/document/d/1xKJqDMakh7mkbAcH-ZhN0r6vXLiA6HUvEN4-xJEfpAo/edit?usp=sharing)
 
 ![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
 
@@ -27,7 +29,10 @@
 		1. 左下にある、[今すぐ聴く]などから聴くことが出来ます。  
 (バージョンなどにより異なります)
  - backspace.fmライブの視聴方法  
-グルドンに参加すれば聴けるよ
+Mixlrのアプリまたは、Webページで聞くことができる。[こちらのリンクから飛べます。](http://mixlr.com/backspacefm/)
+また、グルドンのWebページを開いているときに、ライブが始まると再生できる。
+
+![グルドンのページを開いていれば再生可能](https://mstdn.guru/system/media_attachments/files/000/259/779/original/2c66f8ae652fca7b.png)
  - グルドンへの参加方法  
 ライブ中に参加できるよ（ループ分岐）
  - Discordへの参加方法  
