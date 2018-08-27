@@ -55,6 +55,8 @@ Mixlrのアプリまたは、Webページで聞くことができる。[こち�
 backspace.fmリスナーが集うマストドンインスタンス。リスナー同士のコミュニケーションに利用されています。ユーザー数 2,825人(2018年5月現在) → [詳細](https://mstdn.guru/about/more)
  - Discord  
 マストドンよりさらに濃密なコミュニケーションが行われているテキストチャットルーム。(チャンネルは予告なく変更になることがあります)
+ - [散財カウンター](http://sanzai.azurewebsites.net/)
+グルドン民の散財総額カウンター（2万円以下は散財ではない）
 
 # グル民YouTuber
  - [グル民動画リスト](https://www.youtube.com/playlist?list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D&disable_polymer=true)
