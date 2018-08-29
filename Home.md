@@ -55,6 +55,8 @@ Mixlrのアプリまたは、Webページで聞くことができる。[こち�
 backspace.fmリスナーが集うマストドンインスタンス。リスナー同士のコミュニケーションに利用されています。ユーザー数 2,825人(2018年5月現在) → [詳細](https://mstdn.guru/about/more)
  - Discord  
 マストドンよりさらに濃密なコミュニケーションが行われているテキストチャットルーム。(チャンネルは予告なく変更になることがあります)
+ - [mstdn-picker](https://rbtnn.github.io/mstdn-picker/) - Created by [なるさん](https://mstdn.guru/@rbtnn)  
+トゥートにある日付リンクはパーマリンクになっています。このアドレスに含まれる固有IDを入力することで特定の範囲を時系列に沿って再現します。これはグルドンに限らず各マストドンサーバに対応しています。
  - [散財カウンター](http://sanzai.azurewebsites.net/) - Created by [しんす](https://mstdn.guru/@shinsu)  
 グルドン民の散財総額カウンター（2万円以下は散財ではない）
 
