@@ -41,7 +41,7 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 
 ![ドリキンの設定](https://mstdn.guru/system/media_attachments/files/000/243/437/original/cddd9ebaf615de32.png)<br>[注釈](https://mstdn.guru/@drikin/100485117361448143)
 
-## 最適化メディアの解像度について<br>（自動選択よりも固定した方が品質は安定する）
+## 最適化メディアの解像度について<br>（自動選択よりも固定した方が品質は安定する...と思う）
 * オリジナル：解像度を劣化させない
 * 1/2 ハーフ：解像度を半分にする
 * 1/4 クォーター：解像度を1/4にする（UHDならFullHD相当、FullHDなら960x540）
