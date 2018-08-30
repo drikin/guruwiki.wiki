@@ -142,7 +142,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 参考：[15 分を超える動画のアップロード - パソコン - YouTube ヘルプ](https://support.google.com/youtube/answer/71673?hl=ja&co=GENIE.Platform%3DDesktop&oco=0)
 
-# Daily VLOG プロジェクト管理ワークフローの一例
+# Daily VLOG プロジェクト管理の一例
 
 1. プロジェクト名は日付・回数など連番可能にする（例：20180825#549）
 2. プロジェクト内のマスターに、BGM・SE・Fav・Sozai ビンをそれぞれ作る<br>　・マスター：フォルダとタイムラインなどを保存<br>　・BGM：音楽ファイル<br>　・SE：効果音<br>　・Fav：テンプレート素材（ENDカード）など<br>　・Sozai：今回使う素材のすべて（ストレージフォルダの内容）
