@@ -249,6 +249,18 @@
 * [#246 Google I/OとPixel2ドヤ](http://backspace.fm/episode/246/) (drikin, mazzo, yuka)
 * [#247 ずっとOculus Goのことだけ話してた](http://backspace.fm/episode/247/) (drikin, mazzo, yuka)
 * [#248 GoPro HERO6の世界線](http://backspace.fm/episode/248/) (drikin, mazzo)
+* [#249 レンダリング時間は人生](http://backspace.fm/episode/249/) (drikin, mazzo, yuka)
+* [#250 DANBOさんとWWDC 2018答え合わせ](http://backspace.fm/episode/250/) (drikin, mazzo, danbo)
+* [#251 大空はばたくドローンの翼、その名はSkydio](http://backspace.fm/episode/251/) (drikin, mazzo, yuka)
+* [#252 YouTuberの心得](http://backspace.fm/episode/252/) (drikin, mazzo, yuka)
+* [#253 次はこうなる？　サンフランシスコ最新通勤事情](http://backspace.fm/episode/253/) (drikin, mazzo, yuka)
+* [#254 ダンボさん、新MacBook Pro、eGPU、SEOを語る](http://backspace.fm/episode/254/) (drikin, mazzo, danbo)
+* [#255 アルファ散財フルサイズ](http://backspace.fm/episode/255/) (drikin, mazzo, yuka)
+* [#256 健康は気絶するほど悩ましい](http://backspace.fm/episode/256/) (drikin, mazzo)
+* [#257 会議にパソコンはいらない](http://backspace.fm/episode/257/) (drikin, mazzo, TKC)
+* [#258 トケイを早めるな！](http://backspace.fm/episode/258/) (drikin, mazzo, yuka)
+* [#259 ダンボ三兄弟で語るスレドリ2、Android Pie、次期iPhone](http://backspace.fm/episode/259/) (drikin, mazzo, danbo)
+* [#260 史上最大の散財](http://backspace.fm/episode/260/) (drikin, mazzo, yuka)
 
 # B-side
 
@@ -421,6 +433,8 @@
 * [#021 西川善司はプロゲーマーか？](http://backspace.fm/episode/z021/) (drikin, ぴちきょ, 西川善司さん)
 * [#022 衝撃のDirectXリアルタイム・レイトレーシング、その技術背景と舞台裏](http://backspace.fm/episode/z022/) (drikin, 西川善司さん)
 * [#023 アンドロドはデトロイトの夢を見るよね](http://backspace.fm/episode/z023/) (drikin, 西川善司さん)
+* [#024 映画「ハン・ソロ」をネタバレ「I know」と喋り倒す](http://backspace.fm/episode/z024/) (drikin, mazzo, 西川善司さん)
+* [#025 ラスベガスでEVO、マラネッロでスレドリ2、バンクーバーでチューリングを体験](http://backspace.fm/episode/z025/) (drikin, 西川善司さん)
 
 # Vim-side
 
@@ -457,6 +471,9 @@
 * [#026 DANBOシューティングゲームを作ったUnityエバンジェリストに聞く、Appleとの深い関係](http://backspace.fm/episode/d026/) (danbo, 簗瀬洋平さん)
 * [#027 物書堂の廣瀬則仁さんが語る、10年ぶりのegwordとAIプログラミング](http://backspace.fm/episode/d027/) (danbo, 廣瀬則仁さん)
 * [#030 元Yahoo幹部がLinkedInを日本で普及させるために考えていること](http://backspace.fm/episode/d030/) (danbo, 村上臣さん)
+* [#031 いいわけはじごくできく〜ドリキン「ダンボさん、あのeGPU、悪いけどまだ返せないんだ」](http://backspace.fm/episode/d031/) (danbo, drikin)
+* [#032 コンビニから雑誌が消える　その理由はiTunesとメルカリ](http://backspace.fm/episode/d032/) (danbo, mazzo)
+* [#033 9月12日のAppleイベントと製品戦略を徹底予想](http://backspace.fm/episode/d033/) (danbo, mazzo)
 
 # Basuke-side
 
@@ -465,3 +482,8 @@
 # Mitaimon-side
 
 * [#001 かわるビジネスリュックのここだけの話](http://backspace.fm/episode/mitaimon001/) (drikin, mazzo, いしたにまさきさん)
+
+# VidCon-side
+
+* [#001 VidCon1日目の感想とProject](http://backspace.fm/episode/vidcon001/) (drikin)
+* [#002 カリスマVloggerショーンが僕らに教えてくれたこととProject Rush](http://backspace.fm/episode/vidcon002/) (drikin, mazzo)
