@@ -1,3 +1,5 @@
+![eGPU](https://mstdn.guru/system/media_attachments/files/000/275/998/original/a85c411ad70b8d7a.png)
+
 # はじめに
 
 DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケーションです。iMovie の機能性に満足できなかったらこちらのソフトウェアをお試しください。Final Cut Pro X や Premiere CC に負けず劣らずの高機能な編集アプリケーションです。
