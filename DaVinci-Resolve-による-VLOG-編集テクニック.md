@@ -105,7 +105,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 * エフェクト > FairlightFX > Noise Reduction<br>　左上のプルダウンから Reset Noise Profile を選ぶ。<br>　Auto Speech Mode ：有効<br>　（設定値はデフォルトから変えない）<br>　![Noise Reduction](https://mstdn.guru/system/media_attachments/files/000/243/469/original/7f1af00535f1a14e.png)
 * エフェクト > FairlightFX > Vocal Channel<br>　High Pass：有効<br>　Compressor：有効<br>　（設定値はデフォルトから変えない）<br>　![Vocal Channel](https://mstdn.guru/system/media_attachments/files/000/243/470/original/a2286ca26a8f57e1.png)
 
-音声があまりにも壊れる場合は Noise Reduction を外す。
+音声があまりにも壊れる場合は Noise Reduction を外してみる。
 
 参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
 
