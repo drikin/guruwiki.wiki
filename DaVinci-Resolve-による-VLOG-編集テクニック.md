@@ -244,6 +244,12 @@ DaVinci Resolve Studio（有償版）は何ができるの？
 
 ![有償版比較](https://mstdn.guru/system/media_attachments/files/000/244/668/original/9d061ce666977836.jpg)
 
+![H.264 decode](https://mstdn.guru/system/media_attachments/files/000/276/879/original/5e5191c2017ba747.png)
+
+Windows 版で H.264 処理をする時に GPU が動いていないようなら下記の設定を確認してください。もしこの設定がない場合、有償版にアップグレードする必要があるかもしれません。Mac 版では H.264 のハードウェア処理機能が無償版に搭載されています。
+
+![GPU Setting](https://mstdn.guru/system/media_attachments/files/000/276/881/original/a98b1fd95d66bc1a.png)
+
 ## ライセンスキーに関するFAQ
 
 * **一つのアクティベーションキーで何個のライセンスを有効にできますか？**<br>**2 個まで同時に有効にできます。** これはあくまで 1 人のユーザーにラップトップとデスクトップの両方で使ってもらうことを想定した仕様となります。3 個以上同時に有効にしようとすると、すでに有効にされている 2 つのライセンスが自動的に無効にされます。<br>　
