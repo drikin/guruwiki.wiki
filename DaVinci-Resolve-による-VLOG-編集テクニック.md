@@ -246,7 +246,7 @@ DaVinci Resolve Studio（有償版）は何ができるの？
 
 ![H.264 decode](https://mstdn.guru/system/media_attachments/files/000/276/879/original/5e5191c2017ba747.png)
 
-Windows 版で H.264 処理をする時に GPU が動いていないようなら下記の設定を確認してください。もしこの設定がない場合、有償版にアップグレードする必要があるかもしれません。Mac 版では H.264 のハードウェア処理機能が無償版に搭載されています。
+Windows 版で H.264 処理をする時に GPU が動いていないようなら下記の設定を確認してください。もしこの設定がない場合、有償版にアップグレードする必要があるかもしれません。<br>Mac 版では H.264 のハードウェア処理機能が無償版に搭載されています。
 
 ![GPU Setting](https://mstdn.guru/system/media_attachments/files/000/276/881/original/a98b1fd95d66bc1a.png)
 
