@@ -14,9 +14,7 @@
 - ライブ感を楽しむ。
 	- マストドンピッカーを起動することで、ライブ放送時のグルドンのーアーカイブを見ることができます。
 	- グルドンのmstdn-pickerのアーカイブリンクをこちらにまとめてあります。ページを保存しておけば、オフラインでも見ることができますので活用しましょう。
-[mstdn-picker(backspace.fmの各エピソードリンク）](https://github.com/rbtnn/mstdn-picker)
-
-![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
+[mstdn-picker(backspace.fmの各エピソードリンク）](https://github.com/rbtnn/mstdn-picker)<br><br>![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
 
 
 # グル民への手引き
@@ -31,9 +29,7 @@
 (バージョンなどにより異なります)
  - backspace.fmライブの視聴方法  
 Mixlrのアプリまたは、Webページで聞くことができる。[こちらのリンクから飛べます。](http://mixlr.com/backspacefm/)
-また、グルドンのWebページを開いているときに、ライブが始まると再生できる。
-
-![グルドンのページを開いていれば再生可能](https://mstdn.guru/system/media_attachments/files/000/259/779/original/2c66f8ae652fca7b.png)
+また、グルドンのWebページを開いているときに、ライブが始まると再生できる。<br>![グルドンのページを開いていれば再生可能](https://mstdn.guru/system/media_attachments/files/000/259/779/original/2c66f8ae652fca7b.png)
  - グルドンへの参加方法  
 ライブ中に参加できるよ（ループ分岐）
  - Discordへの参加方法  
