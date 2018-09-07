@@ -108,6 +108,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 
 # 本編ゲストメンバー関連リンク
  - 2018年
+	 - [#261](http://backspace.fm/episode/261/)    山川記者   : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」[HP]](https://japan.cnet.com/article/35082198/)(http://www.macotakara.jp/blog/)
 	 - [#259](http://backspace.fm/episode/259/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
 	 - [#257](http://backspace.fm/episode/257/)    [TKCさん[mstdn]](https://mstdn.guru/@takeshi)  :  [still rendering[PDC]](https://itunes.apple.com/jp/podcast/still-rendering-スティル-レンダリング/id1384526571)
 	 - [#254](http://backspace.fm/episode/254/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
