@@ -220,7 +220,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 * [0:41:37](https://youtu.be/rSHQXU8s4js?t=41m37s) - 素材読み込みからのタイムライン編集
 * [0:45:52](https://youtu.be/rSHQXU8s4js?t=45m52s) - タイムライン操作のキーボードショートカット
 * [1:11:18](https://youtu.be/rSHQXU8s4js?t=1h11m18s) - カラーグレーディング編集 基本操作
-* [1:25:09](https://youtu.be/rSHQXU8s4js?t=1h25m9s) -【秘伝のタレ】映像ノイズキャンセル（有償機能）<br>![暗所ノイズ対策](https://mstdn.guru/system/media_attachments/files/000/308/149/original/cfedffa22bb88c5a.png)
+* [1:25:09](https://youtu.be/rSHQXU8s4js?t=1h25m9s) -【秘伝のタレ】映像ノイズキャンセル（有償機能）<br>　　　　　![暗所ノイズ対策](https://mstdn.guru/system/media_attachments/files/000/308/149/original/cfedffa22bb88c5a.png)
 * [1:27:05](https://youtu.be/rSHQXU8s4js?t=1h27m5s) - カラーグレーディング編集 その２
 * [1:40:23](https://youtu.be/rSHQXU8s4js?t=1h40m23s) - トイレ休憩（７分）
 * [1:47:43](https://youtu.be/rSHQXU8s4js?t=1h47m43s) - カラーグレーディング編集 その３
