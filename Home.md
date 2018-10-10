@@ -10,6 +10,7 @@
 	グルドンは他のMastodonインスタンスとは違い、[グルドン](https://mstdn.guru/about)のページで新規登録することができません。新規登録は後述の[「グル民への手引き」](https://github.com/drikin/guruwiki/wiki#%E3%82%B0%E3%83%AB%E6%B0%91%E3%81%B8%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D)を参照してください。
 
 
+
 # グル民への手引き
  - backspace.fmポッドキャストの購読方法
 	 - iOSデバイス  
@@ -44,6 +45,7 @@ Mixlrのアプリまたは、Webページで聞くことができる。[こち�
 [mstdn-picker(backspace.fmの各エピソードリンク）](https://github.com/rbtnn/mstdn-picker)<br><br>![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
 
 
+
 # グル民関連リンク
  - [backspace.fm](http://backspace.fm)  
 1週間分のテックニュースをお届けするPodcastsです。メインパーソナリティのdrikin, mazzo, yukaの3人が参加する本編。Macお宝鑑定団会長danboが様々なゲストを迎えてトークするdanbo-sideなどがあります。
@@ -60,6 +62,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [backspace.fm プレイヤー（Alexaスキル）](https://www.amazon.co.jp/dp/B07H294SKT) - Created by Shinji Nakamatsu [@snaka](https://twitter.com/snaka/status/1036723893359104000)  
 これは backspace.fm のエピソードを Amazon Echo で再生する【非公式】スキルです。<br>「アレクサ、バックスペースエフエムを開いて」と話しかけると backspace.fm で配信中の最新エピソードが再生されます。エピソードの並びは最新のエピソードを先頭に配信日の降順になっています。※ 本スキルは drikin さんの許諾を受けて作成された【非公式】なスキルです。<br>「アレクサ、バックスペースエフエムを開いて」<br>　→ 配信中の最新エピソードが再生<br>エピソード再生中に「アレクサ、次」<br>　→ 次の過去エピソードを再生<br>エピソード再生中に「アレクサ、前へ」<br>　→ 聴いてるエピソードより新しいエピソードを再生<br>「アレクサ、バックスペースエフエムで3番目のエピソードを開いて」<br>　→ 先頭から3番目のエピソードを再生<br>エピソード再生中に「アレクサ、バックスペースエフエムで10分進めて」<br>　→ 再生中のエピソードを10分進めます<br>エピソード再生中に「アレクサ、バックスペースエフエムで10分戻して」<br>　→ 再生中のエピソードを10分戻します<br>　※秒単位や時間単位は不可。分単位で指示してください。<br>「アレクサストップ」<br>　→ 停止・一時停止<br>「アレクサ再開」<br>　→ 再生再開(数分後までは可能だが、数時間後とかは無理と思われます）<br>注意：倍速再生には非対応です。
 
+
 # グル民YouTuber
  - [グル民動画リスト](https://www.youtube.com/playlist?list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D&disable_polymer=true)
 
@@ -69,6 +72,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 	 - [NK(guru)](https://mstdn.guru/@nick) : [nakano koumuten](https://www.youtube.com/user/nakanokoumuten)
 	 - [4mo6（しもむ）](https://mstdn.guru/@4mo6) : [channel 4mo6](https://www.youtube.com/channel/UCvUORPVI7YQUMnN03999NTQ/featured)
 	 - ...
+
 
 # オフ会の軌跡
  - backspace.fm 第二回 ミートアップ - 大阪編 - レポート #backspacefm | レポート | Macお宝鑑定団 blog（羅針盤） http://www.macotakara.jp/blog/report/entry-30301.html
