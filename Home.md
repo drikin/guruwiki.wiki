@@ -10,13 +10,6 @@
 	グルドンは他のMastodonインスタンスとは違い、[グルドン](https://mstdn.guru/about)のページで新規登録することができません。新規登録は後述の[「グル民への手引き」](https://github.com/drikin/guruwiki/wiki#%E3%82%B0%E3%83%AB%E6%B0%91%E3%81%B8%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D)を参照してください。
 
 
-# backspace.fmとグルドンを楽しむ
-- ライブ感を楽しむ。
-	- マストドンピッカーを起動することで、ライブ放送時のグルドンのーアーカイブを見ることができます。
-	- グルドンのmstdn-pickerのアーカイブリンクをこちらにまとめてあります。ページを保存しておけば、オフラインでも見ることができますので活用しましょう。
-[mstdn-picker(backspace.fmの各エピソードリンク）](https://github.com/rbtnn/mstdn-picker)<br><br>![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
-
-
 # グル民への手引き
  - backspace.fmポッドキャストの購読方法
 	 - iOSデバイス  
@@ -43,6 +36,13 @@ Mixlrのアプリまたは、Webページで聞くことができる。[こち�
 リストに追加されたカレンダーの右にある▼から通知を編集できます。
 		1. 「新しい予定」のメールにチェックすると、あなたのGoogleアカウントに配信予定が通知されるようになります。
 	 - こちらの iCal形式の公開URL [.ics](https://calendar.google.com/calendar/ical/je3ul6a9tp9esq6efrouf1ht6c%40group.calendar.google.com/public/basic.ics) をクリックすることで、いつも使っているカレンダーアプリに配信スケジュールを登録することも出来ます。
+
+# backspace.fmとグルドンを楽しむ
+- ライブ感を楽しむ。
+	- マストドンピッカーを起動することで、ライブ放送時のグルドンのーアーカイブを見ることができます。
+	- グルドンのmstdn-pickerのアーカイブリンクをこちらにまとめてあります。ページを保存しておけば、オフラインでも見ることができますので活用しましょう。
+[mstdn-picker(backspace.fmの各エピソードリンク）](https://github.com/rbtnn/mstdn-picker)<br><br>![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
+
 
 # グル民関連リンク
  - [backspace.fm](http://backspace.fm)  
