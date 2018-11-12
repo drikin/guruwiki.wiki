@@ -236,6 +236,14 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 * [2:32:31](https://youtu.be/rSHQXU8s4js?t=2h32m31s) -【おかわり】サチュレーションMAX技法
 * [2:35:49](https://youtu.be/rSHQXU8s4js?t=2h35m49s) - 散財ライブ
 
+## DaVinci Resolve 講座 (2018.11.10)
+
+* [3:41:35](https://youtu.be/rSqQW4-JT08?t=3h41m35s) - BMPCC4K データの吸い出し
+* [3:54:50](https://youtu.be/rSqQW4-JT08?t=3h54m50s) - カラグレ講座
+* [3:59:20](https://youtu.be/rSqQW4-JT08?t=3h59m20s) - カラグレオペレーションの例<br>まず3ノードを追加（Alt+S）<br>1つ目、ホワイトバランスの調整<br>2つ目、カーブでコントラストを調整<br>3つ目、LUTは後段にかける<br>4つ目、シャープネスは最後にかける<br>マウスクリックでカラグレを他のカットに適用
+* [4:05:49](https://youtu.be/rSqQW4-JT08?t=4h05m49s) - タイムラインの書き出し<br>DNxHRで書き出すと爆速いける
+* [4:09:14](https://youtu.be/rSqQW4-JT08?t=4h09m14s) - ffmpegで再エンコード
+
 # DaVinci Resolve Studio
 
 DaVinci Resolve Studio（有償版）は何ができるの？
