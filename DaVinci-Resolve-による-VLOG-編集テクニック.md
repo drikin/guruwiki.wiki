@@ -271,3 +271,24 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 細かい設定の意味や用語について再確認できる日本語資料はこちら。
 
 [Resolve日本語解説書を公開します – yamaqblog](http://mount-q.com/yamaqblog/archives/429)
+
+# 完全なアンインストール for macOS
+
+アップデートなどで心機一転、クリーンな環境でスタートするための完全なアンインストール方法です。
+
+通常はインストーラのディスクイメージにあるアンインストーラを実行すれば問題ありません。<br>/Volumes/Blackmagic DaVinci Resolve/Uninstall Resolve.app
+
+アップデートなどで再インストールする場合は、プロジェクト設定が飛んでるかもしれませんので必ず再確認！
+
+## ゴミファイルのアンインストール
+
+* /Library/Application Support/Blackmagic Design（ローカルプロジェクト含む）
+* /Library/Preferences/Blackmagic Design
+* ~/Documents/Blackmagic Design（DesktopVideo 関連フォルダ含む）
+* ~/Documents/DaVinci Resolve
+* ~/Library/Application Support/Blackmagic Design
+* ~/Library/Preferences/com.blackmagic-design.DaVinciResolve.plist
+* ~/Library/Preferences/com.blackmagic-design.DaVinciResolveWelcome.plist
+
+
+
