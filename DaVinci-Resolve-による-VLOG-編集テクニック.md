@@ -1,5 +1,21 @@
 ![eGPU](https://mstdn.guru/system/media_attachments/files/000/275/998/original/a85c411ad70b8d7a.png)
 
+## 目次
+
+* [はじめに](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB)
+* [プロジェクトの初期設定](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)
+* [編集素材の最適化](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B7%A8%E9%9B%86%E7%B4%A0%E6%9D%90%E3%81%AE%E6%9C%80%E9%81%A9%E5%8C%96)
+* [別録り音声との同期（Auto Sync Audio）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E5%88%A5%E9%8C%B2%E3%82%8A%E9%9F%B3%E5%A3%B0%E3%81%A8%E3%81%AE%E5%90%8C%E6%9C%9Fauto-sync-audio)
+* [音量の自動調整](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E9%9F%B3%E9%87%8F%E3%81%AE%E8%87%AA%E5%8B%95%E8%AA%BF%E6%95%B4)
+* [VLOG 向け音声加工（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog-%E5%90%91%E3%81%91%E9%9F%B3%E5%A3%B0%E5%8A%A0%E5%B7%A5%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
+* [映像の手ブレ補正（クリップごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%81%AE%E6%89%8B%E3%83%96%E3%83%AC%E8%A3%9C%E6%AD%A3%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%94%E3%81%A8)
+* [最終成果物を書き出す（4Kも可能）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%9C%80%E7%B5%82%E6%88%90%E6%9E%9C%E7%89%A9%E3%82%92%E6%9B%B8%E3%81%8D%E5%87%BA%E3%81%994k%E3%82%82%E5%8F%AF%E8%83%BD)
+* [Daily VLOG プロジェクト管理の一例](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#daily-vlog-%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E7%AE%A1%E7%90%86%E3%81%AE%E4%B8%80%E4%BE%8B)
+* [VLOG編集基礎講座](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog%E7%B7%A8%E9%9B%86%E5%9F%BA%E7%A4%8E%E8%AC%9B%E5%BA%A7)
+* [DaVinci Resolve Studio](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#davinci-resolve-studio)
+* [有用な日本語資料](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%9C%89%E7%94%A8%E3%81%AA%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%B3%87%E6%96%99)
+* [完全なアンインストール for macOS](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E5%AE%8C%E5%85%A8%E3%81%AA%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-for-macos)
+
 # はじめに
 
 DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケーションです。iMovie の機能性に満足できなかったらこちらのソフトウェアをお試しください。Final Cut Pro X や Premiere CC に負けず劣らずの高機能な編集アプリケーションです。
@@ -210,7 +226,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 全部見せます Davinci Resolve 15によるVLOG編集講座ライブ - YouTube<br>https://www.youtube.com/watch?v=rSHQXU8s4js
 
-## 目次
+## 基礎講座 目次
 
 * [0:08:00](https://youtu.be/rSHQXU8s4js?t=8m) - DaVinci Resolve の紹介
 * [0:13:20](https://youtu.be/rSHQXU8s4js?t=13m20s) - SDカードの取り込みについて
