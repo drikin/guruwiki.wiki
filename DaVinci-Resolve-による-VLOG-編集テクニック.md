@@ -295,6 +295,8 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 
 [サポートセンター | Blackmagic Design](https://www.blackmagicdesign.com/jp/support/family/davinci-resolve-and-fusion)
 
+![最新ダウンロード](https://mstdn.guru/system/media_attachments/files/000/347/982/original/a39c0e6b5aa2d27b.png?1542181260)
+
 # 完全なアンインストール for macOS
 
 アップデートなどで心機一転、クリーンな環境でスタートするための完全なアンインストール方法です。通常はインストーラのディスクイメージにあるアンインストーラを実行すれば問題ありません。
