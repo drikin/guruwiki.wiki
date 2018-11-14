@@ -95,6 +95,8 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 	 - Danbo-side   [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）[HP]](http://www.macotakara.jp/blog/)
 	 - G-side  
 		 -  [Yuka[mstdn]](https://mstdn.guru/@yuka) 
+		 -  松澤亜美（Ami）さん
+		 -  Seikoさん
 		 -  [草野絵美さん[tw]](https://twitter.com/emikusano) 
 		 -  [石井リナさん[tw]](https://twitter.com/rina_ishii_99) 
 		 -  [三浦茜さん[tw]](https://twitter.com/akaney) 
