@@ -116,6 +116,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 
 # 本編ゲストメンバー関連リンク
  - 2018年
+	 - [#269](http://backspace.fm/episode/269/)    [上野美香さん[tw]](https://twitter.com/mikamika59)    : [「TETRiS EFFECT」[HP]](https://www.tetriseffect.game/ja/) , [「CODE BLUE 2018」[HP]](https://codeblue.jp/2018/)
 	 - [#265](http://backspace.fm/episode/265/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
 	 - [#261](http://backspace.fm/episode/261/)    山川記者   : [【ゆとり記者の古モノ修理記】キヤノン史に残るコンパクトカメラ「キヤノネット」[HP]](https://japan.cnet.com/article/35082198/)(http://www.macotakara.jp/blog/)
 	 - [#259](http://backspace.fm/episode/259/)    [DANBOさん[tw]](https://twitter.com/idanbo)  : [Macお宝鑑定団 blog（羅針盤）](http://www.macotakara.jp/blog/)
