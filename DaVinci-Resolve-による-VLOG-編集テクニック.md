@@ -288,6 +288,12 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 
 [Resolve日本語解説書を公開します – yamaqblog](http://mount-q.com/yamaqblog/archives/429)
 
+# ソフトウェアアップデート
+
+最新のソフトウェアアップデートはサポートページから入手することが出来ます。
+
+[サポートセンター | Blackmagic Design](https://www.blackmagicdesign.com/jp/support/family/davinci-resolve-and-fusion)
+
 # 完全なアンインストール for macOS
 
 アップデートなどで心機一転、クリーンな環境でスタートするための完全なアンインストール方法です。通常はインストーラのディスクイメージにあるアンインストーラを実行すれば問題ありません。
