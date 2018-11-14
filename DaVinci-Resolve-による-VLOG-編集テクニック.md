@@ -274,13 +274,13 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 
 # 完全なアンインストール for macOS
 
-アップデートなどで心機一転、クリーンな環境でスタートするための完全なアンインストール方法です。
+アップデートなどで心機一転、クリーンな環境でスタートするための完全なアンインストール方法です。通常はインストーラのディスクイメージにあるアンインストーラを実行すれば問題ありません。
 
-通常はインストーラのディスクイメージにあるアンインストーラを実行すれば問題ありません。<br>/Volumes/Blackmagic DaVinci Resolve/Uninstall Resolve.app
+/Volumes/Blackmagic DaVinci Resolve/Uninstall Resolve.app
 
 アップデートなどで再インストールする場合は、プロジェクト設定が飛んでるかもしれませんので必ず再確認！
 
-## ゴミファイルのアンインストール
+## ゴミ(設定)ファイルのアンインストール
 
 * /Library/Application Support/Blackmagic Design（ローカルプロジェクト含む）
 * /Library/Preferences/Blackmagic Design
