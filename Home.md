@@ -58,7 +58,7 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
  - [mstdn-picker](https://rbtnn.github.io/mstdn-picker/) - Created by [なるさん](https://mstdn.guru/@rbtnn)  
 トゥートにある日付リンクはパーマリンクになっています。このアドレスに含まれる固有IDを入力することで特定の範囲を時系列に沿って再現します。これはグルドンに限らず各マストドンインスタンスに対応しています。
  - [GuruTV](http://gurudn.club/GuruTV) - Created by [しんす](https://mstdn.guru/@shinsu)  
-YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のスケジュールと登録確認することが出来ます。直近のプレミア動画をみたいときに便利です。過去分の番組も閲覧できますので、YouTubeの機能であるチャットプレビューを併用すれば、プレミア配信時の雰囲気を味わえます。
+YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のスケジュールの確認と登録することが出来ます。直近のプレミア動画をみたいときに便利です。過去分の番組も閲覧できますので、YouTubeの機能であるチャットプレビューを併用すれば、プレミア配信時の雰囲気を味わえます。
  - [散財カウンター](http://gurudn.club/Sanzai) - Created by [しんす](https://mstdn.guru/@shinsu)  
 グルドン民の散財総額カウンター（2万円以下は散財ではない）
  - [backspace.fm プレイヤー（Alexaスキル）](https://www.amazon.co.jp/dp/B07H294SKT) - Created by Shinji Nakamatsu [@snaka](https://twitter.com/snaka/status/1036723893359104000)  
