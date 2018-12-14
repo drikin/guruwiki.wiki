@@ -261,6 +261,18 @@
 * [#258 トケイを早めるな！](http://backspace.fm/episode/258/) (drikin, mazzo, yuka)
 * [#259 ダンボ三兄弟で語るスレドリ2、Android Pie、次期iPhone](http://backspace.fm/episode/259/) (drikin, mazzo, danbo)
 * [#260 史上最大の散財](http://backspace.fm/episode/260/) (drikin, mazzo, yuka)
+* [#261 フルサイズミラーレス戦国時代がやってきた](http://backspace.fm/episode/261/) (drikin, mazzo, yuka, 山川晶之さん)
+* [#262 親バカならフルサイズ買うしかない？](http://backspace.fm/episode/262/) (drikin, mazzo, yuka)
+* [#263 「GoPro HERO7だけでVlog」を始める理由](http://backspace.fm/episode/263/) (drikin, mazzo)
+* [#264 GoPro HERO7以外の話をしよう](http://backspace.fm/episode/264/) (drikin, mazzo, yuka)
+* [#265 西川善司さん緊急参加！　TGSを振り返る](http://backspace.fm/episode/265/) (drikin, mazzo, 西川善司さん)
+* [#266 2018年散財の旅](http://backspace.fm/episode/266/) (drikin, mazzo)
+* [#267 #AdobeMAX で@drikinと@yukaohishiが得たもの](http://backspace.fm/episode/267/) (drikin, mazzo, yuka)
+* [#268 iPhone XS MaxとPixel 3を2台持ちして分かったこと](http://backspace.fm/episode/268/) (drikin, mazzo)
+* [#269 上野美香さんと語る「テトリス・エフェクト」](http://backspace.fm/episode/269/) (drikin, mazzo, yuka, 上野美香さん)
+* [#270 僕らが新iPad Proを見送る理由](http://backspace.fm/episode/270/) (drikin, mazzo)
+* [#271 Osmo Pocket予約した？　善司さん4K/8K放送語る](http://backspace.fm/episode/271/) (drikin, mazzo, 西川善司さん)
+* [#272 ブラウザエンジン三国志に激変　甲斐さんと初期メンバーまったりトーク](http://backspace.fm/episode/272/) (drikin, mazzo, kai3)
 
 # B-side
 
@@ -391,6 +403,7 @@
 * [#125 CESテピピック](http://backspace.fm/episode/b125/) (drikin, mazzo)
 * [#126 ハワイ帰りのドリキン、散財潔白を主張](http://backspace.fm/episode/b126/) (drikin, mazzo)
 * [#127 Oculus Goと紙パンツとA7III](http://backspace.fm/episode/b127/) (drikin, mazzo)
+* [#128 突発復活B-side、世紀末SF](http://backspace.fm/episode/b128/) (drikin, mazzo)
 
 # G-side
 
@@ -401,6 +414,7 @@
 * [#006 藤井悠夏さんと語る、アジアのウェディングフォト事情と起業](http://backspace.fm/episode/g006/) (yuka, 高橋クロエさん, 藤井悠夏さん)
 * [#007 三浦茜さんと語る、愛と気になるサービス解説](http://backspace.fm/episode/g007/) (yuka, 高橋クロエさん, 三浦茜さん)
 * [#008 Netflixへの愛を語り尽くす](http://backspace.fm/episode/g008/) (yuka, 石井リナさん, 草野絵美さん)
+* [#009 松澤亜美さんと語る、シリコンバレーで感じた矛盾と発見](http://backspace.fm/episode/g009/) (yuka, 松澤亜美さん, Seikoさん)
 
 # T-side
 
@@ -470,10 +484,17 @@
 * [#025 韓国のApple事情とiOS周辺機器とBelkinと](http://backspace.fm/episode/d025/) (danbo, 石井靖人さん)
 * [#026 DANBOシューティングゲームを作ったUnityエバンジェリストに聞く、Appleとの深い関係](http://backspace.fm/episode/d026/) (danbo, 簗瀬洋平さん)
 * [#027 物書堂の廣瀬則仁さんが語る、10年ぶりのegwordとAIプログラミング](http://backspace.fm/episode/d027/) (danbo, 廣瀬則仁さん)
+* [#028 Apple Store日本の歴史を元・中の人と語り尽くす](http://backspace.fm/episode/d028/) (danbo, 山川雅広さん)
+* [#029 急上昇YouTuberのりごとーさんとYouTube談義](http://backspace.fm/episode/d029/) (danbo, のりごとーさん)
 * [#030 元Yahoo幹部がLinkedInを日本で普及させるために考えていること](http://backspace.fm/episode/d030/) (danbo, 村上臣さん)
 * [#031 いいわけはじごくできく〜ドリキン「ダンボさん、あのeGPU、悪いけどまだ返せないんだ」](http://backspace.fm/episode/d031/) (danbo, drikin)
 * [#032 コンビニから雑誌が消える　その理由はiTunesとメルカリ](http://backspace.fm/episode/d032/) (danbo, mazzo)
 * [#033 9月12日のAppleイベントと製品戦略を徹底予想](http://backspace.fm/episode/d033/) (danbo, mazzo)
+* [#034 iPhone XS/XR、Apple Watch Series 4について今DANBOさんが知っていることの一部](http://backspace.fm/episode/d034/) (danbo, mazzo)
+* [#035 iPhoneケース展でiPhone XS/XS Max/XR、Apple Watch Series 4の裏側トーク](http://backspace.fm/episode/d035/) (danbo, g.O.R.iさん, Linkman)
+* [#036 SIGMA山木和人社長があらゆる疑問に答えてくれた](http://backspace.fm/episode/d036/) (danbo, SIGMA山木和人社長)
+* [#037 USB-C iPad Pro、13" MacBook - NYC Apple Special Eventのシナリオを予想する](http://backspace.fm/episode/d037/) (danbo, mazzo)
+* [#038 更新されたもの、されなかったもの　マニアたちがApple製品＆サービスを語る](http://backspace.fm/episode/d038/) (danbo, iをありがとう, PBWEB.jp ほしいちさん, Linkman)
 
 # Basuke-side
 
