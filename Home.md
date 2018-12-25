@@ -77,11 +77,12 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 # オフ会の軌跡
  - backspace.fm 第二回 ミートアップ - 大阪編 - レポート #backspacefm | レポート | Macお宝鑑定団 blog（羅針盤） http://www.macotakara.jp/blog/report/entry-30301.html
  - 2017/12/04 [[Backspace.fm 大忘年会]]
- - 2018/8/25 [[Backspace.fm グルドンミートアップ（Kabaさんが盛り上げちゃうよ！） in Fukuoka]](https://www.evernote.com/l/AAPxVUcgJopAs5AzjIyU_a-2KD_61Mcs3cc) 
- - 2018/9/6 [[Backspace.fm グルドンミートアップ（TJさん、バスターさん来福記念） in Fukuoka]](https://www.evernote.com/l/AANUAFXPtCJKuYYsfEiSLvFu6aDDur1UTD8) 
- - 2018/12/4 [[Backspace.fm グルドンミートアップ（シンゴさん歓迎会） in Fukuoka]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
- - 2018/12/15 [[Backspace.fm グルドンミートアップ（忘年会+F.Takahiroさん歓迎会） in Fukuoka]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
- - 2018/12/ [[Backspace.fm グルドンミートアップ（忘年会） in Kagoshima]](https://www.evernote.com/shard/s3/sh/ec33797d-5506-492d-96e5-b255aa802360/66a01e6dc075121f548c7b0be94acfff) 
+ - 2018/8/25 [[Backspace.fm グルドンミートアップ（Kabaさんが盛り上げちゃうよ！） in 福岡]](https://www.evernote.com/l/AAPxVUcgJopAs5AzjIyU_a-2KD_61Mcs3cc) 
+ - 2018/9/6 [[Backspace.fm グルドンミートアップ（TJさん、バスターさん来福記念） in 福岡]](https://www.evernote.com/l/AANUAFXPtCJKuYYsfEiSLvFu6aDDur1UTD8) 
+ - 2018/10/11 [[Backspace.fm グルドンミートアップ in 久留米]](https://www.evernote.com/l/AANUAFXPtCJKuYYsfEiSLvFu6aDDur1UTD8) 
+ - 2018/12/4 [[Backspace.fm グルドンミートアップ（シンゴさん歓迎会） in 福岡]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
+ - 2018/12/15 [[Backspace.fm グルドンミートアップ（忘年会+F.Takahiroさん歓迎会） in 福岡]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
+ - 2018/12/ [[Backspace.fm グルドンミートアップ（忘年会） in 鹿児島]](https://www.evernote.com/shard/s3/sh/ec33797d-5506-492d-96e5-b255aa802360/66a01e6dc075121f548c7b0be94acfff) 
 
 - ...
 
