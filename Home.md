@@ -80,6 +80,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
  - 2018/7/13 [Backspace.fm グルドンミートアップ in 東京（秋葉原）]
  - 2018/7/15 [Backspace.fm グルドンミートアップ in 東京（築地）]
  - 2018/7/18 [Backspace.fm グルドンミートアップ（drikinさん、mazzoさんも参加！） in 東京（品川）]
+ - 2018/7/21 [Backspace.fm グルドンミートアップ（AUGM鹿児島オフ） in 鹿児島]
  - 2018/7/29 [Backspace.fm グルドンミートアップ（肉の日オフ） in 東京]
  - 2018/8/18 [Backspace.fm グルドンミートアップ（otukahiさんワニさんでグルキャン） in 静岡]
  - 2018/8/19 [Backspace.fm グルドンミートアップ（グルキャン後に一ノ瀬さんオフ） in 静岡]
