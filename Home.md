@@ -81,6 +81,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
  - 2018/9/6 [[Backspace.fm グルドンミートアップ（TJさん、バスターさん来福記念） in 福岡]](https://www.evernote.com/l/AANUAFXPtCJKuYYsfEiSLvFu6aDDur1UTD8) 
  - 2018/9/16 [Backspace.fm グルドンミートアップ in 関西]
  - 2018/10/06 [Backspace.fm グルドンミートアップ in 関西]
+ - 2018/10/08 [Backspace.fm グルドンミートアップ（TKCさんオフ） in 東京]
  - 2018/10/20-21 [Backspace.fm グルドンミートアップ（グルキャン） in ふもとっぱら]
  - 2018/10/11 [[Backspace.fm グルドンミートアップ in 久留米]](https://www.evernote.com/shard/s3/sh/c5276b6c-d427-4d74-834a-727023ad620a/fdb7751eae1a12edb76ad419151459cf) 
  - 2018/11/20 [Backspace.fm グルドンミートアップ（Adobe MAX Japan 2018） in 東京]
