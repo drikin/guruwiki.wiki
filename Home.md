@@ -77,6 +77,9 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 # オフ会の軌跡
  - backspace.fm 第二回 ミートアップ - 大阪編 - レポート #backspacefm | レポート | Macお宝鑑定団 blog（羅針盤） http://www.macotakara.jp/blog/report/entry-30301.html
  - 2017/12/04 [[Backspace.fm 大忘年会]]
+ - 2018/7/13 [Backspace.fm グルドンミートアップ（秋葉原） in 東京]
+ - 2018/7/15 [Backspace.fm グルドンミートアップ（drikinさん、mazzoさんも参加！） in 東京]
+ - 2018/7/18 [Backspace.fm グルドンミートアップ in 東京]
  - 2018/8/18 [Backspace.fm グルドンミートアップ（otukahiさんワニさんでグルキャン） in 静岡]
  - 2018/8/19 [Backspace.fm グルドンミートアップ（グルキャン後に一ノ瀬さんオフ） in 静岡]
  - 2018/8/25 [[Backspace.fm グルドンミートアップ（Kabaさんが盛り上げちゃうよ！） in 福岡]](https://www.evernote.com/l/AAPxVUcgJopAs5AzjIyU_a-2KD_61Mcs3cc) 
