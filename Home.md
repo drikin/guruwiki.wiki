@@ -83,7 +83,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
  - 2018/12/4 [[Backspace.fm グルドンミートアップ（シンゴさん歓迎会） in 福岡]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
  - 2018/12/15 [[Backspace.fm グルドンミートアップ（忘年会+F.Takahiroさん歓迎会） in 福岡]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
  - 2018/12/18 [[Backspace.fm グルドンミートアップ（忘年会） in 鹿児島]](https://www.evernote.com/shard/s3/sh/ec33797d-5506-492d-96e5-b255aa802360/66a01e6dc075121f548c7b0be94acfff) 
-
+ - 2018/12/21 [[Backspace.fm グルドンミートアップ in 関西]]
 - ...
 
 # レギュラーメンバー関連リンク
