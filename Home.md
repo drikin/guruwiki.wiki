@@ -77,7 +77,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 # オフ会の軌跡
  - backspace.fm 第二回 ミートアップ - 大阪編 - レポート #backspacefm | レポート | Macお宝鑑定団 blog（羅針盤） http://www.macotakara.jp/blog/report/entry-30301.html
  - 2017/12/04 [[Backspace.fm 大忘年会]]
- - 2018/8/18 [Backspace.fm グルドンミートアップ（otukahiさんワニさんでグルキャン） in ふもとっぱら]
+ - 2018/8/18 [Backspace.fm グルドンミートアップ（otukahiさんワニさんでグルキャン） in 静岡]
  - 2018/8/19 [Backspace.fm グルドンミートアップ（グルキャン後に一ノ瀬さんオフ） in 静岡]
  - 2018/8/25 [[Backspace.fm グルドンミートアップ（Kabaさんが盛り上げちゃうよ！） in 福岡]](https://www.evernote.com/l/AAPxVUcgJopAs5AzjIyU_a-2KD_61Mcs3cc) 
  - 2018/8/25 [Backspace.fm グルドンミートアップ（Rockbottom Podcastオフ） in 東京]
@@ -89,7 +89,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
  - 2018/9/29 [Backspace.fm グルドンミートアップ in 名古屋]
  - 2018/10/06 [Backspace.fm グルドンミートアップ（一ノ瀬さんオフ） in 関西]
  - 2018/10/08 [Backspace.fm グルドンミートアップ（TKCさんオフ） in 東京]
- - 2018/10/20-21 [Backspace.fm グルドンミートアップ（グルキャン） in ふもとっぱら]
+ - 2018/10/20-21 [Backspace.fm グルドンミートアップ（グルキャン） in 静岡]
  - 2018/10/11 [[Backspace.fm グルドンミートアップ in 久留米]](https://www.evernote.com/shard/s3/sh/c5276b6c-d427-4d74-834a-727023ad620a/fdb7751eae1a12edb76ad419151459cf) 
  - 2018/11/20 [Backspace.fm グルドンミートアップ（Adobe MAX Japan 2018） in 東京]
  - 2018/12/4 [[Backspace.fm グルドンミートアップ（シンゴさん歓迎会） in 福岡]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
