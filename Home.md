@@ -93,6 +93,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
  - 2018/05/13 [Backspace.fm グルドンミートアップ（ToAさん歓迎会） in 東京]
  - 2018/05/14 [Backspace.fm グルドンミートアップ（スーパーコンシューマー ユーザーミーティング！ ） in 東京]
  - 2018/05/31 [[Backspace.fm グルドンミートアップ（つのっちオフ） in 鹿児島]](https://www.youtube.com/watch?v=BUOQZyF0ESM&t=9s&index=948&list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D)
+ - 2018/06/07 [Backspace.fm グルドンミートアップ（神保町カレーの会） in 東京（神保町）]
  - 2018/07/04 [Backspace.fm グルドンミートアップ（わたろーさんオフ） in 東京（四谷）]
  - 2018/07/05 [Backspace.fm グルドンミートアップ（やすさんオフ） in 大阪]
  - 2018/07/06 [Backspace.fm グルドンミートアップ in 東京（八重洲）]
