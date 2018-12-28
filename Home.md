@@ -80,7 +80,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
  - 2017/08/11 [Backspace.fm ミートアップ（KentoonさんぴちきょさんWataxxxさんオフ） in 東京（高田馬場）]
  - 2017/09/03 [Backspace.fm ミートアップ（ジンバル友の会） in 東京]
  - 2017/11/04 [Backspace.fm ミートアップ（突発オフ） in 東京（品川）]
- - 2017/12/02 [[Backspace.fm ミートアップ（大忘年会）]](https://blog.backspace.fm/backspace-fm-大忘年会を東京で行いました-28a863ce6ad5）
+ - 2017/12/02 [[Backspace.fm 大忘年会]]
  - 2018/01/14 [Backspace.fm グルドンミートアップ（新年会、反省会、誕生会、マネージャー就任祝賀会） in 東京]
  - 2018/02/22 [Backspace.fm グルドンミートアップ（Wataxxxさんやすさんオフ） in 東京]
  - 2018/03/03 [Backspace.fm グルドンミートアップ（CP+へotukahiさんとちゃんなおさん） in 東京]
