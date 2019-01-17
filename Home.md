@@ -76,7 +76,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 
 # オフ会の軌跡
  - 2015年
-	 - 2015/10/03 [Yelp×backspace.fm リスナー集まれ！オフ会！](https://www.yelp.co.jp/events/%E6%96%B0%E5%AE%BF%E5%8C%BA-%E5%8F%82%E5%8A%A0%E3%80%86%E5%88%87%E6%B8%88-yelp-backspace-fm-%E3%83%AA%E3%82%B9%E3%83%8A%E3%83%BC%E9%9B%86%E3%81%BE%E3%82%8C-%E3%82%AA%E3%83%95%E4%BC%9A)
+	 - 2015/10/03 Yelp×backspace.fm リスナー集まれ！オフ会！[東京](https://www.yelp.co.jp/events/%E6%96%B0%E5%AE%BF%E5%8C%BA-%E5%8F%82%E5%8A%A0%E3%80%86%E5%88%87%E6%B8%88-yelp-backspace-fm-%E3%83%AA%E3%82%B9%E3%83%8A%E3%83%BC%E9%9B%86%E3%81%BE%E3%82%8C-%E3%82%AA%E3%83%95%E4%BC%9A)　：　[京都](https://www.yelp.co.jp/events/京都市-yelp-backspace-fm-リスナー集まれ-オフ会-京都支店-15名限定)
  - 2016年
 	 - 2016/07/09 backspace.fm 第二回 ミートアップ - 大阪編 - レポート #backspacefm | レポート | Macお宝鑑定団 blog（羅針盤） http://www.macotakara.jp/blog/report/entry-30301.html
  - 2017年
