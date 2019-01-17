@@ -126,6 +126,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
  - 2018/12/18 [[Backspace.fm グルドンミートアップ（忘年会） in 鹿児島]](https://www.evernote.com/shard/s3/sh/ec33797d-5506-492d-96e5-b255aa802360/66a01e6dc075121f548c7b0be94acfff) 
  - 2018/12/21 [Backspace.fm グルドンミートアップ in 関西]
  - 2018/12/28 [Backspace.fm グルドンミートアップ（daruimonさんオフ） in 東京（秋葉原）]
+ - 2019/1/12 [Backspace.fm グルドンミートアップ（daruimonさんオフ） in 東京（秋葉原）]
 - ...
 
 # レギュラーメンバー関連リンク
