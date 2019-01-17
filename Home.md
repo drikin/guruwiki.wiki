@@ -76,11 +76,13 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 
 # オフ会の軌跡
  - backspace.fm 第二回 ミートアップ - 大阪編 - レポート #backspacefm | レポート | Macお宝鑑定団 blog（羅針盤） http://www.macotakara.jp/blog/report/entry-30301.html
- - 2017/07/23 [Backspace.fm ミートアップ（ミカドオフ） in 東京]
- - 2017/08/11 [Backspace.fm ミートアップ（KentoonさんぴちきょさんWataxxxさんオフ） in 東京（高田馬場）]
- - 2017/09/03 [Backspace.fm ミートアップ（ジンバル友の会） in 東京]
- - 2017/11/04 [Backspace.fm ミートアップ（突発オフ） in 東京（品川）]
- - 2017/12/02 [[Backspace.fm 大忘年会]]
+ - 2017年
+	 - 2017/07/23 [Backspace.fm ミートアップ（ミカドオフ） in 東京]
+	 - 2017/08/11 [Backspace.fm ミートアップ（KentoonさんぴちきょさんWataxxxさんオフ） in 東京（高田馬場）]
+	 - 2017/09/03 [Backspace.fm ミートアップ（ジンバル友の会） in 東京]
+	 - 2017/11/04 [Backspace.fm ミートアップ（突発オフ） in 東京（品川）]
+	 - 2017/12/02 [[Backspace.fm 大忘年会]]
+ - 2018年
  - 2018/01/14 [Backspace.fm グルドンミートアップ（新年会、反省会、誕生会、マネージャー就任祝賀会） in 東京]
  - 2018/02/22 [Backspace.fm グルドンミートアップ（Wataxxxさんやすさんオフ） in 東京]
  - 2018/03/03 [Backspace.fm グルドンミートアップ（CP+へotukahiさんとちゃんなおさん） in 東京]
@@ -120,13 +122,14 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
  - 2018/10/11 [[Backspace.fm グルドンミートアップ in 久留米]](https://www.evernote.com/shard/s3/sh/c5276b6c-d427-4d74-834a-727023ad620a/fdb7751eae1a12edb76ad419151459cf) 
  - 2018/10/14 [Backspace.fm グルドンミートアップ（薪割りオフ） in 岐阜県]
  - 2018/11/20 [Backspace.fm グルドンミートアップ（Adobe MAX Japan 2018） in 東京]
- - 2018/12/04 [[Backspace.fm グルドンミートアップ（シンゴさん歓迎会） in 福岡]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
- - 2018/12/11 [Backspace.fm ミートアップ（ダンボさんを囲む会） in 東京（渋谷）]
- - 2018/12/15 [[Backspace.fm グルドンミートアップ（忘年会+F.Takahiroさん歓迎会） in 福岡]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
- - 2018/12/18 [[Backspace.fm グルドンミートアップ（忘年会） in 鹿児島]](https://www.evernote.com/shard/s3/sh/ec33797d-5506-492d-96e5-b255aa802360/66a01e6dc075121f548c7b0be94acfff) 
- - 2018/12/21 [Backspace.fm グルドンミートアップ in 関西]
- - 2018/12/28 [Backspace.fm グルドンミートアップ（daruimonさんオフ） in 東京（秋葉原）]
- - 2019/1/12 [Backspace.fm グルドンミートアップ（daruimonさんオフ） in 東京（秋葉原）]
+	 - 2018/12/04 [[Backspace.fm グルドンミートアップ（シンゴさん歓迎会） in 福岡]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
+	 - 2018/12/11 [Backspace.fm ミートアップ（ダンボさんを囲む会） in 東京（渋谷）]
+	 - 2018/12/15 [[Backspace.fm グルドンミートアップ（忘年会+F.Takahiroさん歓迎会） in 福岡]](https://www.evernote.com/shard/s3/sh/fc6e9f73-a5a3-4c94-a91d-690dcc6228e9/10fa2071f4f896d53342fb5ccf1769d5) 
+	 - 2018/12/18 [[Backspace.fm グルドンミートアップ（忘年会） in 鹿児島]](https://www.evernote.com/shard/s3/sh/ec33797d-5506-492d-96e5-b255aa802360/66a01e6dc075121f548c7b0be94acfff) 
+	 - 2018/12/21 [Backspace.fm グルドンミートアップ in 関西]
+	 - 2018/12/28 [Backspace.fm グルドンミートアップ（daruimonさんオフ） in 東京（秋葉原）]
+ - 2019年
+	 - 2019/1/12 [Backspace.fm グルドンミートアップ（daruimonさんオフ） in 東京（秋葉原）]
 - ...
 
 # レギュラーメンバー関連リンク
