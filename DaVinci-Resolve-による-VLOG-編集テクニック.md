@@ -289,7 +289,7 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 
 ![決定版ガイド DaVinci Resolve 15](https://mstdn.guru/system/media_attachments/files/000/410/741/original/9442efb38fd8bd0a.png)
 
-* [DaVinci Resolve 15 – トレーニング | Blackmagic Design(https://www.blackmagicdesign.com/jp/products/davinciresolve/training)]
+* [DaVinci Resolve 15 – トレーニング | Blackmagic Design](https://www.blackmagicdesign.com/jp/products/davinciresolve/training)
 * その他：[Resolve日本語解説書を公開します – yamaqblog](http://mount-q.com/yamaqblog/archives/429)
 
 # ソフトウェアアップデート
