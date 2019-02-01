@@ -133,6 +133,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 	 - 2018/12/28 [Backspace.fm グルドンミートアップ（daruimonさんオフ） in 東京（秋葉原）]
  - 2019年
 	 - 2019/1/12 [Backspace.fm グルドンミートアップ（daruimonさんオフ） in 東京（秋葉原）]
+	 - 2019/1/26 [ユカオフ！2019新年会 in 東京（神田）][[Peatix](https://yuka2019.peatix.com)
 - ...
 
 # レギュラーメンバー関連リンク
