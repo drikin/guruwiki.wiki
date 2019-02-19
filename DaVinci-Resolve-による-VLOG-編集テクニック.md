@@ -26,6 +26,8 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 
 このページでは、そんな高機能な編集アプリケーションを試しに使い始めちゃって右往左往している人に少しでも参考になれば嬉しいです。
 
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # プロジェクトの初期設定
 
 適切なプロジェクトの設定は編集環境のパフォーマンスの向上、最終成果物の品質向上に影響します。設定項目はファイルメニューの「プロジェクト設定...」または、UIの一番右下にある歯車アイコンから呼び出すことが出来ます。編集する前にぜひ設定項目を確認しましょう。
@@ -47,6 +49,8 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 プロジェクトの設定は最終成果物に合わせて設定します。<br>4K60pの場合は下記が一般的です。
 * タイムライン解像度：**3840 x 2160 Ultra HD**
 * ビデオフォーマット：**UHD 2160p 59.94**
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
 # 編集素材の最適化
 
@@ -98,6 +102,8 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 * 最適化メディアのフォーマット：ProRes 422 LT
 * レンダーキャッシュのフォーマット：ProRes 422 LT
 
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # 素材を管理するクリップカラー
 
 クリップカラーは Bin やタイムライン上でどのようなクリップなのかを一目で判別するための機能です。クリップカラーを利用することで様々な編集方法に対応しやすくなります。クリップカラーの管理法は人それぞれです。自分の編集しやすい方法をクリエイティブしてください。
@@ -121,6 +127,8 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 
 喋ってるシーンだけをタイムラインに並べて編集するだけで最小限のシンプルな VLOG を作成出来ます。これが基本的な動画の基盤となります。ここからいろいろな要素を加えてあなたらしい動画を完成させてください。
 
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # 別録り音声との同期（Auto Sync Audio）
 
 音声同期するにはビデオクリップと音声クリップ(.wav)を同時に選択して、右クリックすると Auto Sync Audio のメニューが出てきます。<br>注意：複数クリップはうまくいかないかもしれません。1クリップペアずつ行いましょう。
@@ -131,11 +139,15 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 
 ![メディアとエディット](https://mstdn.guru/system/media_attachments/files/000/245/550/original/e6e321d39b127546.png)
 
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # 音量の自動調整
 
 音量の基準としてメーターのレッドが出るか出ないかのところで調整するのが望ましい。タイムラインに波形を表示した時、ピークの波形が白いバーぐらいがちょうど良くなります。<br>タイムラインの全クリップ選択して Normalize Audio Levels... すると全体でバランスしたままピークを 0 dBFS まで持ち上げられます。<br>重要：後述の音声加工をするなら 0 dBFS のままでOK
 
 ![音声自動調整](https://mstdn.guru/system/media_attachments/files/000/243/440/original/3d2a9be86b25bdf6.png)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
 # VLOG 向け音声加工（トラックごと）
 
@@ -150,7 +162,10 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
 
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # 映像の手ブレ補正（クリップごと）
+
 1. カラーワークスペースを開く
 2. UIの中央にある トラッカー を選ぶ
 3. ・・・の真ん中を選ぶ
@@ -165,6 +180,8 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 このスタビライザーを適用するならカット編集をする前に実行するといいかもしれない。同じシーンで細かく分けた後に手ブレ補正を実行するとクロップ状況によって特定のカットだけ妙に拡大されたりするかもしれない。
 
 参考：[驚異のGPU手振れ補正 Davinci Resolve 15がスゴイ！ (ケントさんも出るよ) #498 [4K] - YouTube](https://www.youtube.com/watch?v=9cprAH0Feks)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
 # 最終成果物を書き出す（4Kも可能）
 
@@ -184,6 +201,8 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 書き出されたProResファイルはとてつもなくサイズがでかいです。少なくとも数GB。YouTubeにアップロードできるファイルの最大サイズは、128 GB または 12 時間のいずれか小さい方です。
 
 参考：[15 分を超える動画のアップロード - パソコン - YouTube ヘルプ](https://support.google.com/youtube/answer/71673?hl=ja&co=GENIE.Platform%3DDesktop&oco=0)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
 # Daily VLOG プロジェクト管理の一例
 
@@ -245,6 +264,8 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 これで外付けにあるプロジェクトがすべて復元される
 
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # VLOG編集基礎講座
 
 ![VLOG編集基礎講座](https://mstdn.guru/system/media_attachments/files/000/244/831/original/ac5650066d53a14e.jpeg)
@@ -285,6 +306,8 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 * [4:05:49](https://youtu.be/rSqQW4-JT08?t=4h05m49s) - タイムラインの書き出し<br>DNxHRで書き出すと爆速いける
 * [4:09:14](https://youtu.be/rSqQW4-JT08?t=4h09m14s) - ffmpegで再エンコード
 
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # DaVinci Resolve Studio
 
 DaVinci Resolve Studio（有償版）は何ができるの？
@@ -307,6 +330,8 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 
 [ライセンスキーに関するFAQ | Vook(ヴック)](https://v.vook.vc/n/741)
 
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # 有用な日本語資料
 
 細かい設定の意味や用語について再確認できる日本語資料はこちら。
@@ -316,6 +341,8 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 * [DaVinci Resolve 15 – トレーニング | Blackmagic Design](https://www.blackmagicdesign.com/jp/products/davinciresolve/training)
 * その他：[Resolve日本語解説書を公開します – yamaqblog](http://mount-q.com/yamaqblog/archives/429)
 
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # ソフトウェアアップデート
 
 最新のソフトウェアアップデートはサポートページから入手することが出来ます。
@@ -323,6 +350,8 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 [サポートセンター | Blackmagic Design](https://www.blackmagicdesign.com/jp/support/family/davinci-resolve-and-fusion)
 
 ![最新ダウンロード](https://mstdn.guru/system/media_attachments/files/000/347/982/original/a39c0e6b5aa2d27b.png?1542181260)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
 # 完全なアンインストール for macOS
 
@@ -341,6 +370,10 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 * ~/Library/Application Support/Blackmagic Design
 * ~/Library/Preferences/com.blackmagic-design.DaVinciResolve.plist
 * ~/Library/Preferences/com.blackmagic-design.DaVinciResolveWelcome.plist
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+
 
 
 
