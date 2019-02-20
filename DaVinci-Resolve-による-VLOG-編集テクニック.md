@@ -87,9 +87,9 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 ## 最適化したメディアを生成
 
 1. 映像素材をすべて選び、右クリックします。
-2. 最適化したメディアを生成 を選びます。<br>![最適化したメディアを生成](https://mstdn.guru/system/media_attachments/files/000/243/445/original/2d3a6e43813a78e1.png)
+2. 最適化したメディアを生成 を選びます。<br>![最適化したメディアを生成](https://mstdn.guru/system/media_attachments/files/000/437/020/original/954d878397ee7a51.png?1550628540)
 3. 処理が完了するまで待ちます。
-4. 再生メニューから 最適化したメディアがある場合は使用 にチェック（デフォルトで有効）<br>![最適化したメディアがある場合は使用](https://mstdn.guru/system/media_attachments/files/000/243/446/original/6a92e1377958133a.png)
+4. 再生メニューから 最適化したメディアがある場合は使用 にチェック（デフォルトで有効）<br>![最適化したメディアがある場合は使用](https://mstdn.guru/system/media_attachments/files/000/437/021/original/e772b7f556318018.png?1550628545)
 
 ストレージの空き容量に不安がある場合には編集後、適宜 Delete Optimized Media... から削除します。最適化メディアの削除はプロジェクト単位です。編集が長期にわたると推定される場合ではプロジェクトを分けましょう。
 
@@ -137,7 +137,7 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 
 この操作はクリップをタイムラインにのせる前に、メディアかエディットのビン内で行います。
 
-![メディアとエディット](https://mstdn.guru/system/media_attachments/files/000/245/550/original/e6e321d39b127546.png)
+![メディアとエディット](https://mstdn.guru/system/media_attachments/files/000/437/022/original/a773fb0bc09238fd.png?1550628550)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
