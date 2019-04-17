@@ -149,6 +149,26 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
+# モノラルで収録した音声をステレオに分ける（トラックごと）
+
+マイクで収録した音声ファイルは1チャンネルのモノトラックであることが多いです。その音声をそのままタイムラインに使うと L(左側) のみ音声が流れる状態になってしまいます。このようなモノトラックは Fairlight で LR どちらからも聞こえるように調整できます。
+
+マイクで収録した音声ファイルは BGM などのステレオクリップがあるトラックと同じトラックには置かず、調整を行うために専用のオーディオトラックを用意してそちらにおきます。
+
+![ミキサーのパン](https://mstdn.guru/system/media_attachments/files/000/506/889/original/8f8e1d1604f7d81d.png)
+
+1. Fairlight ワークスペースを開き、ミキサーを表示させる。
+2. L チャンネルしかないオーディオトラックのパンをクリックして開く。
+3. オーディオパンウィンドウのスプレッドを最大(FULL)から最小(PNT)にする<br>![オーディオパン](https://mstdn.guru/system/media_attachments/files/000/506/890/original/d7aca0c8c4d26333.png)
+
+左右に分かれていた音源が中央に集まって左右のスピーカーから音がなるようになります。
+
+![アニメーション](https://mstdn.guru/system/media_attachments/files/000/506/891/original/57b8f752e7566c90.mp4) 
+
+[モノラルで収録した音声をステレオに分ける方法](https://vook.vc/n/648)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # VLOG 向け音声加工（トラックごと）
 
 Fairlight ワークスペースを開き、ミキサーを表示させる。
