@@ -156,15 +156,15 @@ DaVinci Resolve（ダヴィンチリゾルブ）は無料の編集アプリケ�
 
 マイクで収録した音声ファイルは BGM などのステレオクリップがあるトラックと同じトラックには置かず、調整を行うために専用のオーディオトラックを用意してそちらにおきます。
 
-![ミキサーのパン](https://mstdn.guru/system/media_attachments/files/000/506/889/original/8f8e1d1604f7d81d.png)
+![ミキサーのパン](https://mstdn.guru/system/media_attachments/files/000/506/906/original/64769ef04bca8706.png)
 
 1. Fairlight ワークスペースを開き、ミキサーを表示させる。
 2. L チャンネルしかないオーディオトラックのパンをクリックして開く。
-3. オーディオパンウィンドウのスプレッドを最大(FULL)から最小(PNT)にする<br>![オーディオパン](https://mstdn.guru/system/media_attachments/files/000/506/890/original/d7aca0c8c4d26333.png)
+3. オーディオパンウィンドウのスプレッドを最大(FULL)から最小(PNT)にする<br>![オーディオパン](https://mstdn.guru/system/media_attachments/files/000/506/907/original/51889391bc1dd98e.png)
 
 左右に分かれていた音源が中央に集まって左右のスピーカーから音がなるようになります。
 
-![アニメーション](https://mstdn.guru/system/media_attachments/files/000/506/891/original/57b8f752e7566c90.mp4) 
+![アニメーション](https://lh3.googleusercontent.com/9oZ4vANu5bxB4NkJnLKuUomnBct1oI5x9Aluo5HsQNOUZf28iDYkGvyfU5ULyv9v6C1Q-nUZC4o1E7iqmPaba-MwQLBAXRyBFX-R2V5KtgX9HRqqOBEAcfh6xnrsRsUfz5PvEQzohQU63mDxVl29CmkKDyfM_5NWWR2dpQsijxtkNt0JCJspjEygLoGxDE1ikFVnLsacye3rhWN3Q-a7X42r_S7GYjf6GDh0ZHfDb1sloAca7Aew7_n3dIbyTD4GMGHGJUhpIBTz4MIj7ieB1ZuDryEg9mTv9YHaOGqB1J4tn6JS4mEfvQEUFqbw5konr5md6QogXx5HGG1WlBDTCpzxgKIJWNlHp-gaq9uLauJkvMyrGgl6RoYOPfhXZohRdX3C8v20LPNOhXE0_k30gjnBqOruzMUL81y0nQBwUVLu3vohOj4m_bVr3Ok5IMcY2eZwA439RLzuGTXmKqvcs8CxU0TDr1h51dqpvltc3-_7pubbJfRu0WFeTVb8toceT00nWysS65miaGYFOPU2Rq18PEE8lTGSkZStml64U_BCbav6_G4MvRU6AyyB0xpDpz0LMgM5BrSu3dKrj1AwfXoBOpm7psgNFcWtzog9yDvt71Azo7p-dgEV8oxXguTp4_pZ3ezAdOjQL5xPrkaEBh4aCltsOEfjgeHwno5ePUu4w45sz-R6YxmqvZDRsKL3tN7B3RebMlhQ5qiB5HDuIWGwVQ=w368-h284-no) 
 
 [モノラルで収録した音声をステレオに分ける方法](https://vook.vc/n/648)
 
