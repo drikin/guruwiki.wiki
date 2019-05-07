@@ -287,4 +287,5 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 	 - [#272](http://backspace.fm/episode/272/)    [カイさん[Tw]](https://twitter.com/kai4den)  : [カイ士伝[HP]](http://bloggingfrom.tv/wp/) : [ケータイWatch[HP]（Surface Go LTE Advancedに期待するモバイルの可能性）](https://k-tai.watch.impress.co.jp/docs/column/minna/1156/696/index.html)
 - 2019年	
 	 - [#280](http://backspace.fm/episode/280/)    貴愛（きえ）さん  : [貴愛OFFICIALさん(@kwiae530)[Instagram]](https://www.instagram.com/kwiae530/) 
+	 - [#281](http://backspace.fm/episode/281/)   西川善司さん  : [西川善司のゲーム実況[YT]](https://www.youtube.com/user/zenjinishikawaable) , [西川善司の大画面☆マニア[HP]](https://av.watch.impress.co.jp/docs/series/dg/) , [4Gamer.net[HP]](https://www.4gamer.net/words/000/W00064/) , [西川善司のモバイルテックアラカルト[HP]](https://games.app-liv.jp/archives/category/series/mobiletech) 
 	 - ...
