@@ -227,6 +227,45 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
+# 4K出力の品質を保つ注意点
+
+4K素材を編集するとき、4K タイムラインを作成すると多くの編集作業がとても重くなりコンピュータに負荷をかけ、編集パフォーマンスの低下を招きます。そのようなときは 1920 x 1080 HD などの 2K タイムラインを作成する事によって効率よく編集作業を行えます。
+
+しかし、そのような 2K タイムラインを 4K フォーマット（例えば、H.264 の 3840 x 2160 Ultra HD）としてデリバーから出力を行うと複雑化された画像演算処理によってビデオ品質が保てないことがあります。
+
+![品質比較](https://mstdn.guru/system/media_attachments/files/000/593/757/original/5f6cc6036d1da2c6.png)
+
+DaVinci Resolve 16 では、レンダーキュー追加時に警告が表示されます。
+
+![警告](https://mstdn.guru/system/media_attachments/files/000/593/759/original/4711d8cd83c331be.png)
+
+## 警告
+> Are you sure you want to add to render queue at a resolution larger than your timeline resolution?
+> 
+> Image processing is performed at the timeline resolution which can be set in project settings under Timeline Format. Choosing an output resolution that is larger than the timeline resolution might not result in the desired image quality.
+> 
+> タイムラインの解像度よりも大きい解像度でレンダリングキューに追加してもよろしいですか？
+> 
+> 画像処理は、タイムラインフォーマットのプロジェクト設定で設定できるタイムライン解像度で実行されます。 タイムラインの解像度よりも大きい出力解像度を選択すると、希望する画質にならない可能性があります。
+
+つまり、タイムラインよりアウトプットの解像度が高いと望み通りのクオリティが保てず、素材フォーマットに関係なくタイムラインの解像度が書き出しよりも低いと品質が下がります。
+
+このような場合、品質を維持するには、編集作業のパフォーマンスをよくするために作成した 2K タイムラインを 4K タイムラインに切り替えてからレンダーキューに追加しましょう。
+
+## タイムラインフォーマットの変更（DR16の新機能）
+1. ビンの中に保存されているタイムラインを右クリック
+2. タイムライン > Timeline Settings...
+3. Use Custom Settings > Format tab > Timeline Resolution を 1920 x 1080 HD から 3840 x 2160 Ultra HD に変更
+4. OK
+
+![Edit Timeline](https://mstdn.guru/system/media_attachments/files/000/593/760/original/8a1538cc1edac88c.png)
+
+念のため Project Settings の Timeline Format と Video Monitoring もあわせた方が安心かもしれません。
+
+![ドヤドヤ](https://mstdn.guru/system/media_attachments/files/000/593/758/original/5b77c6f85fe2b8e6.png)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # Daily VLOG プロジェクト管理の一例
 
 1. プロジェクト名は日付・回数など連番可能にする（例：20180825#549）
