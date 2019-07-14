@@ -55,9 +55,9 @@ backspace.fmリスナーが集うマストドンインスタンス。リスナ�
 マストドンよりさらに濃密なコミュニケーションが行われているテキストチャットルーム。(チャンネルは予告なく変更になることがあります)
  - [mstdn-picker](https://rbtnn.github.io/mstdn-picker/) - Created by [なるさん](https://mstdn.guru/@rbtnn)  
 トゥートにある日付リンクはパーマリンクになっています。このアドレスに含まれる固有IDを入力することで特定の範囲を時系列に沿って再現します。これはグルドンに限らず各マストドンインスタンスに対応しています。
- - [GuruTV](http://gurudn.club/GuruTV) - Created by [しんす](https://mstdn.guru/@shinsu)  
+ - [GuruTV](https://guru-app.azurewebsites.net/GuruTV) - Created by [しんす](https://mstdn.guru/@shinsu)  
 YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のスケジュールの確認と登録することが出来ます。直近のプレミア動画をみたいときに便利です。過去分の番組も閲覧できますので、YouTubeの機能であるチャットプレビューを併用すれば、プレミア配信時の雰囲気を味わえます。
- - [散財カウンター](http://gurudn.club/Sanzai) - Created by [しんす](https://mstdn.guru/@shinsu)  
+ - [散財カウンター](https://guru-app.azurewebsites.net/Sanzai) - Created by [しんす](https://mstdn.guru/@shinsu)  
 グルドン民の散財総額カウンター（2万円以下は散財ではない）
  - [backspace.fm プレイヤー（Alexaスキル）](https://www.amazon.co.jp/dp/B07H294SKT) - Created by Shinji Nakamatsu [@snaka](https://twitter.com/snaka/status/1036723893359104000)  
 これは backspace.fm のエピソードを Amazon Echo で再生する【非公式】スキルです。<br>「アレクサ、バックスペースエフエムを開いて」と話しかけると backspace.fm で配信中の最新エピソードが再生されます。エピソードの並びは最新のエピソードを先頭に配信日の降順になっています。※ 本スキルは drikin さんの許諾を受けて作成された【非公式】なスキルです。<br>「アレクサ、バックスペースエフエムを開いて」<br>　→ 配信中の最新エピソードが再生<br>エピソード再生中に「アレクサ、次」<br>　→ 次の過去エピソードを再生<br>エピソード再生中に「アレクサ、前へ」<br>　→ 聴いてるエピソードより新しいエピソードを再生<br>「アレクサ、バックスペースエフエムで3番目のエピソードを開いて」<br>　→ 先頭から3番目のエピソードを再生<br>エピソード再生中に「アレクサ、バックスペースエフエムで10分進めて」<br>　→ 再生中のエピソードを10分進めます<br>エピソード再生中に「アレクサ、バックスペースエフエムで10分戻して」<br>　→ 再生中のエピソードを10分戻します<br>　※秒単位や時間単位は不可。分単位で指示してください。<br>「アレクサストップ」<br>　→ 停止・一時停止<br>「アレクサ再開」<br>　→ 再生再開(数分後までは可能だが、数時間後とかは無理と思われます）<br>注意：倍速再生には非対応です。
