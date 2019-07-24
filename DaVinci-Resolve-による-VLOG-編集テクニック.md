@@ -253,6 +253,30 @@ DaVinci Resolve 16 では、レンダーキュー追加時に警告が表示さ�
 
 このような場合、品質を維持するには、編集作業のパフォーマンスをよくするために作成した 2K タイムラインを 4K タイムラインに切り替えてからレンダーキューに追加しましょう。
 
+## 高音質 VLOG 必見の出力設定
+
+YouTube では下記の設定でアップロードすることを推奨しています。
+
+* [アップロードする動画におすすめのエンコード設定 - YouTube ヘルプ](https://support.google.com/youtube/answer/1722171?hl=ja)
+* [YouTube でサポートされているファイル形式 - YouTube ヘルプ](https://support.google.com/youtube/troubleshooter/2888402?hl=ja)
+
+しかし、動画を出力するときに MP4 (.mp4) を使用するか、QuickTime (.mov) を使用するか悩みますよね。ここでは編集音質を保つために QuickTime として出力することを推奨します。
+
+DaVinci Resolve のデリバーを使用して MP4 動画を出力するとき、オーディオコーデックは AAC しか選べません。このコーデックは圧縮形式となりますので音声に繊細な編集を行っていると一部の箇所でノイズになったり歪みが発生する場合があります。
+
+![フォーマットMP4](https://mstdn.guru/system/media_attachments/files/000/630/448/original/c57ba251c4fcf4fd.png)　![コーデックAAC](https://mstdn.guru/system/media_attachments/files/000/630/449/original/ab3469e2f0c95267.png)
+
+QuickTime を使用することによってオーディオコーデックに PCM を選ぶことが出来ます。このコーデックはリニアPCMとよばれ、得られたデータをそのまま記録するもので非圧縮品質になります。非圧縮ですが、映像データに比べて消費する容量は微々たるものです。
+
+![フォーマットQuickTime](https://mstdn.guru/system/media_attachments/files/000/630/450/original/8c31c44684d15948.png)　![コーデックAAC](https://mstdn.guru/system/media_attachments/files/000/630/451/original/c6b6355171311306.png)
+
+音質にこだわる VLOG やミュージックビデオを作成したときは積極的に PCM を利用していきましょう。
+
+### 使用者の声
+![わたさん](https://mstdn.guru/system/media_attachments/files/000/630/452/original/51fb0ed9e601be5d.png)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 ## タイムラインフォーマットの変更（DR16の新機能）
 1. ビンの中に保存されているタイムラインを右クリック
 2. タイムライン > Timeline Settings...
