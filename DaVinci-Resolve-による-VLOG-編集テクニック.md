@@ -254,7 +254,21 @@ DaVinci Resolve 16 では、レンダーキュー追加時に警告が表示さ�
 
 このような場合、品質を維持するには、編集作業のパフォーマンスをよくするために作成した 2K タイムラインを 4K タイムラインに切り替えてからレンダーキューに追加しましょう。
 
-## 高音質 VLOG 必見のデリバー出力設定
+## タイムラインフォーマットの変更（DR16の新機能）
+1. ビンの中に保存されているタイムラインを右クリック
+2. タイムライン > Timeline Settings...
+3. Use Custom Settings > Format tab > Timeline Resolution を 1920 x 1080 HD から 3840 x 2160 Ultra HD に変更
+4. OK
+
+![Edit Timeline](https://mstdn.guru/system/media_attachments/files/000/593/760/original/8a1538cc1edac88c.png)
+
+念のため Project Settings の Timeline Format と Video Monitoring もあわせた方が安心かもしれません。
+
+![ドヤドヤ](https://mstdn.guru/system/media_attachments/files/000/593/758/original/5b77c6f85fe2b8e6.png)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+# 高音質 VLOG 必見のデリバー出力設定
 
 YouTube では下記の設定でアップロードすることを推奨しています。
 
@@ -275,20 +289,6 @@ QuickTime を使用することによってオーディオコーデックに PCM
 
 ### 使用者の声
 ![わたさん](https://mstdn.guru/system/media_attachments/files/000/630/452/original/51fb0ed9e601be5d.png)
-
-＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
-
-## タイムラインフォーマットの変更（DR16の新機能）
-1. ビンの中に保存されているタイムラインを右クリック
-2. タイムライン > Timeline Settings...
-3. Use Custom Settings > Format tab > Timeline Resolution を 1920 x 1080 HD から 3840 x 2160 Ultra HD に変更
-4. OK
-
-![Edit Timeline](https://mstdn.guru/system/media_attachments/files/000/593/760/original/8a1538cc1edac88c.png)
-
-念のため Project Settings の Timeline Format と Video Monitoring もあわせた方が安心かもしれません。
-
-![ドヤドヤ](https://mstdn.guru/system/media_attachments/files/000/593/758/original/5b77c6f85fe2b8e6.png)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
