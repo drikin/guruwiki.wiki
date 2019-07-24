@@ -14,6 +14,7 @@
 * [最終成果物を書き出す（4Kも可能）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%9C%80%E7%B5%82%E6%88%90%E6%9E%9C%E7%89%A9%E3%82%92%E6%9B%B8%E3%81%8D%E5%87%BA%E3%81%994k%E3%82%82%E5%8F%AF%E8%83%BD)
 * [4K出力の品質を保つ注意点](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#4k%E5%87%BA%E5%8A%9B%E3%81%AE%E5%93%81%E8%B3%AA%E3%82%92%E4%BF%9D%E3%81%A4%E6%B3%A8%E6%84%8F%E7%82%B9)
 * [高音質 VLOG 必見のデリバー出力設定](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E9%AB%98%E9%9F%B3%E8%B3%AA-vlog-%E5%BF%85%E8%A6%8B%E3%81%AE%E3%83%87%E3%83%AA%E3%83%90%E3%83%BC%E5%87%BA%E5%8A%9B%E8%A8%AD%E5%AE%9A)
+* 予定地
 * [Daily VLOG プロジェクト管理の一例](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#daily-vlog-%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E7%AE%A1%E7%90%86%E3%81%AE%E4%B8%80%E4%BE%8B)
 * [VLOG編集基礎講座](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog%E7%B7%A8%E9%9B%86%E5%9F%BA%E7%A4%8E%E8%AC%9B%E5%BA%A7)
 * [DaVinci Resolve Studio](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#davinci-resolve-studio)
@@ -289,6 +290,22 @@ QuickTime を使用することによってオーディオコーデックに PCM
 
 ### 使用者の声
 ![わたさん](https://mstdn.guru/system/media_attachments/files/000/630/452/original/51fb0ed9e601be5d.png)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+# サムネイル用の画像切りだし
+
+編集した動画本編の一部を切り出してサムネイルの素材として利用する手順です。
+
+1. デリバーワークスペースに切り替える
+2. レンダー を イン/アウトの範囲 に切り替える<br>![レンダー範囲](https://mstdn.guru/system/media_attachments/files/000/630/857/original/1c1b5e26822084c7.png)
+3. タイムラインの切り出したいポイントにポジションバーを移動する
+4. キーボードショートカット I → O の順に押してサムネイル分の1フレームに In/Out を指定
+5. ビデオの書き出しを フォーマット TIFF に変更する<br>![書き出しTIFF](https://mstdn.guru/system/media_attachments/files/000/630/858/original/bcf9e70c29d9327c.png)
+6. レンダーキューに追加。書き出し先のフォルダを指定する。
+7. レンダー開始
+
+TIFF (.tif) のファイルが出力されるので Photoshop などで編集します。
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
