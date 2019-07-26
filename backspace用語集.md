@@ -1,3 +1,4 @@
 - 通常: 通称のこと
 - 最強: その時点での最強であり、時間経過や環境によって移り変わるもの
+- 三兄弟: @drikin, @mazzo, @idanbo
 - 散財兄弟: 長男ドリキン [@drikin](https://twitter.com/drikin)、次男中田ヤスタカ [@YNOFFICIAL_](https://twitter.com/ynofficial_)、三男福井のカズ [@kazuch0924](https://twitter.com/kazuch0924) (敬称略) - [[Source]](https://mstdn.guru/@kamiya0216/101670028228992713)
