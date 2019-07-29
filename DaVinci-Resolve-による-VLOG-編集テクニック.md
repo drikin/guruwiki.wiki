@@ -21,6 +21,7 @@
 
 * [映像の手ブレ補正（クリップごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%81%AE%E6%89%8B%E3%83%96%E3%83%AC%E8%A3%9C%E6%AD%A3%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%94%E3%81%A8)
 * [簡易ぼかし](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B0%A1%E6%98%93%E3%81%BC%E3%81%8B%E3%81%97)
+* 映像ノイズリダクション関連（有償機能）
 
 ### 出力（デリバー）
 
@@ -286,6 +287,24 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 手順 6〜7 の代わりに OpenFX のライブラリからモザイクを選ぶことも出来る
 あらかじめぼかしスチルを作っておけば、複数のV2カットをグループに入れるだけでOK
 トラッカーを利用することも出来る
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+# 映像ノイズリダクション関連（有償機能）
+
+・モーションエフェクト > 時間的ノイズ除去
+　フレーム数：２
+　動き推定：速度優先（デフォルト）
+　動きの範囲：中（デフォルト）
+・モーションエフェクト > 時間的しきい値
+　輝度：100.0（最大）
+　クロマ：100.0（最大）
+　動き：50.0（デフォルト）
+　ブレンド：0.0（デフォルト）
+
+注意：適用するととても重い
+
+![映像ノイズリダクション](https://mstdn.guru/system/media_attachments/files/000/637/664/original/9929f4ddf4e28924.png?1564366012)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
