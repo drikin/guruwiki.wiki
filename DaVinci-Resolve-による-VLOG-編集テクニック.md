@@ -303,6 +303,8 @@ DaVinci Resolve 16 以降では、DaVinci Neural Engine と呼ばれる AI を�
 
 自動カラーの結果に満足出来ないときは、カラーワークスペースに移動して ノードグレードをリセット してから再び「自動カラー」してみてください。
 
+AIカラグレしたクリップは後処理として、
+
 ![後処理](https://mstdn.guru/system/media_attachments/files/000/638/444/original/591f1935e2bc9f25.png)
 
 DR15 以前の「自動カラー」機能に戻したい場合は、環境設定 > ユーザー > カラー にある「レガシー自動カラーを使用」をチェックします。
