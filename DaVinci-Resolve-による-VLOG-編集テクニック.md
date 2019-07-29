@@ -21,7 +21,7 @@
 
 * [映像の手ブレ補正（クリップごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%81%AE%E6%89%8B%E3%83%96%E3%83%AC%E8%A3%9C%E6%AD%A3%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%94%E3%81%A8)
 * [簡易ぼかし](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B0%A1%E6%98%93%E3%81%BC%E3%81%8B%E3%81%97)
-* 映像ノイズリダクション関連（有償機能）
+* [映像ノイズリダクション関連（有償機能）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%83%8E%E3%82%A4%E3%82%BA%E3%83%AA%E3%83%80%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%A2%E9%80%A3%E6%9C%89%E5%84%9F%E6%A9%9F%E8%83%BD)
 
 ### 出力（デリバー）
 
