@@ -278,6 +278,8 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 参考：[驚異のGPU手振れ補正 Davinci Resolve 15がスゴイ！ (ケントさんも出るよ) #498 [4K] - YouTube](https://www.youtube.com/watch?v=9cprAH0Feks)
 
+### 注釈
+
 ![注釈](https://mstdn.guru/system/media_attachments/files/000/453/275/original/c61aad3e9c909b12.png)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
