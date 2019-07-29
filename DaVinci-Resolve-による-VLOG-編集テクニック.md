@@ -295,7 +295,7 @@ DaVinci Resolve 16 以降では、DaVinci Neural Engine と呼ばれる AI を�
 
 これは選んだクリップごとに処理を行います。
 
-適用されたカラーコレクションの処理前と比較するにはビュアー右上の「カラーグレードとFusionエフェクトをバイパス」（⇧Ｄ）機能を利用してください。
+適用されたカラーコレクションを処理前のクリップと比較するには、ビュアー右上の「カラーグレードとFusionエフェクトをバイパス」（⇧Ｄ）機能を利用してください。
 
 ![バイパス機能](https://mstdn.guru/system/media_attachments/files/000/637/993/original/9d513787e4305cfd.png)
 
