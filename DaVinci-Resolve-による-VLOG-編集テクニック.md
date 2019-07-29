@@ -20,6 +20,7 @@
 
 ### 編集加工
 
+* AIカラグレ（自動カラーコレクション）
 * [映像の手ブレ補正（クリップごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%81%AE%E6%89%8B%E3%83%96%E3%83%AC%E8%A3%9C%E6%AD%A3%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%94%E3%81%A8)
 * [簡易ぼかし](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B0%A1%E6%98%93%E3%81%BC%E3%81%8B%E3%81%97)
 * [映像ノイズリダクション関連（有償機能）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%83%8E%E3%82%A4%E3%82%BA%E3%83%AA%E3%83%80%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%A2%E9%80%A3%E6%9C%89%E5%84%9F%E6%A9%9F%E8%83%BD)
@@ -281,6 +282,28 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 音声があまりにも壊れる場合は Noise Reduction を外してみる。
 
 参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+# AIカラグレ（自動カラーコレクション）
+
+DaVinci Resolve 16 以降では、DaVinci Neural Engine と呼ばれる AI を利用した自動カラーコレクションを利用することが出来ます。（無償版でも！）自動カラー機能は、カット・エディット・カラーのいずれのワークスペースでもメニューから使用出来ます。
+
+1. 自動カラーを適用させたいクリップを選択（複数クリップを選び、一括適用も可能）
+2. カラー メニュー から 自動カラー を選択<br>![AIカラグレ](https://mstdn.guru/system/media_attachments/files/000/637/992/original/6e87f786af015a26.png)
+3. 最適な色味になるようにクリップが調整されます。
+
+これは選んだクリップごとに処理を行います。
+
+適用されたカラーコレクションの処理前と比較するにはビュアー右上の「カラーグレードとFusionエフェクトをバイパス」（⇧Ｄ）機能を利用してください。
+
+![バイパス機能](https://mstdn.guru/system/media_attachments/files/000/637/993/original/9d513787e4305cfd.png)
+
+複数のクリップを複数選択して実行すると雰囲気の異なるシーンも一括で同じ調整値を使ってしまい調整しきれない場合があるので、1クリップずつ、またはシーンが同じクリップを一括で調整すると良いです。
+
+自動カラーの結果に満足出来ないときは、カラーワークスペースに移動して ノードグレードをリセット してから再び「自動カラー」してみてください。
+
+DR15 以前の「自動カラー」機能に戻したい場合は、環境設定 > ユーザー > カラー にある「レガシー自動カラーを使用」をチェックします。
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
