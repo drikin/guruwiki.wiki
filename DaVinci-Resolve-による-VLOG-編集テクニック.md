@@ -17,6 +17,7 @@
 * [モノラルで収録した音声をステレオに分ける（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%83%A2%E3%83%8E%E3%83%A9%E3%83%AB%E3%81%A6%E3%82%99%E5%8F%8E%E9%8C%B2%E3%81%97%E3%81%9F%E9%9F%B3%E5%A3%B0%E3%82%92%E3%82%B9%E3%83%86%E3%83%AC%E3%82%AA%E3%81%AB%E5%88%86%E3%81%91%E3%82%8B%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
 * [VLOG 向け音声加工（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog-%E5%90%91%E3%81%91%E9%9F%B3%E5%A3%B0%E5%8A%A0%E5%B7%A5%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
 * [映像の手ブレ補正（クリップごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%81%AE%E6%89%8B%E3%83%96%E3%83%AC%E8%A3%9C%E6%AD%A3%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%94%E3%81%A8)
+* 簡易ぼかし
 
 ### 出力（デリバー）
 
@@ -264,6 +265,24 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 参考：[驚異のGPU手振れ補正 Davinci Resolve 15がスゴイ！ (ケントさんも出るよ) #498 [4K] - YouTube](https://www.youtube.com/watch?v=9cprAH0Feks)
 
 ![注釈](https://mstdn.guru/system/media_attachments/files/000/453/275/original/c61aad3e9c909b12.png?1551660614)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+# 簡易ぼかし
+
+1. クリップのぼかしを入れたい範囲で編集点を追加
+2. 切り抜いた範囲を上のトラック(V2)に複製（オプションキーで）
+3. クロップを使い、ぼかしたい範囲を決める
+4. カラーワークスペースに移動
+5. V2トラックのカットを選択する
+6. ブラーツールを選ぶ
+7. ブラー範囲を最大に設定
+
+これで簡易的なぼかしが出来る
+
+手順 6〜7 の代わりに OpenFX のライブラリからモザイクを選ぶことも出来る
+あらかじめぼかしスチルを作っておけば、複数のV2カットをグループに入れるだけでOK
+トラッカーを利用することも出来る
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
