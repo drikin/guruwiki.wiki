@@ -161,7 +161,7 @@ DaVinci Resolve では撮影した映像素材をリンク（常に参照）し�
 * [4:43](https://www.youtube.com/watch?v=nACsmvzmiEU&t=283s) - アジャストメントレイヤを使用した魚眼補正<br>　　　調整レイヤーに対して補正効果を適用すると、下のクリップに一括適用できる<br>　　　エフェクトライブラリ > ツールボックス > エフェクト > 調整クリップ
 * [6:27](https://www.youtube.com/watch?v=nACsmvzmiEU&t=387s) - AIカラコレ + ドリカラグレ
 * [11:05](https://www.youtube.com/watch?v=nACsmvzmiEU&t=665s) - Vocal Rider + iZotope RX7 Advanced
-* [17:11](https://www.youtube.com/watch?v=nACsmvzmiEU&t=1031s) - 軽いテキスト字幕<br>　　　テキスト は CPU で処理、Text+ は GPU で処理する<br>　　　強い GPU を持っているなら Text+ を使った方がパフォーマンスが良い。
+* [17:11](https://www.youtube.com/watch?v=nACsmvzmiEU&t=1031s) - 軽いテキスト字幕<br>　　　テキスト は CPU で処理、Text+ は GPU で処理する<br>　　　強い GPU を持っているなら Text+ を使った方がパフォーマンスが良い
 
 ソース：[ドリカフェ店長のDaVinci Resolve 16編集講座！（ノーカット） - YouTube](https://www.youtube.com/watch?v=nACsmvzmiEU)
 
