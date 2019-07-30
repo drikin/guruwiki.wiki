@@ -156,7 +156,7 @@ DaVinci Resolve では撮影した映像素材をリンク（常に参照）し�
 
 ## ドリカフェ店長の DaVinci Resolve 16 編集講座 (2019.7.28)
 
-* [1:06](https://www.youtube.com/watch?v=nACsmvzmiEU&t=66s) - タイムラインへの入れ方<br>素材を時系列で並べて一括でタイムラインに突っ込む
+* [1:06](https://www.youtube.com/watch?v=nACsmvzmiEU&t=66s) - タイムラインへの入れ方<br>　　　素材を時系列で並べて一括でタイムラインに突っ込む
 * [2:01](https://www.youtube.com/watch?v=nACsmvzmiEU&t=121s) - キーボードショートカット編集
 * [4:43](https://www.youtube.com/watch?v=nACsmvzmiEU&t=283s) - アジャストメントレイヤを使用した魚眼補正<br>　　　調整レイヤーに対して補正効果を適用すると、下のクリップに一括適用できる<br>　　　エフェクトライブラリ > ツールボックス > エフェクト > 調整クリップ
 * [6:27](https://www.youtube.com/watch?v=nACsmvzmiEU&t=387s) - AIカラコレ + ドリカラグレ
