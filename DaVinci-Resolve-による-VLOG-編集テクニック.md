@@ -150,7 +150,7 @@ DaVinci Resolve では撮影した映像素材をリンク（常に参照）し�
 
 * [3:41:35](https://youtu.be/rSqQW4-JT08?t=3h41m35s) - BMPCC4K データの吸い出し
 * [3:54:50](https://youtu.be/rSqQW4-JT08?t=3h54m50s) - カラグレ講座
-* [3:59:20](https://youtu.be/rSqQW4-JT08?t=3h59m20s) - カラグレオペレーションの例<br>　　まず3ノードを追加（Alt+S）<br>　　1つ目、ホワイトバランスの調整<br>　　2つ目、カーブでコントラストを調整<br>　　3つ目、LUTは後段にかける<br>　　4つ目、シャープネスは最後にかける<br>　　マウスクリックでカラグレを他のカットに適用
+* [3:59:20](https://youtu.be/rSqQW4-JT08?t=3h59m20s) - カラグレオペレーションの例<br>　　　　　まず3ノードを追加（Alt+S）<br>　　　　　1つ目、ホワイトバランスの調整<br>　　　　　2つ目、カーブでコントラストを調整<br>　　　　　3つ目、LUTは後段にかける<br>　　　　　4つ目、シャープネスは最後にかける<br>　　　　　マウスクリックでカラグレを他のカットに適用
 * [4:05:49](https://youtu.be/rSqQW4-JT08?t=4h05m49s) - タイムラインの書き出し<br>DNxHRで書き出すと爆速いける
 * [4:09:14](https://youtu.be/rSqQW4-JT08?t=4h09m14s) - ffmpegで再エンコード
 
@@ -158,10 +158,10 @@ DaVinci Resolve では撮影した映像素材をリンク（常に参照）し�
 
 * [1:06](https://www.youtube.com/watch?v=nACsmvzmiEU&t=66s) - タイムラインへの入れ方<br>素材を時系列で並べて一括でタイムラインに突っ込む
 * [2:01](https://www.youtube.com/watch?v=nACsmvzmiEU&t=121s) - キーボードショートカット編集
-* [4:43](https://www.youtube.com/watch?v=nACsmvzmiEU&t=283s) - アジャストメントレイヤを使用した魚眼補正<br>　　調整レイヤーに対して補正効果を適用すると下のクリップに一括適用出来る<br>　　エフェクトライブラリ > ツールボックス > エフェクト > 調整クリップ
+* [4:43](https://www.youtube.com/watch?v=nACsmvzmiEU&t=283s) - アジャストメントレイヤを使用した魚眼補正<br>　　　　　調整レイヤーに対して補正効果を適用すると下のクリップに一括適用出来る<br>　　　　　エフェクトライブラリ > ツールボックス > エフェクト > 調整クリップ
 * [6:27](https://www.youtube.com/watch?v=nACsmvzmiEU&t=387s) - AIカラコレ + ドリカラグレ
 * [11:05](https://www.youtube.com/watch?v=nACsmvzmiEU&t=665s) - Vocal Rider + iZotope RX7 Advanced
-* [17:11](https://www.youtube.com/watch?v=nACsmvzmiEU&t=1031s) - 軽いテキスト字幕<br>　　「テキスト」はCPUで処理、「Text+」はGPUで処理する。<br>　　強いグラフィックスカードを持っているなら Text+ を使った方がパフォーマンスが良い。
+* [17:11](https://www.youtube.com/watch?v=nACsmvzmiEU&t=1031s) - 軽いテキスト字幕<br>　　　　　テキスト は CPU で処理、Text+ は GPU で処理する。<br>　　　　　強いグラフィックスカードを持っているなら Text+ を使った方がパフォーマンスが良い。
 
 ソース：[ドリカフェ店長のDaVinci Resolve 16編集講座！（ノーカット） - YouTube](https://www.youtube.com/watch?v=nACsmvzmiEU)
 
