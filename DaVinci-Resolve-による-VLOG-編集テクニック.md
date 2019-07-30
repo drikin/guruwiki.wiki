@@ -293,8 +293,8 @@ CIE 1931 xy を確認すると色域が拡大したことが分かります。�
 
 このクリップカラーを利用する一例として、収録した素材の中から喋ってるシーンだけを抽出しやすくする編集方法を紹介します。
 
-1. 下記クリップカラーのショートカットを任意のキーに割り付ける<br>DaVinci Resolve > Keyboard Customization... を開く<br>![Keyboard Customization](https://mstdn.guru/system/media_attachments/files/000/436/133/original/4ec87c8ab58032c4.png?1550549516)
-2. Commands > All Commands を選ぶ<br>検索フィードに「オレンジ」を入力する<br>Media Pool > クリップカラー > オレンジ<br>![キーボードショートカット](https://mstdn.guru/system/media_attachments/files/000/436/138/original/bee40aabf85ce9bd.png?1550549574)<br>メニューの右側にある空欄を選んで任意のショートカットキーを記録させることが出来ます。<br>![キーを割り付け](https://mstdn.guru/system/media_attachments/files/000/436/134/original/41e826dc8cb9180b.png?1550549528)
+1. 下記クリップカラーのショートカットを任意のキーに割り付ける<br>DaVinci Resolve > キーボードのカスタマイズ... を開く
+2. メニューの右側にある空欄を選んで任意のショートカットキーを記録させることが出来ます。<br>![キーを割り付け](https://mstdn.guru/system/media_attachments/files/000/436/134/original/41e826dc8cb9180b.png?1550549528)
 3. Binにすべての素材をドラッグして保存する
 4. Binはリストビューにする
 5. ビンコラムを右クリックしてコラムを最小限にする<br>並び順：クリップ名、クリップカラー、長さ<br>![ビンコラムメニュー](https://mstdn.guru/system/media_attachments/files/000/436/136/original/c9b9726b0e08ca46.png?1550549561)
