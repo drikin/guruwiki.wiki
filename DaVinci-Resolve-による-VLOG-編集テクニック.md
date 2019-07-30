@@ -8,6 +8,7 @@
 * [プロジェクトの初期設定](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)
 * [素材の取り込み](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B4%A0%E6%9D%90%E3%81%AE%E5%8F%96%E3%82%8A%E8%BE%BC%E3%81%BF)
 * [VLOG編集基礎講座](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog%E7%B7%A8%E9%9B%86%E5%9F%BA%E7%A4%8E%E8%AC%9B%E5%BA%A7)
+* キーボードショートカット
 
 ### 素材管理
 
@@ -97,6 +98,8 @@ DaVinci Resolve では撮影した映像素材をリンク（常に参照）し�
 
 プロジェクト内の Bin に存在しないクリップは例えタイムラインで使用していてもメディアオフラインになってしまいます。使用する素材は必ず Bin に残すようにしてください。
 
+メディアプールへのドラッグは上位階層のフォルダごとドラッグすると中にある素材だけを取り込むことが出来ます。（テキストやサムネイルデータなどは除外される）
+
 ### 素材フォルダを変更するには
 
 編集を始めた後に素材を保存しているフォルダを移動してしまうとすべての素材はメディアオフラインになってしまいます。ビュアー上ではまだ映像が見えているかもしれませんが、これはキャッシュです。
@@ -150,6 +153,35 @@ DaVinci Resolve では撮影した映像素材をリンク（常に参照）し�
 * [3:59:20](https://youtu.be/rSqQW4-JT08?t=3h59m20s) - カラグレオペレーションの例<br>まず3ノードを追加（Alt+S）<br>1つ目、ホワイトバランスの調整<br>2つ目、カーブでコントラストを調整<br>3つ目、LUTは後段にかける<br>4つ目、シャープネスは最後にかける<br>マウスクリックでカラグレを他のカットに適用
 * [4:05:49](https://youtu.be/rSqQW4-JT08?t=4h05m49s) - タイムラインの書き出し<br>DNxHRで書き出すと爆速いける
 * [4:09:14](https://youtu.be/rSqQW4-JT08?t=4h09m14s) - ffmpegで再エンコード
+
+## ドリカフェ店長の DaVinci Resolve 16 編集講座 (2019.7.28)
+
+* [1:06](https://www.youtube.com/watch?v=nACsmvzmiEU&t=66s) - タイムラインへの入れ方<br>素材を時系列で並べて一括でタイムラインに突っ込む
+* [2:01](https://www.youtube.com/watch?v=nACsmvzmiEU&t=121s) - キーボードショートカット編集
+* [4:43](https://www.youtube.com/watch?v=nACsmvzmiEU&t=283s) - アジャストメントレイヤを使用した魚眼補正<br>調整レイヤーに対して補正効果を適用すると下のクリップに一括適用出来る<br>エフェクトライブラリ > ツールボックス > エフェクト > 調整クリップ
+* [6:27](https://www.youtube.com/watch?v=nACsmvzmiEU&t=387s) - AIカラコレ + ドリカラグレ
+* [11:05](https://www.youtube.com/watch?v=nACsmvzmiEU&t=665s) - Vocal Rider + iZotope RX7 Advanced
+* [17:11](https://www.youtube.com/watch?v=nACsmvzmiEU&t=1031s) - 軽いテキスト字幕<br>「テキスト」はCPUで処理、「Text+」はGPUで処理する。<br>強いグラフィックスカードを持っているなら Text+ を使った方がパフォーマンスが良い。
+
+ソース：[ドリカフェ店長のDaVinci Resolve 16編集講座！（ノーカット） - YouTube](https://www.youtube.com/watch?v=nACsmvzmiEU)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+# キーボードショートカット
+
+* Ａ：タイムライン縮小
+* Ｓ：タイムライン拡大
+* Ｄ：タイムラインの全体を表示
+* Ｆ：次のフレームに
+* Ｈ：元のフレームに一個戻す
+* Ｑ：前の部分を削除
+* Ｕ：アンドゥ
+
+### 重要なデフォルトショートカット
+
+* Ｊ：巻き戻し
+* Ｋ：停止
+* Ｌ：再生<br>（Ｋ押しながらＪまたはＬでスロー再生）
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
