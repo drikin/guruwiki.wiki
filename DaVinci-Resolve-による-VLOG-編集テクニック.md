@@ -163,6 +163,32 @@ DaVinci Resolve では撮影した映像素材をリンク（常に参照）し�
 * [11:05](https://www.youtube.com/watch?v=nACsmvzmiEU&t=665s) - Vocal Rider + iZotope RX7 Advanced
 * [17:11](https://www.youtube.com/watch?v=nACsmvzmiEU&t=1031s) - 軽いテキスト字幕<br>　　　テキスト は CPU で処理、Text+ は GPU で処理する<br>　　　強い GPU を持っているなら Text+ を使った方がパフォーマンスが良い
 
+### AIカラコレ + ドリカラグレの詳細
+
+AIカラコレの効果を視覚的に確認するためにスコープウィンドウを表示します。このスコープは、波形パネルの拡大ボタンやメニューから表示出来ます。（ワークスペース > ビデオスコープ > オン）
+
+まず、CIE 1931 xy を表示しましょう。場所は任意ですが、この映像では右下に表示しています。ここで Rec 709 カラースペースの色域を確認できます。この三角形の色域をどれだけ使えるかがカラリストの腕の見せ所なのです。
+
+![スコープウィンドウ](https://mstdn.guru/system/media_attachments/files/000/638/972/original/cc02667dedd8cb52.png)
+
+AIカラコレを使用するには、カラーホイールパネルの左下にある A ボタン（自動バランス）をクリックします。
+
+![カラーホイール](https://mstdn.guru/system/media_attachments/files/000/638/974/original/2beaae4b47adfbb4.png)
+
+CIE 1931 xy を確認すると色域が拡大したことが分かります。このままでは色が濃いめに出てしまうのでお好みで色調整をしてください。
+
+コントラストを落とすためにカーブパネルを表示します。
+
+![カーブパネル](https://mstdn.guru/system/media_attachments/files/000/638/973/original/0b44dde4f6157c04.png)
+
+スコープウィンドウのパレードを見ながら調整するといいでしょう。ここでパレードの設定を表示して「参照レベルを表示」にチェックします。最小値と最大値をビデオレベル範囲に設定します。10bit プロジェクトでは 64 〜 940、8bit プロジェクトでは 16 〜 235 です。
+
+![パレード設定](https://mstdn.guru/system/media_attachments/files/000/638/971/original/d4349f92b167bbd1.png)
+
+これはテストに出てきますので数値を覚えてください。
+
+パレードに灰色の線が表示されるのでそれに合わせて、カーブの最小値と最大値を調整します。カーブの真ん中を持ち上げれば明るく、下げれば暗くなります。しかし、ここでやり過ぎると完璧に使い切った色域が狭まってしまうので注意してください。
+
 ソース：[ドリカフェ店長のDaVinci Resolve 16編集講座！（ノーカット） - YouTube](https://www.youtube.com/watch?v=nACsmvzmiEU)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
