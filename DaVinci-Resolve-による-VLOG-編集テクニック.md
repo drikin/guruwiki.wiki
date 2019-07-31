@@ -381,7 +381,7 @@ CIE 1931 xy を確認すると色域が拡大したことが分かります。�
 
 ![アニメーション](https://lh3.googleusercontent.com/9oZ4vANu5bxB4NkJnLKuUomnBct1oI5x9Aluo5HsQNOUZf28iDYkGvyfU5ULyv9v6C1Q-nUZC4o1E7iqmPaba-MwQLBAXRyBFX-R2V5KtgX9HRqqOBEAcfh6xnrsRsUfz5PvEQzohQU63mDxVl29CmkKDyfM_5NWWR2dpQsijxtkNt0JCJspjEygLoGxDE1ikFVnLsacye3rhWN3Q-a7X42r_S7GYjf6GDh0ZHfDb1sloAca7Aew7_n3dIbyTD4GMGHGJUhpIBTz4MIj7ieB1ZuDryEg9mTv9YHaOGqB1J4tn6JS4mEfvQEUFqbw5konr5md6QogXx5HGG1WlBDTCpzxgKIJWNlHp-gaq9uLauJkvMyrGgl6RoYOPfhXZohRdX3C8v20LPNOhXE0_k30gjnBqOruzMUL81y0nQBwUVLu3vohOj4m_bVr3Ok5IMcY2eZwA439RLzuGTXmKqvcs8CxU0TDr1h51dqpvltc3-_7pubbJfRu0WFeTVb8toceT00nWysS65miaGYFOPU2Rq18PEE8lTGSkZStml64U_BCbav6_G4MvRU6AyyB0xpDpz0LMgM5BrSu3dKrj1AwfXoBOpm7psgNFcWtzog9yDvt71Azo7p-dgEV8oxXguTp4_pZ3ezAdOjQL5xPrkaEBh4aCltsOEfjgeHwno5ePUu4w45sz-R6YxmqvZDRsKL3tN7B3RebMlhQ5qiB5HDuIWGwVQ=w368-h284-no) 
 
-[モノラルで収録した音声をステレオに分ける方法](https://vook.vc/n/648)
+ソース：[モノラルで収録した音声をステレオに分ける方法](https://vook.vc/n/648)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
