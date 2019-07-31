@@ -48,7 +48,9 @@
 
 # はじめに
 
-DaVinci Resolve（ダヴィンチリゾルブ）は **無料** の編集アプリケーションです。簡易的なビデオ編集ソフトの機能性に満足できなくなったら、こちらのソフトウェアをお試しください。Final Cut Pro X や Premiere CC に負けず劣らずの高機能な編集アプリケーションです。macOS/Windows/Linux に対応しています。
+DaVinci Resolve（ダヴィンチリゾルブ）は **無料** の編集アプリケーションです。
+
+簡易的なビデオ編集ソフトの機能性に満足できなくなったら、こちらのソフトウェアをお試しください。Final Cut Pro X や Premiere CC に負けず劣らずの高機能な編集アプリケーションです。macOS/Windows/Linux に対応しています。
 
 **（無料）** 今すぐダウンロード：[DaVinci Resolve | Blackmagic Design](https://www.blackmagicdesign.com/jp/products/davinciresolve/)
 
