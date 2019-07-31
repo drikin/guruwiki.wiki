@@ -158,7 +158,7 @@ DaVinci Resolve では撮影した映像素材をリンク（常に参照）し�
 * [1:40:23](https://youtu.be/rSHQXU8s4js?t=1h40m23s) - トイレ休憩（７分）
 * [1:47:43](https://youtu.be/rSHQXU8s4js?t=1h47m43s) - カラーグレーディング編集 その３
 * [1:52:38](https://youtu.be/rSHQXU8s4js?t=1h52m38s) - カラー波形パレットの見方
-* [2:01:47](https://youtu.be/rSHQXU8s4js?t=2h1m47s) - Fairlight による音声編集
+* [2:01:47](https://youtu.be/rSHQXU8s4js?t=2h1m47s) - Fairlight（フェアライト）による音声編集
 * [2:05:02](https://youtu.be/rSHQXU8s4js?t=2h5m2s) - 書き出しエンコード設定
 * [2:08:49](https://youtu.be/rSHQXU8s4js?t=2h8m49s) - 質問タイム
 * * [2:13:07](https://youtu.be/rSHQXU8s4js?t=2h13m7s) - 映像ノイズキャンセルのおさらい
