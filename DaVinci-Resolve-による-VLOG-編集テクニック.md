@@ -536,7 +536,7 @@ DaVinci Resolve 16 では、レンダーキュー追加時に警告が表示さ�
 
 ![Edit Timeline](https://mstdn.guru/system/media_attachments/files/000/640/363/original/0366078000330207.png)
 
-念のため プロジェクト設定 の タイムラインフォーマット と ビデオモニタリング も合わせた方が安心かもしれません。
+「基本設定を使用」の場合、プロジェクト設定のタイムラインフォーマットとビデオモニタリングの設定に依存します。
 
 ![ドヤドヤ](https://mstdn.guru/system/media_attachments/files/000/593/758/original/5b77c6f85fe2b8e6.png)
 
