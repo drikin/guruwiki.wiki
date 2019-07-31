@@ -529,13 +529,14 @@ DaVinci Resolve 16 では、レンダーキュー追加時に警告が表示さ�
 
 ## タイムラインフォーマットの変更（DR16の新機能）
 1. ビンの中に保存されているタイムラインを右クリック
-2. タイムライン > Timeline Settings...
-3. Use Custom Settings > Format tab > Timeline Resolution を 1920 x 1080 HD から 3840 x 2160 Ultra HD に変更
-4. OK
+2. タイムライン > タイムライン設定...
+3. カスタム設定を使用 > フォーマット > タイムライン解像度 を 1920 x 1080 HD から **3840 x 2160 Ultra HD** に変更
+4. モニター > ビデオフォーマット を HD 1080p 29.97 から **UHD 216p 29.97** に変更
+5. OK
 
-![Edit Timeline](https://mstdn.guru/system/media_attachments/files/000/593/760/original/8a1538cc1edac88c.png)
+![Edit Timeline](https://mstdn.guru/system/media_attachments/files/000/640/363/original/0366078000330207.png)
 
-念のため Project Settings の Timeline Format と Video Monitoring もあわせた方が安心かもしれません。
+念のため プロジェクト設定 の タイムラインフォーマット と ビデオモニタリング も合わせた方が安心かもしれません。
 
 ![ドヤドヤ](https://mstdn.guru/system/media_attachments/files/000/593/758/original/5b77c6f85fe2b8e6.png)
 
