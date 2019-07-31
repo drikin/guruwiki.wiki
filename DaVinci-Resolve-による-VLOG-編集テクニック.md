@@ -512,16 +512,7 @@ DR15 以前の「自動カラー」機能に戻したい場合は、環境設定
 
 DaVinci Resolve 16 では、レンダーキュー追加時に警告が表示されます。
 
-![警告](https://mstdn.guru/system/media_attachments/files/000/593/759/original/4711d8cd83c331be.png)
-
-## 警告
-> Are you sure you want to add to render queue at a resolution larger than your timeline resolution?
-> 
-> Image processing is performed at the timeline resolution which can be set in project settings under Timeline Format. Choosing an output resolution that is larger than the timeline resolution might not result in the desired image quality.
-> 
-> タイムラインの解像度よりも大きい解像度でレンダリングキューに追加してもよろしいですか？
-> 
-> 画像処理は、タイムラインフォーマットのプロジェクト設定で設定できるタイムライン解像度で実行されます。 タイムラインの解像度よりも大きい出力解像度を選択すると、希望する画質にならない可能性があります。
+![警告](https://mstdn.guru/system/media_attachments/files/000/640/376/original/f90b1ba8fa59ce53.png)
 
 つまり、タイムラインよりアウトプットの解像度が高いと望み通りのクオリティが保てず、素材フォーマットに関係なくタイムラインの解像度が書き出しよりも低いと品質が下がります。
 
