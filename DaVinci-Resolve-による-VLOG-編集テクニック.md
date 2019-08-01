@@ -376,9 +376,9 @@ CIE 1931 xy を確認すると色域が拡大したことが分かります。�
 
 ![インスペクタの音量調整](https://mstdn.guru/system/media_attachments/files/000/641/650/original/b5aa4806420ee9fc.png)
 
-ひとつまたは複数のオーディオクリップの音量を自動調整する機能があります。
+### 自動調整
 
-タイムラインの全クリップ選択して オーディオレベルをノーマライズ(Normalize Audio Levels) すると全体でバランスしたままピーク持ち上げられます。
+ひとつまたは複数のオーディオクリップの音量を自動調整する機能があります。タイムラインの全クリップ選択して オーディオレベルをノーマライズ(Normalize Audio Levels) すると全体でバランスしたままピーク持ち上げられます。
 
 ![オーディオレベルをノーマライズ](https://mstdn.guru/system/media_attachments/files/000/641/651/original/aa55d7882740249f.png)
 
