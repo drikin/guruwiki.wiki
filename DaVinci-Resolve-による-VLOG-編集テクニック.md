@@ -360,7 +360,39 @@ CIE 1931 xy を確認すると色域が拡大したことが分かります。�
 
 # 音量の自動調整
 
-音量の基準としてメーターのレッドが出るか出ないかのところで調整するのが望ましい。タイムラインに波形を表示した時、ピークの波形が白いバーぐらいがちょうど良くなります。<br>タイムラインの全クリップ選択して オーディオレベルをノーマライズ(Normalize Audio Levels) すると全体でバランスしたままピークを 0 dBFS まで持ち上げられます。<br>重要：後述の音声加工をするなら 0 dBFS のままでOK
+音量を調整するために視覚的に調整できるようにメーターを出して編集するようにしましょう。右上の ミキサー をクリックし、タイムラインの右側に表示されるパネルを メーター に切り替えます。
+
+![ミキサー](https://mstdn.guru/system/media_attachments/files/000/641/647/original/0f0a882ff2083eb2.png?1564625689)
+
+![メーター](https://mstdn.guru/system/media_attachments/files/000/641/648/original/ff4438a110bbcf0f.png?1564625698)
+
+一般的にはメーターに表示される赤いところを飛び出ないように音量を調整します。ピーク時では多少飛び出てもOKです。
+
+![ピーク越え](https://mstdn.guru/system/media_attachments/files/000/641/649/original/802a49933f5ca567.png?1564625708)
+
+タイムラインのクリップに表示された波形をみて調整することができます。ここの白い線を上げ下げすることでクリップ全体の音量を調整することができます。波形が線を越えないように調整することでいい感じの音量になります。
+
+![音量調整](https://lh3.googleusercontent.com/zrXSBDJnFaeeMN09uxTH1t5Ch8eS_KtIOusEddtRqn2aDsebObNXV3PReDgvmdsNnVLWg237QmtB0Pghkq8vABaJJBfSLDevbsFhHkHHr2ZMCGDQItaCdlOzJJo2fFiD_hyQ93IcxrxSyOFVNbDt5DsUUc6O2-Cr6lr_w4yVQalUZ0Xjmd-IL9cWhC9exwDAPKBuQ5PH6EqUPQgt8LHVUGX_Su9dm9qeTVQIVI-1jYNB5AwSgb9pjzYBpX_I9c64a1lrCenVy_aUbso2Tb648cbRO4wseg2z8hcXNXDHX7RyYXUQnP6da6Ws74JGb0FHIk18kgNJqUrBTR1skQpGVAbQk-fneXGDwg_lziSrZpeiCGvS71UhDr_x2BbP4ptyuTbX4pOaH_jwj6bxQJxULgMj5PUVJ_mH3RIrNuWpoApw9KBXN2kCPjytONzZuFOAO9BjCE3xaW3YvHW23jS1ND8LEbQsCRwtZ0Zo988mwswypfFktvaYkrGJg8IczWNGctZw90XFQ2Di4yKOdL2oLgSPYspCUQC-uHYvTIAyohjkAg1muqN1xqzlntRiSyoJ-vmIuZuBROqFN-BglouSZP5Rc61sLK3vDIe7n1EkMaLmjoz-9WwGB4iancaNyc7xjmwVndaBl45QWV5MVSvhCEttq3m-9kaK=w186-h181-no)
+
+同じ事が右上にある インスペクタ の クリップのボリューム から行えます。ここでは数値入力もできます。![リセット](https://mstdn.guru/system/media_attachments/files/000/641/653/original/51ccebeef674c492.png?1564625764) をクリックすれば設定値をリセットできます。
+
+![インスペクタの音量調整](https://mstdn.guru/system/media_attachments/files/000/641/650/original/b5aa4806420ee9fc.png?1564625741)
+
+ひとつまたは複数のオーディオクリップの音量を自動調整する機能があります。
+
+タイムラインの全クリップ選択して オーディオレベルをノーマライズ(Normalize Audio Levels) すると全体でバランスしたままピーク持ち上げられます。
+
+![オーディオレベルをノーマライズ](https://mstdn.guru/system/media_attachments/files/000/641/651/original/aa55d7882740249f.png?1564625755)
+
+設定値はデフォルトで問題ありません。DR16 から複数のラウドネス基準に対応するためにモードが追加されました。
+
+![ノーマライズ設定](https://mstdn.guru/system/media_attachments/files/000/641/654/original/01b9d16a25748e42.png?1564625774)
+
+* ノーマライゼーションモード：Sample Peak Program
+* ターゲットレベル：-9.0 dBFS
+* レベル設定：相対 または 個別<br>相対では選んだ範囲の音量全体のバランスをみて調整します。<br>個別を選ぶと複数のクリップを選んでいても1クリップずつ調整します。
+
+ノーマライズを実行したら音量が適正か聴いて確かめることが重要です。必要に応じて個別に音量を調整してください。
 
 ![音声自動調整](https://mstdn.guru/system/media_attachments/files/000/243/440/original/3d2a9be86b25bdf6.png)
 
