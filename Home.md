@@ -136,7 +136,7 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 	 - 2019/1/25 [Backspace.fm グルドンミートアップ with drikinさん（ユカオフ前夜祭）]
 	 - 2019/1/26 [ユカオフ！2019新年会 in 東京（神田）][[Peatix](https://yuka2019.peatix.com)] , [[Youtubeプレイリスト](https://www.youtube.com/playlist?list=PLATe1qsn1xBEcT3P5RdzserO46vkDBDsV)]
 	 - 2019/6/8 [backspace.fm Fukuoka Meetup 2019][[Peatix](https://bsfm-fukuoka-2019.peatix.com)] , [[Youtubeプレイリスト](https://www.youtube.com/playlist?list=PL8UOq3em6SBTF2GP-yEXwVFpgmHvwCtqO)]
-	 - 2019/8/14 [Backspace.fm グルドン 関西あたりオフ おっさんが集ってただただ呑んだりうたた寝したりする会 ](https://chouseisan.com/s?h=7a2688c2476e43d3bbab7047416c6f4b ) 動画 [ピーターさん]( https://youtu.be/EskmGwbuQv0 ),[しもむさん]( https://youtu.be/cbcNmWWIW-c )
+	 - 2019/8/14 [Backspace.fm グルドン 関西あたりオフ おっさんが集ってただただ呑んだりうたた寝したりする会 ](https://chouseisan.com/s?h=7a2688c2476e43d3bbab7047416c6f4b ) 動画 [ピーターさん]( https://youtu.be/EskmGwbuQv0 ),[しもむさん]( https://youtu.be/cbcNmWWIW-c ), [でこ兄さん]( https://youtu.be/x0x-nCQu35c )
 - ...
 
 # レギュラーメンバー関連リンク
