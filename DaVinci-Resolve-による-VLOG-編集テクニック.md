@@ -1,4 +1,4 @@
-![eGPU](https://mstdn.guru/system/media_attachments/files/000/275/998/original/a85c411ad70b8d7a.png)
+![eGPU](https://mstdn.guru/system/media_attachments/files/000/669/275/original/dc56fc0265130b6a.png)
 
 ## 目次
 
