@@ -509,9 +509,19 @@ DR15 以前の「自動カラー」機能に戻したい場合は、環境設定
 * モーションエフェクト > 時間的ノイズ除去<br>フレーム数：２<br>動き推定：速度優先（デフォルト）<br>動きの範囲：中（デフォルト）
 * モーションエフェクト > 時間的しきい値<br>輝度：100.0（最大）<br>クロマ：100.0（最大）<br>動き：50.0（デフォルト）<br>ブレンド：0.0（デフォルト）
 
+### 設定例
+
+![設定例](https://mstdn.guru/system/media_attachments/files/000/686/114/original/928ddb2057106684.png)
+
 注意：適用するととても重い
 
+### コメント
+
 ![映像ノイズリダクション](https://mstdn.guru/system/media_attachments/files/000/637/664/original/9929f4ddf4e28924.png?1564366012)
+
+![せいぜい](https://mstdn.guru/system/media_attachments/files/000/686/117/original/f8bfb846911cef56.png)
+
+![薄くかけよう](https://mstdn.guru/system/media_attachments/files/000/686/115/original/d3964d9f6cfed9a1.png)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
