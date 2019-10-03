@@ -1,35 +1,30 @@
 # ようこそグルWikiへ
 
 - ここはグル民によるグル民のための知識共有の場です。
-	mstdn.guru（通称「グルドン」）は[backspace.fm](http://backspace.fm/)の公式コミュニティーサービスです。
+	mstdn.guru（通称「グルドン」）は [backspace.fm](http://backspace.fm/) の公式コミュニティーサービスです。
 	 - [グルドン](https://mstdn.guru/about)  
 
-	そして、グルドンを楽しむヒントになればと作成されたのがこの「グルWiki」。
-	backspace.fmを面白いと思ったら、次はグルドンに参加してみましょう！
+	そして、グルドンを楽しむヒントになればと作成されたのがこの「グルWiki」。backspace.fm を面白いと思ったら、次はグルドンに参加してみましょう！
 
-	グルドンは他のMastodonインスタンスとは違い、[グルドン](https://mstdn.guru/about)のページで新規登録することができません。新規登録は後述の[「グル民への手引き」](https://github.com/drikin/guruwiki/wiki#%E3%82%B0%E3%83%AB%E6%B0%91%E3%81%B8%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D)を参照してください。
-
+	グルドンは他の Mastodon インスタンスと同じように[グルドン](https://mstdn.guru/about)のページで新規登録することができます。グルドンを楽しむための方法は後述の[「グル民への手引き」](https://github.com/drikin/guruwiki/wiki#%E3%82%B0%E3%83%AB%E6%B0%91%E3%81%B8%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D)を参照してください。
 
 
 # グル民への手引き
- - backspace.fmポッドキャストの購読方法
+ - backspace.fm ポッドキャストの購読方法
 	 - iOSデバイス  
-![購読方法](https://mstdn.guru/system/media_attachments/files/000/200/654/original/0a5bba04921fe72f.png)
-		1. App StoreからPodcast(無料)をダウンロードします。
-		1. Podcastを開き、右下の検索をタップします。
-		1. backspace.fmを検索するとPodcastタブに表示されます。
-		1. backspace.fmを登録します。
-		1. 左下にある、[今すぐ聴く]などから聴くことが出来ます。  
-(バージョンなどにより異なります)
- - backspace.fmライブの視聴方法  
-Mixlrのアプリまたは、Webページで聞くことができる。[こちらのリンクから飛べます。](http://mixlr.com/backspacefm/)
-また、グルドンのWebページを開いているときに、ライブが始まると再生できる。<br>![グルドンのページを開いていれば再生可能](https://mstdn.guru/system/media_attachments/files/000/259/779/original/2c66f8ae652fca7b.png)
- - グルドンへの参加方法  
-ライブ中に参加できるよ（ループ分岐）
- - Discordへの参加方法  
-招待リンクが必要。詳しくは[こちらにて](https://github.com/drikin/guruwiki/wiki/Discord%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
- - メーリングリストの登録方法  
-ポッドキャスト「backspace.fm」リスナーのためのMLです。新着エピソードの配信情報、ライブのスケジュール、イベント告知などをお伝えする予定です。 → [ML入会フォーム](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
+![購読方法](https://mstdn.guru/system/media_attachments/files/000/716/145/original/3a2a5986fb61d648.png)
+		1. App Store からApple Podcasts (無料) をダウンロードします。
+		1. Podcast アプリを開き、右下の検索をタップします。
+		1. backspace.fm を検索すると [すべてのPodcast] タブに表示されます。
+		1. backspace.fm を登録します。
+		1. エピソードをダウンロードすると左下にある [ライブラリ] などから聴くことが出来ます。<br>(バージョンなどにより異なります)
+		1. もし、backspace.fm を解除したい場合は ライブラリ > 番組 > 編集 > ー アイコン から削除できます。
+	 - Android
+誰かが書くよ！
+
+ - backspace.fm ライブの視聴方法  
+Mixlrのアプリまたは、Webページで聞くことができる。[こちらのリンクから飛べます。](http://mixlr.com/backspacefm/) また、グルドンの [Webページ](https://mstdn.guru/web/timelines/public/local) を開いているときに、ライブが始まると再生することもできます。<br>![グルドンのページを開いていれば再生可能](https://mstdn.guru/system/media_attachments/files/000/259/779/original/2c66f8ae652fca7b.png)
+
  - 配信スケジュールカレンダーの登録方法  
 	 - カレンダー登録はGoogleカレンダーを使用しています。
 		1. [Backspace.fm](http://backspace.fm/)のページからCALENDARをクリック
@@ -38,6 +33,37 @@ Mixlrのアプリまたは、Webページで聞くことができる。[こち�
 		1. 「新しい予定」のメールにチェックすると、あなたのGoogleアカウントに配信予定が通知されるようになります。
 	 - こちらの iCal形式の公開URL [.ics](https://calendar.google.com/calendar/ical/je3ul6a9tp9esq6efrouf1ht6c%40group.calendar.google.com/public/basic.ics) をクリックすることで、いつも使っているカレンダーアプリに配信スケジュールを登録することも出来ます。
 
+ - グルドンへの参加方法  
+初期のグルドンでは backspace.fm ライブ配信中のみ新規登録を受け付けていましたが、現在は[グルドン](https://mstdn.guru/about)のページでいつでもどなたでも新規登録することができます。ガジェットや散財・最新テック系ニュース、YouTube VLOG などに興味があれば登録してみてください。
+
+### マストドンの使い方
+グルドンはTwitterと違って最初から同じ興味を持った方々のコミュニティです。フォローはしなくてもローカルタイムラインを見ていれば話題についていけます。
+
+タイムラインは、ホーム・通知・ローカル・連合 の４種類があります
+- ホーム：自分がフォローした人だけが表示されます。
+- 通知：自分に関連する通知や返信が表示されます。
+- ローカル：グルドンに参加しているすべての人が表示されます。
+- 連合：マストドンを利用している多くの人が表示されます。<br>通常はホームかローカルを見ていれば十分です。
+
+ローカルタイムラインを見て、いいなって思った人をどんどん「フォロー」していきましょう。ローカルタイムラインを見ていれば必要以上にフォローする必要はありません。
+
+また、多くの人が参加するマストドンとなりますので、自分には合わないなって思った人もいるかもしれません。その場合は、慌てず騒がず静かに「ミュート」するようにしてください。
+
+その他の詳細は @skawa さんの[トゥート](https://mstdn.guru/@skawa/102789284857767044)をご参照ください。
+
+グルドンにいらっしゃって間のない方々の中にアイコンが初期値のままの方を時々見受けられます。アイコンは名刺のようなもので、ほかの方から見た時にニックネームやIDに比べてアイコンが大きく印象に残ります。どうか「周りの仲間から見た時に自分は識別されるか」を意識して、適当なアイコンをつけることをお勧めします。@skawa さんの[【不定期掲載】](https://mstdn.guru/@skawa/102868596865366907)より
+
+ - Discordへの参加方法  
+招待リンクが必要。詳しくは[こちらにて](https://github.com/drikin/guruwiki/wiki/Discord%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+- [BS Magazine](https://note.mu/drikin/m/m55ec296b7655) (Webメールマガジン)【有料】
+テクノロジー系ポッドキャスト番組として人気の「backspace.fm」主催者の3人（ドリキン、松尾、ジャーマネ）を中心にお届けする雑誌。 ポッドキャストやYouTubeでは取り上げきれない話題をピックアップして語り合う。<br>料金：¥1,980 / 月　発行周期：月10回配信予定
+
+
+### 現在停止中(？)のサービス
+ - メーリングリストの登録方法  
+ポッドキャスト「backspace.fm」リスナーのためのMLです。新着エピソードの配信情報、ライブのスケジュール、イベント告知などをお伝えする予定です。 → [ML入会フォーム](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
+
 # backspace.fmとグルドンを楽しむ
 - ライブ感を楽しむ。
 	- マストドンピッカーを起動することで、ライブ放送時のグルドンのーアーカイブを見ることができます。
@@ -45,14 +71,15 @@ Mixlrのアプリまたは、Webページで聞くことができる。[こち�
 [mstdn-picker(backspace.fmの各エピソードリンク）](https://github.com/rbtnn/mstdn-picker)<br><br>![マストドンピッカー](https://mstdn.guru/system/media_attachments/files/000/252/621/original/9694d77dbcc1db97.png)
 
 
-
 # グル民関連リンク
  - [backspace.fm](http://backspace.fm)  
-1週間分のテックニュースをお届けするPodcastsです。メインパーソナリティのdrikin, mazzo, yukaの3人が参加する本編。Macお宝鑑定団会長danboが様々なゲストを迎えてトークするdanbo-sideなどがあります。
+1週間分のテックニュースをお届けする Podcasts です。メインパーソナリティの drikin, mazzo ＋α の3人が参加する本編。Macお宝鑑定団会長 danbo が様々なゲストを迎えてトークする danbo-side などがあります。
  - [グルドン](https://mstdn.guru/)  
-backspace.fmリスナーが集うマストドンインスタンス。リスナー同士のコミュニケーションに利用されています。ユーザー数 2,904人(2018年8月現在) → [詳細](https://mstdn.guru/about/more)
+backspace.fm リスナーが集うマストドンインスタンス。リスナー同士のコミュニケーションに利用されています。ユーザー数 2,904人(2018年8月現在) → [詳細](https://mstdn.guru/about/more)
  - Discord  
 マストドンよりさらに濃密なコミュニケーションが行われているテキストチャットルーム。(チャンネルは予告なく変更になることがあります)
+ - [グル民動画リスト](https://www.youtube.com/playlist?list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D) - グル民有志による管理
+グルドン民によって作成された動画はこちら。VLOG を始め多種多様なジャンルの動画があります。このプレイリストを YouTube アプリで保存するとライブラリから簡単に視聴することができます。
  - [mstdn-picker](https://rbtnn.github.io/mstdn-picker/) - Created by [なるさん](https://mstdn.guru/@rbtnn)  
 トゥートにある日付リンクはパーマリンクになっています。このアドレスに含まれる固有IDを入力することで特定の範囲を時系列に沿って再現します。これはグルドンに限らず各マストドンインスタンスに対応しています。
  - [GuruTV](https://guru-app.azurewebsites.net/GuruTV) - Created by [しんす](https://mstdn.guru/@shinsu)  
@@ -61,6 +88,8 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 グルドン民の散財総額カウンター（2万円以下は散財ではない）
  - [backspace.fm プレイヤー（Alexaスキル）](https://www.amazon.co.jp/dp/B07H294SKT) - Created by Shinji Nakamatsu [@snaka](https://twitter.com/snaka/status/1036723893359104000)  
 これは backspace.fm のエピソードを Amazon Echo で再生する【非公式】スキルです。<br>「アレクサ、バックスペースエフエムを開いて」と話しかけると backspace.fm で配信中の最新エピソードが再生されます。エピソードの並びは最新のエピソードを先頭に配信日の降順になっています。※ 本スキルは drikin さんの許諾を受けて作成された【非公式】なスキルです。<br>「アレクサ、バックスペースエフエムを開いて」<br>　→ 配信中の最新エピソードが再生<br>エピソード再生中に「アレクサ、次」<br>　→ 次の過去エピソードを再生<br>エピソード再生中に「アレクサ、前へ」<br>　→ 聴いてるエピソードより新しいエピソードを再生<br>「アレクサ、バックスペースエフエムで3番目のエピソードを開いて」<br>　→ 先頭から3番目のエピソードを再生<br>エピソード再生中に「アレクサ、バックスペースエフエムで10分進めて」<br>　→ 再生中のエピソードを10分進めます<br>エピソード再生中に「アレクサ、バックスペースエフエムで10分戻して」<br>　→ 再生中のエピソードを10分戻します<br>　※秒単位や時間単位は不可。分単位で指示してください。<br>「アレクサストップ」<br>　→ 停止・一時停止<br>「アレクサ再開」<br>　→ 再生再開(数分後までは可能だが、数時間後とかは無理と思われます）<br>注意：倍速再生には非対応です。
+- [BS Magazine](https://note.mu/drikin/m/m55ec296b7655) (Webメールマガジン)【有料】
+テクノロジー系ポッドキャスト番組として人気の「backspace.fm」主催者の3人（ドリキン、松尾、ジャーマネ）を中心にお届けする雑誌
 
 
 # グル民YouTuber
