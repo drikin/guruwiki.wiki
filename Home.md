@@ -74,7 +74,7 @@ Mixlrのアプリまたは、Webページで聞くことができる。[こち�
  - [backspace.fm](http://backspace.fm)  
 1週間分のテックニュースをお届けする Podcasts です。メインパーソナリティの drikin, mazzo ＋α の3人が参加する本編。Macお宝鑑定団会長 danbo が様々なゲストを迎えてトークする danbo-side などがあります。
  - [グルドン](https://mstdn.guru/)  
-backspace.fm リスナーが集うマストドンインスタンス。リスナー同士のコミュニケーションに利用されています。ユーザー数 2,904人(2018年8月現在) → [詳細](https://mstdn.guru/about/more)
+backspace.fm リスナーが集うマストドンインスタンス。リスナー同士のコミュニケーションに利用されています。ユーザー数 3,569人(2019年10月現在) → [詳細](https://mstdn.guru/about/more)
  - Discord  
 マストドンよりさらに濃密なコミュニケーションが行われているテキストチャットルーム。(チャンネルは予告なく変更になることがあります)
  - [グル民動画リスト](https://www.youtube.com/playlist?list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D) - グル民有志による管理<br>
