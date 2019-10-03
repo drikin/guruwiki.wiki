@@ -77,7 +77,7 @@ Mixlrのアプリまたは、Webページで聞くことができる。[こち�
 backspace.fm リスナーが集うマストドンインスタンス。リスナー同士のコミュニケーションに利用されています。ユーザー数 2,904人(2018年8月現在) → [詳細](https://mstdn.guru/about/more)
  - Discord  
 マストドンよりさらに濃密なコミュニケーションが行われているテキストチャットルーム。(チャンネルは予告なく変更になることがあります)
- - [グル民動画リスト](https://www.youtube.com/playlist?list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D) - グル民有志による管理
+ - [グル民動画リスト](https://www.youtube.com/playlist?list=PLqjMg0YoID61KJtmwATkwA-XxeGzY3X9D) - グル民有志による管理<br>
 グルドン民によって作成された動画はこちら。VLOG を始め多種多様なジャンルの動画があります。このプレイリストを YouTube アプリで保存するとライブラリから簡単に視聴することができます。
  - [mstdn-picker](https://rbtnn.github.io/mstdn-picker/) - Created by [なるさん](https://mstdn.guru/@rbtnn)  
 トゥートにある日付リンクはパーマリンクになっています。このアドレスに含まれる固有IDを入力することで特定の範囲を時系列に沿って再現します。これはグルドンに限らず各マストドンインスタンスに対応しています。
