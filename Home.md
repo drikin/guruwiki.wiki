@@ -39,7 +39,7 @@ Mixlrのアプリまたは、Webページで聞くことができる。[こち�
  - Discordへの参加方法  
 	招待リンクが必要。詳しくは[こちらにて](https://github.com/drikin/guruwiki/wiki/Discord%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
- - [BS Magazine](https://note.mu/drikin/m/m55ec296b7655) (Webメールマガジン)【有料】
+ - [BS Magazine](https://note.mu/drikin/m/m55ec296b7655) (Webメールマガジン)【有料】<br>
 	テクノロジー系ポッドキャスト番組として人気の「backspace.fm」主催者の3人（ドリキン、松尾、ジャーマネ）を中心にお届けする雑誌。 ポッドキャストやYouTubeでは取り上げきれない話題をピックアップして語り合う。<br>料金：¥1,980 / 月　発行周期：月10回配信予定
 
 ### 現在停止中(？)のサービス
