@@ -196,5 +196,5 @@ YouTube プレミア 番組表。プレミア公開待ちのYouTube動画のス�
 	 - ...
 
  - サポートメンバー
-	 - [OKT[mstdn]](https://mstdn.guru/@nemuii)  : [mailing list[入力フォーム]](http://backspace.us11.list-manage.com/subscribe?u=09c933bd3997c1d16dbed156a&id=84b6529b91)
+	 - [OKT[mstdn]](https://mstdn.guru/@nemuii)  
 
