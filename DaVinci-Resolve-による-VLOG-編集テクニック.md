@@ -539,26 +539,24 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 有償のプラグインを使用することで、さらにクオリティをアップさせることができます。ここでは Waves の NS1 と Vocal Rider を紹介します。
 
-* [Automatic Noise Suppression Plugin – NS1 | Waves](https://www.waves.com/plugins/ns1-noise-suppressor) $149 → $44.99 (特価時)
-* [Vocal Rider Plugin | Waves](https://www.waves.com/plugins/vocal-rider) $249 → $44.99 (特価時)
-プラグインはブラックフライデーやサイバーマンデーなどで安くなります。
+* [Automatic Noise Suppression Plugin – NS1 | Waves](https://www.waves.com/plugins/ns1-noise-suppressor) <br>$149 → $44.99 (特価時)
+* [Vocal Rider Plugin | Waves](https://www.waves.com/plugins/vocal-rider) <br>$249 → $44.99 (特価時)
 
-インストール方法は後述の項目をご参照ください。
+プラグインはブラックフライデーやサイバーマンデーなどで安くなります。<br>インストール方法は後述の項目をご参照ください。
 
 Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 * エフェクト > VST > NS1 Stereo<br>　値を 20 に設定
 * エフェクト > VST > Vocal Rider Stereo<br>　Load > Loud Vocal を選ぶ
 
-[編集ライブ](https://mstdn.guru/system/media_attachments/files/000/802/655/original/67761de1b7e8ba4b.jpg)
-参考：[【2019年度版】全部見せます Davinci Resolve でVLOG編集ライブ - YouTube
-1:52:16 〜 https://www.youtube.com/watch?v=juIHYurrzUA&t=1h52m16s
+![編集ライブ](https://mstdn.guru/system/media_attachments/files/000/802/655/original/67761de1b7e8ba4b.jpg)
+参考：[【2019年度版】全部見せます Davinci Resolve でVLOG編集ライブ - YouTube<br>1:52:16 〜 https://www.youtube.com/watch?v=juIHYurrzUA&t=1h52m16s
 
-[ほんとにオススメ](https://mstdn.guru/system/media_attachments/files/000/802/653/original/053bdf8ca6418d14.png)
+![ほんとにオススメ](https://mstdn.guru/system/media_attachments/files/000/802/653/original/053bdf8ca6418d14.png)
 
-[がんばらないで](https://mstdn.guru/system/media_attachments/files/000/802/570/original/3a5969726b376378.png)
+![がんばらないで](https://mstdn.guru/system/media_attachments/files/000/802/570/original/3a5969726b376378.png)
 
-[やりかた](https://mstdn.guru/system/media_attachments/files/000/802/654/original/9a1e2a1d4fef5ee9.png)
+![やりかた](https://mstdn.guru/system/media_attachments/files/000/802/654/original/9a1e2a1d4fef5ee9.png)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
