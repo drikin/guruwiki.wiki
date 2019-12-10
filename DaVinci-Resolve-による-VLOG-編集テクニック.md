@@ -798,7 +798,7 @@ Waves プラグインを使用するには Waves Central アプリケーショ�
 
 ![VSTプラグイン](https://mstdn.guru/system/media_attachments/files/000/802/686/original/a9dfe1baf83fec9c.png)
 
-プラグインのライセンスを外して他のコンピュータに移行したい場合は、Waves Central の Licenses タブから Connected Devices から Device (ハードディスク) を選び、Deactivate をクリックすることで端末に固定されたライセンスが解除されます。
+プラグインのライセンスを外して他のコンピュータに移行したい場合は、Waves Central の Licenses タブから Connected Devices の Device (ハードディスク) を選び、Deactivate をクリックすることで端末に固定されたライセンスが解除されます。
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
