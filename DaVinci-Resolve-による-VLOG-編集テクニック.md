@@ -42,7 +42,7 @@
 * [DaVinci Resolve Studio](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#davinci-resolve-studio)
 * [有用な日本語資料](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%9C%89%E7%94%A8%E3%81%AA%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%B3%87%E6%96%99)
 * [ソフトウェアアップデート](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)
-* Waves プラグインの使用方法
+* [Waves プラグインの使用方法](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#waves-%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
 * [完全なアンインストール for macOS](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E5%AE%8C%E5%85%A8%E3%81%AA%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-for-macos)
 
 ***
@@ -543,7 +543,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 * [Automatic Noise Suppression Plugin – NS1 | Waves](https://www.waves.com/plugins/ns1-noise-suppressor) <br>$149 → $44.99 (特価時)
 * [Vocal Rider Plugin | Waves](https://www.waves.com/plugins/vocal-rider) <br>$249 → $44.99 (特価時)
 
-プラグインはブラックフライデーやサイバーマンデーなどで安くなります。<br>インストール方法は後述の項目をご参照ください。
+プラグインはブラックフライデーやサイバーマンデーなどで安くなります。<br>インストール方法は[後述の項目](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#waves-%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)をご参照ください。
 
 Fairlight ワークスペースを開き、ミキサーを表示させる。
 
