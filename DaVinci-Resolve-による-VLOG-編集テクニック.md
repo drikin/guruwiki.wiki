@@ -549,7 +549,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 * エフェクト > VST > NS1 Stereo<br>　値を 20 に設定
 * エフェクト > VST > Vocal Rider Stereo<br>　Load > Loud Vocal を選ぶ
 
-### 参考：【2019年度版】全部見せます Davinci Resolve でVLOG編集ライブ - YouTube
+### 参考：【2019年度版】全部見せます Davinci Resolve でVLOG編集ライブ
 
 ![編集ライブ](https://mstdn.guru/system/media_attachments/files/000/802/655/original/67761de1b7e8ba4b.jpg)<br>1:52:16 〜 [https://www.youtube.com/watch?v=juIHYurrzUA&t=1h52m16s](https://www.youtube.com/watch?v=juIHYurrzUA&t=1h52m16s)
 
