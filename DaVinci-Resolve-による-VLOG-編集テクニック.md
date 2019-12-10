@@ -15,9 +15,9 @@
 * [編集素材の最適化](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B7%A8%E9%9B%86%E7%B4%A0%E6%9D%90%E3%81%AE%E6%9C%80%E9%81%A9%E5%8C%96)
 * [素材を管理するクリップカラー](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B4%A0%E6%9D%90%E3%82%92%E7%AE%A1%E7%90%86%E3%81%99%E3%82%8B%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%82%AB%E3%83%A9%E3%83%BC)
 * [別録り音声との自動同期](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E5%88%A5%E9%8C%B2%E3%82%8A%E9%9F%B3%E5%A3%B0%E3%81%A8%E3%81%AE%E8%87%AA%E5%8B%95%E5%90%8C%E6%9C%9F)
+* [モノラルで収録した音声をステレオに分ける（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%83%A2%E3%83%8E%E3%83%A9%E3%83%AB%E3%81%A6%E3%82%99%E5%8F%8E%E9%8C%B2%E3%81%97%E3%81%9F%E9%9F%B3%E5%A3%B0%E3%82%92%E3%82%B9%E3%83%86%E3%83%AC%E3%82%AA%E3%81%AB%E5%88%86%E3%81%91%E3%82%8B%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
 * [音量の自動調整](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E9%9F%B3%E9%87%8F%E3%81%AE%E8%87%AA%E5%8B%95%E8%AA%BF%E6%95%B4)
-* [モノラルで収録した音声をステレオに分ける（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%83%A2%E3%83%8E%E3%83%A9%E3%83%AB%E3%81%A6%E3%82%99%E5%8F%8E%E9%8C%B2%E3%81%97%E3%81%9F%E9%9F%B3%E5%A3%B0%E3%82%92%E3%82%B9%E3%83%86%E3%83%AC%E3%82%AA%E3%81%AB%E5%88%86%E3%81%91%E3%82%8B%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
-* [VLOG 向け音声加工（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog-%E5%90%91%E3%81%91%E9%9F%B3%E5%A3%B0%E5%8A%A0%E5%B7%A5%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
+* [VLOG 向け音声補正（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog-%E5%90%91%E3%81%91%E9%9F%B3%E5%A3%B0%E5%8A%A0%E5%B7%A5%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
 
 ### 編集加工
 
@@ -358,6 +358,26 @@ CIE 1931 xy を確認すると色域が拡大したことが分かります。�
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
+# モノラルで収録した音声をステレオに分ける（トラックごと）
+
+マイクで収録した音声ファイルは1チャンネルのモノトラックであることが多いです。その音声をそのままタイムラインに使うと L(左側) のみ音声が流れる状態になってしまいます。このようなモノトラックは Fairlight で LR どちらからも聞こえるように調整できます。
+
+マイクで収録した音声ファイルは BGM などのステレオクリップがあるトラックと同じトラックには置かず、調整を行うために専用のオーディオトラックを用意してそちらにおきます。
+
+![ミキサーのパン](https://mstdn.guru/system/media_attachments/files/000/506/906/original/64769ef04bca8706.png)
+
+1. Fairlight ワークスペースを開き、ミキサーを表示させる。
+2. L チャンネルしかないオーディオトラックのパンをクリックして開く。
+3. オーディオパンウィンドウのスプレッドを最大(FULL)から最小(PNT)にする<br>![オーディオパン](https://mstdn.guru/system/media_attachments/files/000/506/907/original/51889391bc1dd98e.png)
+
+左右に分かれていた音源が中央に集まって左右のスピーカーから音がなるようになります。
+
+![アニメーション](https://lh3.googleusercontent.com/9oZ4vANu5bxB4NkJnLKuUomnBct1oI5x9Aluo5HsQNOUZf28iDYkGvyfU5ULyv9v6C1Q-nUZC4o1E7iqmPaba-MwQLBAXRyBFX-R2V5KtgX9HRqqOBEAcfh6xnrsRsUfz5PvEQzohQU63mDxVl29CmkKDyfM_5NWWR2dpQsijxtkNt0JCJspjEygLoGxDE1ikFVnLsacye3rhWN3Q-a7X42r_S7GYjf6GDh0ZHfDb1sloAca7Aew7_n3dIbyTD4GMGHGJUhpIBTz4MIj7ieB1ZuDryEg9mTv9YHaOGqB1J4tn6JS4mEfvQEUFqbw5konr5md6QogXx5HGG1WlBDTCpzxgKIJWNlHp-gaq9uLauJkvMyrGgl6RoYOPfhXZohRdX3C8v20LPNOhXE0_k30gjnBqOruzMUL81y0nQBwUVLu3vohOj4m_bVr3Ok5IMcY2eZwA439RLzuGTXmKqvcs8CxU0TDr1h51dqpvltc3-_7pubbJfRu0WFeTVb8toceT00nWysS65miaGYFOPU2Rq18PEE8lTGSkZStml64U_BCbav6_G4MvRU6AyyB0xpDpz0LMgM5BrSu3dKrj1AwfXoBOpm7psgNFcWtzog9yDvt71Azo7p-dgEV8oxXguTp4_pZ3ezAdOjQL5xPrkaEBh4aCltsOEfjgeHwno5ePUu4w45sz-R6YxmqvZDRsKL3tN7B3RebMlhQ5qiB5HDuIWGwVQ=w368-h284-no) 
+
+ソース：[モノラルで収録した音声をステレオに分ける方法](https://vook.vc/n/648)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
 # 音量の自動調整
 
 音量を調整するために視覚的に調整できるようにメーターを出して編集するようにしましょう。<br>右上の ミキサー をクリックし、表示されるパネルを メーター に切り替えます。
@@ -396,27 +416,7 @@ CIE 1931 xy を確認すると色域が拡大したことが分かります。�
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
-# モノラルで収録した音声をステレオに分ける（トラックごと）
-
-マイクで収録した音声ファイルは1チャンネルのモノトラックであることが多いです。その音声をそのままタイムラインに使うと L(左側) のみ音声が流れる状態になってしまいます。このようなモノトラックは Fairlight で LR どちらからも聞こえるように調整できます。
-
-マイクで収録した音声ファイルは BGM などのステレオクリップがあるトラックと同じトラックには置かず、調整を行うために専用のオーディオトラックを用意してそちらにおきます。
-
-![ミキサーのパン](https://mstdn.guru/system/media_attachments/files/000/506/906/original/64769ef04bca8706.png)
-
-1. Fairlight ワークスペースを開き、ミキサーを表示させる。
-2. L チャンネルしかないオーディオトラックのパンをクリックして開く。
-3. オーディオパンウィンドウのスプレッドを最大(FULL)から最小(PNT)にする<br>![オーディオパン](https://mstdn.guru/system/media_attachments/files/000/506/907/original/51889391bc1dd98e.png)
-
-左右に分かれていた音源が中央に集まって左右のスピーカーから音がなるようになります。
-
-![アニメーション](https://lh3.googleusercontent.com/9oZ4vANu5bxB4NkJnLKuUomnBct1oI5x9Aluo5HsQNOUZf28iDYkGvyfU5ULyv9v6C1Q-nUZC4o1E7iqmPaba-MwQLBAXRyBFX-R2V5KtgX9HRqqOBEAcfh6xnrsRsUfz5PvEQzohQU63mDxVl29CmkKDyfM_5NWWR2dpQsijxtkNt0JCJspjEygLoGxDE1ikFVnLsacye3rhWN3Q-a7X42r_S7GYjf6GDh0ZHfDb1sloAca7Aew7_n3dIbyTD4GMGHGJUhpIBTz4MIj7ieB1ZuDryEg9mTv9YHaOGqB1J4tn6JS4mEfvQEUFqbw5konr5md6QogXx5HGG1WlBDTCpzxgKIJWNlHp-gaq9uLauJkvMyrGgl6RoYOPfhXZohRdX3C8v20LPNOhXE0_k30gjnBqOruzMUL81y0nQBwUVLu3vohOj4m_bVr3Ok5IMcY2eZwA439RLzuGTXmKqvcs8CxU0TDr1h51dqpvltc3-_7pubbJfRu0WFeTVb8toceT00nWysS65miaGYFOPU2Rq18PEE8lTGSkZStml64U_BCbav6_G4MvRU6AyyB0xpDpz0LMgM5BrSu3dKrj1AwfXoBOpm7psgNFcWtzog9yDvt71Azo7p-dgEV8oxXguTp4_pZ3ezAdOjQL5xPrkaEBh4aCltsOEfjgeHwno5ePUu4w45sz-R6YxmqvZDRsKL3tN7B3RebMlhQ5qiB5HDuIWGwVQ=w368-h284-no) 
-
-ソース：[モノラルで収録した音声をステレオに分ける方法](https://vook.vc/n/648)
-
-＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
-
-# VLOG 向け音声加工（トラックごと）
+# VLOG 向け音声補正（トラックごと）
 
 Fairlight ワークスペースを開き、ミキサーを表示させる。
 
