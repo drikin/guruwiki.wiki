@@ -17,7 +17,7 @@
 * [別録り音声との自動同期](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E5%88%A5%E9%8C%B2%E3%82%8A%E9%9F%B3%E5%A3%B0%E3%81%A8%E3%81%AE%E8%87%AA%E5%8B%95%E5%90%8C%E6%9C%9F)
 * [モノラルで収録した音声をステレオに分ける（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%83%A2%E3%83%8E%E3%83%A9%E3%83%AB%E3%81%A6%E3%82%99%E5%8F%8E%E9%8C%B2%E3%81%97%E3%81%9F%E9%9F%B3%E5%A3%B0%E3%82%92%E3%82%B9%E3%83%86%E3%83%AC%E3%82%AA%E3%81%AB%E5%88%86%E3%81%91%E3%82%8B%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
 * [音量の自動調整](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E9%9F%B3%E9%87%8F%E3%81%AE%E8%87%AA%E5%8B%95%E8%AA%BF%E6%95%B4)
-* [VLOG 向け音声補正（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog-%E5%90%91%E3%81%91%E9%9F%B3%E5%A3%B0%E5%8A%A0%E5%B7%A5%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
+* [VLOG 向け音声補正（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog-%E5%90%91%E3%81%91%E9%9F%B3%E5%A3%B0%E8%A3%9C%E6%AD%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
 
 ### 編集加工
 
