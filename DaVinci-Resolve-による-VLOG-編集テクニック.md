@@ -42,6 +42,7 @@
 * [DaVinci Resolve Studio](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#davinci-resolve-studio)
 * [有用な日本語資料](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%9C%89%E7%94%A8%E3%81%AA%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%B3%87%E6%96%99)
 * [ソフトウェアアップデート](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)
+* Waves プラグインの使用方法
 * [完全なアンインストール for macOS](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E5%AE%8C%E5%85%A8%E3%81%AA%E3%82%A2%E3%83%B3%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-for-macos)
 
 ***
@@ -776,6 +777,28 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 [サポートセンター | Blackmagic Design](https://www.blackmagicdesign.com/jp/support/family/davinci-resolve-and-fusion)
 
 ![最新ダウンロード](https://mstdn.guru/system/media_attachments/files/000/347/982/original/a39c0e6b5aa2d27b.png?1542181260)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+# Waves プラグインの使用方法
+
+Waves プラグインを使用するには Waves Central アプリケーションから行います。下記の手順でプラグインを使う準備を行ってください。
+
+1. Waves アカウントの作成<br>[https://www.waves.com/create-account](https://www.waves.com/create-account)
+2. Waves アカウントにログイン<br>[https://www.waves.com/login](https://www.waves.com/login)
+3. プラグインを購入
+4. 自分のアカウントの My Products に製品が追加されているか確認<br>[https://www.waves.com/account/products](https://www.waves.com/account/products)<br>プラグインを国内で購入した場合は、シリアルナンバーが送付されてきます。シリアルナンバーは Register Products から入力することでアカウントに登録されます。<br>[https://www.waves.com/account/register](https://www.waves.com/account/register)
+5. Waves Central のダウンロード<br>[https://www.waves.com/downloads/central](https://www.waves.com/downloads/central)
+6. Waves Central アプリケーションを起動し、アカウントにログイン
+7. My Products に表示されているプラグインを選び、Install and Activate をクリック
+
+これでインストールとライセンスの適用が完了し、プラグインが使用できるようになります。
+
+もし、プラグインが認識しない場合は、DaVinci Resolve > 環境設定... > システム > オーディオプラグイン を開き、VST プラグインフォルダが追加されていることを確認してください。（デフォルトで追加されています）
+
+![VSTプラグイン](https://mstdn.guru/system/media_attachments/files/000/802/686/original/a9dfe1baf83fec9c.png)
+
+プラグインのライセンスを外して他のコンピュータに移行したい場合は、Waves Central の Licenses タブから Connected Devices から Device (ハードディスク) を選び、Deactivate をクリックすることで端末に固定されたライセンスが解除されます。
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
