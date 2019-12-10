@@ -16,8 +16,6 @@
 * [素材を管理するクリップカラー](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B4%A0%E6%9D%90%E3%82%92%E7%AE%A1%E7%90%86%E3%81%99%E3%82%8B%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%82%AB%E3%83%A9%E3%83%BC)
 * [別録り音声との自動同期](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E5%88%A5%E9%8C%B2%E3%82%8A%E9%9F%B3%E5%A3%B0%E3%81%A8%E3%81%AE%E8%87%AA%E5%8B%95%E5%90%8C%E6%9C%9F)
 * [モノラルで収録した音声をステレオに分ける（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E3%83%A2%E3%83%8E%E3%83%A9%E3%83%AB%E3%81%A6%E3%82%99%E5%8F%8E%E9%8C%B2%E3%81%97%E3%81%9F%E9%9F%B3%E5%A3%B0%E3%82%92%E3%82%B9%E3%83%86%E3%83%AC%E3%82%AA%E3%81%AB%E5%88%86%E3%81%91%E3%82%8B%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
-* [音量の自動調整](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E9%9F%B3%E9%87%8F%E3%81%AE%E8%87%AA%E5%8B%95%E8%AA%BF%E6%95%B4)
-* [VLOG 向け音声補正（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog-%E5%90%91%E3%81%91%E9%9F%B3%E5%A3%B0%E8%A3%9C%E6%AD%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
 
 ### 編集加工
 
@@ -25,6 +23,8 @@
 * [映像の手ブレ補正（クリップごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%81%AE%E6%89%8B%E3%83%96%E3%83%AC%E8%A3%9C%E6%AD%A3%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%81%94%E3%81%A8)
 * [簡易ぼかし](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B0%A1%E6%98%93%E3%81%BC%E3%81%8B%E3%81%97)
 * [映像ノイズリダクション関連（有償機能）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%83%8E%E3%82%A4%E3%82%BA%E3%83%AA%E3%83%80%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%A2%E9%80%A3%E6%9C%89%E5%84%9F%E6%A9%9F%E8%83%BD)
+* [音量の自動調整](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E9%9F%B3%E9%87%8F%E3%81%AE%E8%87%AA%E5%8B%95%E8%AA%BF%E6%95%B4)
+* [VLOG 向け音声補正（トラックごと）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog-%E5%90%91%E3%81%91%E9%9F%B3%E5%A3%B0%E8%A3%9C%E6%AD%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%81%94%E3%81%A8)
 
 ### 出力（デリバー）
 
@@ -378,59 +378,6 @@ CIE 1931 xy を確認すると色域が拡大したことが分かります。�
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
-# 音量の自動調整
-
-音量を調整するために視覚的に調整できるようにメーターを出して編集するようにしましょう。<br>右上の ミキサー をクリックし、表示されるパネルを メーター に切り替えます。
-
-![ミキサー](https://mstdn.guru/system/media_attachments/files/000/641/647/original/0f0a882ff2083eb2.png)　![メーター](https://mstdn.guru/system/media_attachments/files/000/641/648/original/ff4438a110bbcf0f.png)
-
-一般的にはメーターに表示される赤いところを飛び出ないように音量を調整します。ピーク時では多少飛び出てもOKです。
-
-![ピーク越え](https://mstdn.guru/system/media_attachments/files/000/641/649/original/802a49933f5ca567.png)
-
-タイムラインのクリップに表示された波形をみて調整することができます。ここの白い線を上げ下げすることでクリップ全体の音量を調整することができます。波形が白い線を越えないように調整することでいい感じの音量になります。
-
-![音量調整](https://lh3.googleusercontent.com/tPhyL-kk-Dff-IxR_zyX8c_pxlLT4WyE7cKUIF55i29y-xuOudOgDJMm1PV1X9pO_ANRPSgvju4fPd1-NC8n1_Rf_xH1TigbZYf5GGJd5ST-F0bDMyrzrSsc6UagGgEhAO1FA3PQejwxvUjh6BCz-NvmFtP7NiN-wdchNUOabckqZ_iSi4_0RZ0JBq5Qx49B8eeSpawwCHy1egnkfb3tYcB8lN5mq_resBpYhsV544Qf3nTfUmotKRmPA_8LSKLf_qmjgqc2sHlrk6yjnGZ4yUMcW6boHE3Ld8j1akaDkt0rOMjwotL7gSlr3sd8nr4rBydWBu9GgdBVScHTmCTje0zw2EvR7slGooH9yCwZoKqOZubAs1NqcXfLeAOSufUdSBf84IGKHm9RGMKztEvPQq2xOMUcWbRWv5AAB-I6DVcgd4CTsv7BMkEDNUUBOEIqy5L7EAaKAj2v1h9lhFshF_71st7JwSuXgby56-exRYyWmXHzR02TtFltJm9V1RschLhMwc2Ac2D9232sttWWj-SR76MRmz13AOprHz10tS6MAqGmlW-kl27O55l8vSDBzJD66BATGBCIjxFg-4ZvfGCPzSfqqEn92bCxYUOidMzfmqJEwLH4DooODO56Oq8qIUAjABWMO4dY-jZLWPfmesOi3y255bqfM8L6j2dYTULNVOL4z3HkYQ33348-V-k5_3-gywV1OaS91L-4rU6HaVqfLA=w186-h181-no)
-
-同じ事が右上にある インスペクタ の クリップのボリューム から行えます。ここでは数値入力もできます。![リセット](https://mstdn.guru/system/media_attachments/files/000/641/653/original/51ccebeef674c492.png) をクリックすれば設定値をリセットできます。
-
-![インスペクタの音量調整](https://mstdn.guru/system/media_attachments/files/000/641/650/original/b5aa4806420ee9fc.png)
-
-### 自動調整
-
-ひとつまたは複数のオーディオクリップの音量を自動調整する機能があります。タイムラインの全クリップ選択して オーディオレベルをノーマライズ(Normalize Audio Levels) すると全体でバランスしたままピーク持ち上げられます。
-
-![オーディオレベルをノーマライズ](https://mstdn.guru/system/media_attachments/files/000/641/651/original/aa55d7882740249f.png)
-
-設定値はデフォルトで問題ありません。DR16 から複数のラウドネス基準に対応するためにモードが追加されました。
-
-![ノーマライズ設定](https://mstdn.guru/system/media_attachments/files/000/641/654/original/01b9d16a25748e42.png)
-
-* ノーマライゼーションモード：Sample Peak Program
-* ターゲットレベル：-9.0 dBFS
-* レベル設定：相対 または 個別<br>相対は選んだ範囲の音量全体のバランスをみて調整します。<br>個別を選ぶと複数のクリップを選んでいても1クリップずつ調整します。
-
-ノーマライズを実行したら音量が適正か聴いて確かめることが重要です。必要に応じて個別に音量を調整してください。
-
-![音声自動調整](https://mstdn.guru/system/media_attachments/files/000/243/440/original/3d2a9be86b25bdf6.png)
-
-＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
-
-# VLOG 向け音声補正（トラックごと）
-
-Fairlight ワークスペースを開き、ミキサーを表示させる。
-
-![FairlightFX](https://mstdn.guru/system/media_attachments/files/000/243/468/original/3b6c2c8e302183ba.png)
-
-* エフェクト > FairlightFX > Noise Reduction<br>　左上のプルダウンから Reset Noise Profile を選ぶ。<br>　Auto Speech Mode ：有効<br>　（設定値はデフォルトから変えない）<br>　![Noise Reduction](https://mstdn.guru/system/media_attachments/files/000/243/469/original/7f1af00535f1a14e.png)
-* エフェクト > FairlightFX > Vocal Channel<br>　High Pass：有効<br>　Compressor：有効<br>　（設定値はデフォルトから変えない）<br>　![Vocal Channel](https://mstdn.guru/system/media_attachments/files/000/243/470/original/a2286ca26a8f57e1.png)
-
-音声があまりにも壊れる場合は Noise Reduction を外してみる。
-
-参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
-
-＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
-
 # AIカラグレ（自動カラーコレクション）
 
 DaVinci Resolve 16 以降では、DaVinci Neural Engine と呼ばれる AI を利用した自動カラーコレクションを利用することが出来ます。（無償版でも！）自動カラー機能は、カット・エディット・カラーのいずれのワークスペースでもメニューから使用出来ます。
@@ -522,6 +469,59 @@ DR15 以前の「自動カラー」機能に戻したい場合は、環境設定
 ![せいぜい](https://mstdn.guru/system/media_attachments/files/000/686/117/original/f8bfb846911cef56.png)
 
 ![薄くかけよう](https://mstdn.guru/system/media_attachments/files/000/686/115/original/d3964d9f6cfed9a1.png)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+# 音量の自動調整
+
+音量を調整するために視覚的に調整できるようにメーターを出して編集するようにしましょう。<br>右上の ミキサー をクリックし、表示されるパネルを メーター に切り替えます。
+
+![ミキサー](https://mstdn.guru/system/media_attachments/files/000/641/647/original/0f0a882ff2083eb2.png)　![メーター](https://mstdn.guru/system/media_attachments/files/000/641/648/original/ff4438a110bbcf0f.png)
+
+一般的にはメーターに表示される赤いところを飛び出ないように音量を調整します。ピーク時では多少飛び出てもOKです。
+
+![ピーク越え](https://mstdn.guru/system/media_attachments/files/000/641/649/original/802a49933f5ca567.png)
+
+タイムラインのクリップに表示された波形をみて調整することができます。ここの白い線を上げ下げすることでクリップ全体の音量を調整することができます。波形が白い線を越えないように調整することでいい感じの音量になります。
+
+![音量調整](https://lh3.googleusercontent.com/tPhyL-kk-Dff-IxR_zyX8c_pxlLT4WyE7cKUIF55i29y-xuOudOgDJMm1PV1X9pO_ANRPSgvju4fPd1-NC8n1_Rf_xH1TigbZYf5GGJd5ST-F0bDMyrzrSsc6UagGgEhAO1FA3PQejwxvUjh6BCz-NvmFtP7NiN-wdchNUOabckqZ_iSi4_0RZ0JBq5Qx49B8eeSpawwCHy1egnkfb3tYcB8lN5mq_resBpYhsV544Qf3nTfUmotKRmPA_8LSKLf_qmjgqc2sHlrk6yjnGZ4yUMcW6boHE3Ld8j1akaDkt0rOMjwotL7gSlr3sd8nr4rBydWBu9GgdBVScHTmCTje0zw2EvR7slGooH9yCwZoKqOZubAs1NqcXfLeAOSufUdSBf84IGKHm9RGMKztEvPQq2xOMUcWbRWv5AAB-I6DVcgd4CTsv7BMkEDNUUBOEIqy5L7EAaKAj2v1h9lhFshF_71st7JwSuXgby56-exRYyWmXHzR02TtFltJm9V1RschLhMwc2Ac2D9232sttWWj-SR76MRmz13AOprHz10tS6MAqGmlW-kl27O55l8vSDBzJD66BATGBCIjxFg-4ZvfGCPzSfqqEn92bCxYUOidMzfmqJEwLH4DooODO56Oq8qIUAjABWMO4dY-jZLWPfmesOi3y255bqfM8L6j2dYTULNVOL4z3HkYQ33348-V-k5_3-gywV1OaS91L-4rU6HaVqfLA=w186-h181-no)
+
+同じ事が右上にある インスペクタ の クリップのボリューム から行えます。ここでは数値入力もできます。![リセット](https://mstdn.guru/system/media_attachments/files/000/641/653/original/51ccebeef674c492.png) をクリックすれば設定値をリセットできます。
+
+![インスペクタの音量調整](https://mstdn.guru/system/media_attachments/files/000/641/650/original/b5aa4806420ee9fc.png)
+
+### 自動調整
+
+ひとつまたは複数のオーディオクリップの音量を自動調整する機能があります。タイムラインの全クリップ選択して オーディオレベルをノーマライズ(Normalize Audio Levels) すると全体でバランスしたままピーク持ち上げられます。
+
+![オーディオレベルをノーマライズ](https://mstdn.guru/system/media_attachments/files/000/641/651/original/aa55d7882740249f.png)
+
+設定値はデフォルトで問題ありません。DR16 から複数のラウドネス基準に対応するためにモードが追加されました。
+
+![ノーマライズ設定](https://mstdn.guru/system/media_attachments/files/000/641/654/original/01b9d16a25748e42.png)
+
+* ノーマライゼーションモード：Sample Peak Program
+* ターゲットレベル：-9.0 dBFS
+* レベル設定：相対 または 個別<br>相対は選んだ範囲の音量全体のバランスをみて調整します。<br>個別を選ぶと複数のクリップを選んでいても1クリップずつ調整します。
+
+ノーマライズを実行したら音量が適正か聴いて確かめることが重要です。必要に応じて個別に音量を調整してください。
+
+![音声自動調整](https://mstdn.guru/system/media_attachments/files/000/243/440/original/3d2a9be86b25bdf6.png)
+
+＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
+
+# VLOG 向け音声補正（トラックごと）
+
+Fairlight ワークスペースを開き、ミキサーを表示させる。
+
+![FairlightFX](https://mstdn.guru/system/media_attachments/files/000/243/468/original/3b6c2c8e302183ba.png)
+
+* エフェクト > FairlightFX > Noise Reduction<br>　左上のプルダウンから Reset Noise Profile を選ぶ。<br>　Auto Speech Mode ：有効<br>　（設定値はデフォルトから変えない）<br>　![Noise Reduction](https://mstdn.guru/system/media_attachments/files/000/243/469/original/7f1af00535f1a14e.png)
+* エフェクト > FairlightFX > Vocal Channel<br>　High Pass：有効<br>　Compressor：有効<br>　（設定値はデフォルトから変えない）<br>　![Vocal Channel](https://mstdn.guru/system/media_attachments/files/000/243/470/original/a2286ca26a8f57e1.png)
+
+音声があまりにも壊れる場合は Noise Reduction を外してみる。
+
+参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
