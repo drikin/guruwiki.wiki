@@ -24,7 +24,7 @@
 * [簡易ぼかし](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%B0%A1%E6%98%93%E3%81%BC%E3%81%8B%E3%81%97)
 * [映像ノイズリダクション関連（有償機能）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E6%98%A0%E5%83%8F%E3%83%8E%E3%82%A4%E3%82%BA%E3%83%AA%E3%83%80%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%A2%E9%80%A3%E6%9C%89%E5%84%9F%E6%A9%9F%E8%83%BD)
 * [VLOG 向け音声補正](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#vlog-%E5%90%91%E3%81%91%E9%9F%B3%E5%A3%B0%E8%A3%9C%E6%AD%A3)
-* [音声を整えて聴きやすくする）](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E9%9F%B3%E5%A3%B0%E3%82%92%E6%95%B4%E3%81%88%E3%81%A6%E8%81%B4%E3%81%8D%E3%82%84%E3%81%99%E3%81%8F%E3%81%99%E3%82%8B)
+* [音声を整えて聴きやすくする](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E9%9F%B3%E5%A3%B0%E3%82%92%E6%95%B4%E3%81%88%E3%81%A6%E8%81%B4%E3%81%8D%E3%82%84%E3%81%99%E3%81%8F%E3%81%99%E3%82%8B)
 
 ### 出力（デリバー）
 
