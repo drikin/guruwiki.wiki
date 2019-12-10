@@ -472,7 +472,15 @@ DR15 以前の「自動カラー」機能に戻したい場合は、環境設定
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
-# 音量の自動調整
+# VLOG 向け音声補正
+
+音声のクオリティは映像のクオリティと同じぐらい重要です。音声のクオリティが良いことで聴きやすい映像作品となり、VLOG を聴き続けてもらうことができます。一般的に音声の加工(補正)は次の順に行います。
+
+1. 音量調整（ノーマライズ）
+2. ノイズ除去（ノイズリダクション）
+3. 音声を目立たせる
+
+### 音量の確認とオーディオ波形
 
 音量を調整するために視覚的に調整できるようにメーターを出して編集するようにしましょう。<br>右上の ミキサー をクリックし、表示されるパネルを メーター に切り替えます。
 
@@ -490,7 +498,7 @@ DR15 以前の「自動カラー」機能に戻したい場合は、環境設定
 
 ![インスペクタの音量調整](https://mstdn.guru/system/media_attachments/files/000/641/650/original/b5aa4806420ee9fc.png)
 
-### 自動調整
+### 音量の自動調整（ノーマライズ）
 
 ひとつまたは複数のオーディオクリップの音量を自動調整する機能があります。タイムラインの全クリップ選択して オーディオレベルをノーマライズ(Normalize Audio Levels) すると全体でバランスしたままピーク持ち上げられます。
 
@@ -510,7 +518,11 @@ DR15 以前の「自動カラー」機能に戻したい場合は、環境設定
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
-# VLOG 向け音声補正（トラックごと）
+# 音声を整えて聴きやすくする
+
+すべてのクリップの音量を調整できたところで、さらなるクオリティをアップさせるために Fairlight でプラグインを適用してみましょう。
+
+### 基本機能（トラックごと）
 
 Fairlight ワークスペースを開き、ミキサーを表示させる。
 
@@ -522,6 +534,31 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 音声があまりにも壊れる場合は Noise Reduction を外してみる。
 
 参考：[動画編集で使える3つの小技 #DavinciResolve #559 #4K #α7III - YouTube](https://www.youtube.com/watch?v=tkJ6dlSVZkE)
+
+### 有償プラグイン（トラックごと）
+
+有償のプラグインを使用することで、さらにクオリティをアップさせることができます。ここでは Waves の NS1 と Vocal Rider を紹介します。
+
+* [Automatic Noise Suppression Plugin – NS1 | Waves](https://www.waves.com/plugins/ns1-noise-suppressor) $149 → $44.99 (特価時)
+* [Vocal Rider Plugin | Waves](https://www.waves.com/plugins/vocal-rider) $249 → $44.99 (特価時)
+プラグインはブラックフライデーやサイバーマンデーなどで安くなります。
+
+インストール方法は後述の項目をご参照ください。
+
+Fairlight ワークスペースを開き、ミキサーを表示させる。
+
+* エフェクト > VST > NS1 Stereo<br>　値を 20 に設定
+* エフェクト > VST > Vocal Rider Stereo<br>　Load > Loud Vocal を選ぶ
+
+[編集ライブ](https://mstdn.guru/system/media_attachments/files/000/802/655/original/67761de1b7e8ba4b.jpg)
+参考：[【2019年度版】全部見せます Davinci Resolve でVLOG編集ライブ - YouTube
+1:52:16 〜 https://www.youtube.com/watch?v=juIHYurrzUA&t=1h52m16s
+
+[ほんとにオススメ](https://mstdn.guru/system/media_attachments/files/000/802/653/original/053bdf8ca6418d14.png)
+
+[がんばらないで](https://mstdn.guru/system/media_attachments/files/000/802/570/original/3a5969726b376378.png)
+
+[やりかた](https://mstdn.guru/system/media_attachments/files/000/802/654/original/9a1e2a1d4fef5ee9.png)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
