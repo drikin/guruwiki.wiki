@@ -105,7 +105,7 @@ DaVinci Resolve では撮影した映像素材をリンク（常に参照）し�
 
 ### Windows 10 で H.265/HEVC の動画ファイルを読み込む
 
-Windows 10 では iPhone や GoPro で撮影した HEVC 動画を読み込めないことがあります。そのような場合は Microsoft Store から HEVC コーデックを別途インストールしてください。
+iPhone や GoPro で撮影した HEVC 動画を Windows 10 では読み込めないことがあります。そのような場合は Microsoft Store から HEVC コーデックを別途インストールしてください。
 
 - [デバイス製造元からの HEVC ビデオ拡張機能 を入手 - Microsoft Store ja-JP](https://www.microsoft.com/ja-jp/p/%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E8%A3%BD%E9%80%A0%E5%85%83%E3%81%8B%E3%82%89%E3%81%AE-hevc-%E3%83%93%E3%83%87%E3%82%AA%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD/9n4wgh0z6vhq)（無料）
 
