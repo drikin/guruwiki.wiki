@@ -22,16 +22,22 @@
 	 - Android
 誰かが書くよ！
 
+
+* 
+1. 
+
  - backspace.fm ライブの視聴方法
 
 Mixlrのアプリまたは、Webページで聞くことができる。[こちらのリンクから飛べます。](http://mixlr.com/backspacefm/)
 	- iOSデバイス  
 ![FOLLOW](https://mstdn.guru/system/media_attachments/files/000/841/413/original/3cf564706b2cbe6d.png)
-		1. App Store から Mixlr (無料) をダウンロードします。
-		1. 初回起動時の Mixlr による通知を許可します。
-		1. 左上のギア(歯車)アイコンから Mixlr アカウントを作成またはログインします。
-		1. 右上の検索から backspacefm を検索します。
-		1. BACKSPACEFM を FOLLOW します。
+
+1. App Store から Mixlr (無料) をダウンロードします。
+1. 初回起動時の Mixlr による通知を許可します。
+1. 左上のギア(歯車)アイコンから Mixlr アカウントを作成またはログインします。
+1. 右上の検索から backspacefm を検索します。
+1. BACKSPACEFM を FOLLOW します。
+
 	- Android
 誰かが書くよ！
 
