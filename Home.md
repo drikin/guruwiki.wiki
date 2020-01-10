@@ -19,8 +19,7 @@
 		1. backspace.fm を登録します。
 		1. エピソードをダウンロードすると左下にある [ライブラリ] から聴くことが出来ます。<br>(バージョンなどにより異なります)
 		1. もし、backspace.fm を解除したい場合は ライブラリ > 番組 > 編集 > ー アイコン から削除できます。
-	 - Android
-誰かが書くよ！
+	 - Android<br>誰かが書くよ！
 
  - backspace.fm ライブの視聴方法<br>Mixlrのアプリまたは、Webページで聞くことができる。[こちらのリンクから飛べます。](http://mixlr.com/backspacefm/)
 	 - iOSデバイス<br>![FOLLOW](https://mstdn.guru/system/media_attachments/files/000/841/413/original/3cf564706b2cbe6d.png)
