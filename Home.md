@@ -23,6 +23,7 @@
 誰かが書くよ！
 
  - backspace.fm ライブの視聴方法
+
 Mixlrのアプリまたは、Webページで聞くことができる。[こちらのリンクから飛べます。](http://mixlr.com/backspacefm/)
 	 - iOSデバイス  
 ![FOLLOW](https://mstdn.guru/system/media_attachments/files/000/841/413/original/3cf564706b2cbe6d.png)
