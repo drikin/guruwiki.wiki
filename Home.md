@@ -13,7 +13,7 @@
  - backspace.fm ポッドキャストの購読方法
 	 - iOSデバイス  
 ![購読方法](https://mstdn.guru/system/media_attachments/files/000/716/145/original/3a2a5986fb61d648.png)
-		1. App Store から Apple Podcasts (無料) をダウンロードします。
+		1. App Store から [Apple Podcasts](https://apps.apple.com/jp/app/apple-podcasts/id525463029) (無料) をダウンロードします。
 		1. Podcast アプリを開き、右下の検索をタップします。
 		1. backspace.fm を検索すると [すべてのPodcast] タブに表示されます。
 		1. backspace.fm を登録します。
@@ -23,7 +23,7 @@
 
  - backspace.fm ライブの視聴方法<br>Mixlrのアプリまたは、Webページで聞くことができる。[こちらのリンクから飛べます。](http://mixlr.com/backspacefm/)
 	 - iOSデバイス<br>![FOLLOW](https://mstdn.guru/system/media_attachments/files/000/841/413/original/3cf564706b2cbe6d.png)
-		1. App Store から Mixlr (無料) をダウンロードします。
+		1. App Store から [Mixlr](https://apps.apple.com/jp/app/mixlr-social-live-audio/id583705714) (無料) をダウンロードします。
 		1. 初回起動時の Mixlr による通知を許可します。
 		1. 左上のギア(歯車)アイコンから Mixlr アカウントを作成またはログインします。
 		1. 右上の検索から backspacefm を検索します。
