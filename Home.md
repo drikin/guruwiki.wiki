@@ -23,6 +23,8 @@
 誰かが書くよ！
 
  - backspace.fm ライブの視聴方法  
+	 - iOSデバイス  
+![FOLLOW](https://mstdn.guru/system/media_attachments/files/000/841/413/original/3cf564706b2cbe6d.png)
 Mixlrのアプリまたは、Webページで聞くことができる。[こちらのリンクから飛べます。](http://mixlr.com/backspacefm/) また、グルドンの [Webページ](https://mstdn.guru/web/timelines/public/local) を開いているときに、ライブが始まると再生することもできます。<br>![グルドンのページを開いていれば再生可能](https://mstdn.guru/system/media_attachments/files/000/259/779/original/2c66f8ae652fca7b.png)
 
  - 配信スケジュールカレンダーの登録方法  
