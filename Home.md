@@ -27,8 +27,10 @@
 		1. 初回起動時の Mixlr による通知を許可します。
 		1. 左上のギア(歯車)アイコンから Mixlr アカウントを作成またはログインします。
 		1. 右上の検索から backspacefm を検索します。
-		1. BACKSPACEFM を FOLLOW します。<br>備考: 通知が必要なければ [BACKSPACEFM](http://mixlr.com/backspacefm/) のページを Safari にブックマークして直接ライブを聞くこともできます。
+		1. BACKSPACEFM を FOLLOW します。
 	 - Android<br>誰かが書くよ！
+
+備考: 通知が必要なければ [BACKSPACEFM](http://mixlr.com/backspacefm/) のページを Safari などのブラウザにブックマークして直接ライブを聞くこともできます。
 
  - 配信スケジュールカレンダーの登録方法  
 	 - カレンダー登録はGoogleカレンダーを使用しています。
