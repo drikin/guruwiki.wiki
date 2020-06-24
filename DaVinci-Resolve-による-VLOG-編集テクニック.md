@@ -605,7 +605,7 @@ Fairlight ワークスペースを開き、ミキサーを表示させる。
 
 書き出された ProRes ファイルはとてつもなくサイズがでかいです。少なくとも数GB。YouTube にアップロードできるファイルの最大サイズは、128 GB または 12 時間のいずれか小さい方です。128 GB を超えてしまったらタイムラインの長さを短くするか、別のコーデックを指定します。
 
-参考：[15 分を超える動画のアップロード - パソコン - YouTube ヘルプ](https://support.google.com/youtube/answer/71673?hl=ja&co=GENIE.Platform%3DDesktop&oco=0)
+参考：[15 分を超える動画のアップロード - パソコン - YouTube ヘルプ](https://support.google.com/youtube/answer/71673?hl=ja&co=GENIE.Platform%3DDesktop&oco=0)<br>参考：[YouTube でサポートされているファイル形式 - YouTube ヘルプ](https://support.google.com/youtube/troubleshooter/2888402?hl=ja)
 
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
