@@ -769,7 +769,7 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 
 1. DaVinci Resolve を終了
 2. https://www.blackmagicdesign.com/jp/products/davinciresolve/ から Studio をダウンロード
-3. 左下の「ダウンロードのみ」をクリック<br>![Download](https://mstdn.guru/system/media_attachments/files/001/208/436/original/3fd745b86ce1ecec.png)
+3. 左下の「ダウンロードのみ」をクリック<br>![Download](https://mstdn.guru/system/media_attachments/files/001/208/437/original/790dae57c1051745.png)
 4. Mac HD > アプリケーション > DaVinci Resolve > Uninstall Resolve.app を実行
 5. Uninstall をクリック<br>![Uninstall](https://mstdn.guru/system/media_attachments/files/001/208/433/original/8169565d12e3e388.png)
 6. DaVinci_Resolve_Studio_16.2.7_Mac.zip を展開
