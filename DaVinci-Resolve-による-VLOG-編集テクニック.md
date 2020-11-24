@@ -765,6 +765,21 @@ Windows 版で H.264 処理をする時に GPU が動いていないようなら
 
 [ライセンスキーに関するFAQ | Vook(ヴック)](https://v.vook.vc/n/741)
 
+## DaVinci Resolve (無償版) から DaVinci Resolve Studio (有償版) への切り替え手順
+
+1. DaVinci Resolve を終了
+2. https://www.blackmagicdesign.com/jp/products/davinciresolve/ から Studio をダウンロード
+3. 左下の「ダウンロードのみ」をクリック
+4. Mac HD > アプリケーション > DaVinci Resolve > Uninstall Resolve.app を実行
+5. Uninstall をクリック<br>![Uninstall](https://mstdn.guru/system/media_attachments/files/001/208/433/original/8169565d12e3e388.png)
+6. DaVinci_Resolve_Studio_16.2.7_Mac.zip を展開
+7. DaVinci_Resolve_Studio_16.2.7_Mac.dmg をマウント
+8. Install Resolve 16.2.7.pkg を実行
+9. インストールウィザードを実行
+10. DaVinci Resolve を起動
+11. 認証キー を入力し、認証をクリック<br>![Key](https://mstdn.guru/system/media_attachments/files/001/208/434/original/e0dc0d1128ac0ce4.png)
+12. DaVinci Resolveを開始 をクリック
+
 ＿　[▲ 戻る](https://github.com/drikin/guruwiki/wiki/DaVinci-Resolve-%E3%81%AB%E3%82%88%E3%82%8B-VLOG-%E7%B7%A8%E9%9B%86%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF#%E7%9B%AE%E6%AC%A1)　＿＿＿
 
 # 有用な日本語資料
